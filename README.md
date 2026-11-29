@@ -6,6 +6,8 @@ The reports come from TCF Canada candidates, and the task types are the same in 
 
 Browse and practise them with full analyses at [flexilingo.com](https://www.flexilingo.com/en/tcf-canada/questions).
 
+**Free practice:** take a [timed TCF Canada mock exam](https://www.flexilingo.com/en/tcf-canada/exam?utm_source=github&utm_medium=readme) on FlexiLingo: listening, reading, writing and speaking, free with an account, with estimated scores and NCLC levels.
+
 ## Contents
 
 | Section | Entries |
