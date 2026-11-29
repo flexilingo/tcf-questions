@@ -4,18 +4,18 @@
 
 A message to one or more people, 60 to 120 words.
 
-232 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+234 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (63)
 - [Economy](#economy) (14)
 - [Education](#education) (39)
-- [Environment](#environment) (2)
+- [Environment](#environment) (3)
 - [Family](#family) (29)
 - [Health](#health) (20)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (30)
+- [Miscellaneous](#miscellaneous) (31)
 - [Technology](#technology) (4)
 - [Work](#work) (21)
 
@@ -156,6 +156,7 @@ A message to one or more people, 60 to 120 words.
 | --- | --- | --- | --- | --- | --- |
 | 1 | Répondez à votre ami dans un message en décrivant un lieu qui vaut le détour (ville, monument, site naturel, etc.). | Reply describing an interesting place to visit (city, monument, natural site, etc.). | 1 source | 2025-01 | - |
 | 2 | Votre municipalité lance une campagne pour promouvoir le recyclage. Vous décidez d'y participer. Écrivez à un ami/une amie pour expliquer vos motivations, vos actions prévues, et l'inviter à se joindre à vous. | Writing: write a message to a friend explaining why you joined a recycling campaign, what you will do, and inviting them to join (60-120 words). | 1 source | 2025-01 | - |
+| 3 | Vous avez passé deux jours à travailler dans une ferme. Écrivez un message à vos amis pour leur raconter le déroulement de ces journées (travaux réalisés, animaux rencontrés, ce que vous avez appris, etc.) et donnez votre impression sur cette expérience. | Write to friends recounting two days working on a farm and give your opinion of the experience. | 1 source | 2025-10 | - |
 
 ## Family
 
@@ -265,6 +266,7 @@ A message to one or more people, 60 to 120 words.
 | 28 | Écris un message à ton ami Cédric dans lequel tu lui donnes des consignes pour s'occuper de ta maison et de ton jardin le temps de ton absence. | Write a message to your friend Cédric with instructions to look after your house and garden while you're away. | 1 source | 2025-02 | - |
 | 29 | Vous voulez pratiquer le français dans une ambiance détendue ? Trouvez quelqu'un dans votre ville qui veut échanger en français ! Écrivez à [email protected]. Vous répondez à cette annonce : présentez-vous, indiquez vos centres d'intérêt et expliquez pourquoi vous cherchez un partenaire linguistique. | Reply to an ad seeking a French conversation partner, introducing yourself, your interests, and your reasons. | 1 source | 2025-04 | - |
 | 30 | Vous voulez emmener vos amis découvrir un endroit touristique que vous adorez. Écrivez-leur un message présentant votre projet de voyage : lieu, dates, hébergement, etc. (60 à 120 mots). | The candidate must write a message inviting friends to a favorite tourist spot, describing the trip plan (location, dates, accommodation). | 1 source | 2025-06 | - |
+| 31 | « Salut, merci encore pour ce délicieux repas. J'ai adoré le plat : peux-tu me donner la recette ? À bientôt. Nicolas » Répondez à votre ami Nicolas en lui expliquant comment vous avez cuisiné ce plat. | Reply to a friend explaining how you cooked a dish he enjoyed. | 1 source | 2025-10 | - |
 
 ## Technology
 

@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-332 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+334 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,11 +13,11 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Education](#education) (49)
 - [Environment](#environment) (29)
 - [Family](#family) (36)
-- [Health](#health) (34)
+- [Health](#health) (35)
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (12)
 - [Technology](#technology) (22)
-- [Work](#work) (63)
+- [Work](#work) (64)
 
 ## Culture
 
@@ -281,6 +281,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 32 | Rédigez un texte comparant deux points de vue sur l'alimentation végétarienne, l'un soulignant ses bienfaits pour la santé et l'environnement, l'autre évoquant les risques de carences nutritionnelles, en 120 à 180 mots. | Compare two opposing views on vegetarian diets, health benefits versus nutritional risks, in 120-180 words. | 1 source | 2024-04 | - |
 | 33 | Point de vue 1 : Les publicités alimentaires destinées aux enfants tiennent une place importante dans leur éveil et leur éducation nutritionnelle. Loin d'être nuisibles, ces campagnes informent et sensibilisent les jeunes à des choix sains et équilibrés. Elles encouragent la découverte d'une alimentation variée et suscitent la curiosité envers de nouveaux aliments. Bien maîtrisées, elles peuvent devenir un véritable outil éducatif pour favoriser de bonnes habitudes alimentaires chez les enfants. | State the viewpoint that food ads targeting children can be educational and beneficial. | 1 source | 2024-05 | - |
 | 34 | Point de vue 2 : Les publicités alimentaires ciblant les enfants suscitent une réelle inquiétude. Loin de promouvoir une alimentation équilibrée, elles vantent des produits ultra-transformés, chargés en sucre, sel et matières grasses. Ces campagnes exploitent la crédulité des plus jeunes pour attiser leur envie de produits malsains. Plutôt que d'éduquer, elles installent de mauvaises habitudes alimentaires aux conséquences potentiellement graves sur la santé à long terme. Un encadrement strict de ces publicités apparaît donc nécessaire. | State the opposing viewpoint that food ads targeting children are harmful and should be regulated. | 1 source | 2024-05 | - |
+| 35 | Les habitudes alimentaires ont une influence déterminante sur la santé générale d'une personne. Une alimentation variée et équilibrée, comprenant fruits, légumes, protéines maigres et céréales complètes, contribue à maintenir un poids sain, à prévenir les maladies chroniques, et à améliorer le niveau d'énergie ainsi que l'humeur. Par ailleurs, des repas pris à heures régulières favorisent un bon métabolisme et limitent les envies de grignotage. | Rewrite the document about healthy eating habits benefiting overall health. | 1 source | 2024-07 | - |
 
 ## Immigration
 
@@ -400,6 +401,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 61 | Point de vue 1 : L'égalité entre les sexes au travail constitue un enjeu fondamental pour bâtir une société juste et florissante. Les femmes ont droit aux mêmes chances et aux mêmes droits que les hommes dans la sphère professionnelle. Il a été démontré que la mixité de genre stimule l'innovation, la créativité et la performance des organisations. En cultivant une culture égalitaire, on crée un cadre où les compétences sont reconnues sans distinction de genre. Miser sur l'égalité professionnelle, c'est miser sur un avenir plus équitable et plus dynamique pour l'ensemble de la société. | State the viewpoint arguing that gender equality at work is essential and beneficial. | 1 source | 2024-05 | - |
 | 62 | Point de vue 2 : Accueillir des animaux de compagnie en entreprise peut sembler séduisant, mais cela risque en réalité de créer davantage de problèmes que de bénéfices. D'après une étude de la National Association for Women in Real Estate (2018), les animaux peuvent occasionner du bruit, des odeurs et des accidents, nuisant ainsi à la productivité et à la confidentialité des employés. Par ailleurs, ils peuvent véhiculer maladies et allergènes, mettant en péril la santé du personnel. Il convient donc de bien peser les coûts et conséquences avant d'introduire des animaux sur le lieu de travail. | State the opposing viewpoint that pets at work create more problems than benefits. | 1 source | 2024-05 | - |
 | 63 | Travailler le week-end : une chance ou une contrainte ? Document 1 : travailler le week-end apporte de la flexibilité et permet d'augmenter ses revenus dans un contexte économique tendu. Document 2 : cela empiète sur la vie privée, accroît le risque d'épuisement et prive du repos nécessaire à l'équilibre physique et mental. | Compare two texts debating whether weekend work is an opportunity or a burden. | 1 source | 2024-06 | - |
+| 64 | Actuellement, les entreprises recherchent sans cesse plus de rendement et d'efficacité, ce qui pousse les employés à rester plus longtemps au travail. Elles multiplient les stratégies pour inciter leurs salariés à en faire davantage tout en prétendant se soucier de leur bien-être. Pour ma part, l'essentiel est d'accomplir ma mission durant mes heures normales de travail, sans être contraint d'enchaîner les heures supplémentaires. « Florian, ingénieur » | Rewrite the viewpoint of an engineer opposing extra work hours beyond normal schedule. | 1 source | 2024-07 | - |
 
 ---
 

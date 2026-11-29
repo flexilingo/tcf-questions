@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-213 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+215 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,8 +15,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Family](#family) (10)
 - [Health](#health) (16)
 - [Immigration](#immigration) (16)
-- [Miscellaneous](#miscellaneous) (10)
-- [Technology](#technology) (24)
+- [Miscellaneous](#miscellaneous) (11)
+- [Technology](#technology) (25)
 - [Work](#work) (21)
 
 ## Culture
@@ -226,6 +226,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 8 | N'attendez plus : créez vous-même vos propres produits ! | Write a short promotional text encouraging readers to make their own products. | 1 source | 2024-05 | - |
 | 9 | Vous avez partagé votre quotidien avec une personne âgée. Racontez cette expérience. | Recount your experience of living with an elderly person. | 1 source | 2024-10 | - |
 | 10 | Sur votre blog, racontez pourquoi vous avez décidé de quitter la ville pour aller vivre à la campagne. Décrivez les bénéfices de votre nouvelle vie loin de l'agitation urbaine. | Write a blog post explaining why you left the city for the countryside and its benefits. | 1 source | 2025-04 | - |
+| 11 | Rédigez un article de blog racontant votre participation à un concours de cuisine. | Writing: blog post about your experience in a cooking competition. | 1 source | 2025-12 | - |
 
 ## Technology
 
@@ -255,6 +256,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 22 | France Télévision réalise un reportage consacré au sport amateur. Envoyez un message sur leur site pour témoigner de votre propre pratique sportive. | Write a testimonial message on a TV channel's website about your amateur sports practice. | 1 source | 2025-03 | - |
 | 23 | Sur le site Internet, vous répondez à cette sollicitation : racontez votre expérience et donnez votre avis sur les services offerts. | On the website, respond by recounting your experience and giving your opinion on the services offered. | 1 source | 2025-04 | - |
 | 24 | Vous avez assisté à un débat organisé dans votre ville sur l'avenir de l'enseignement face au développement des outils d'intelligence artificielle. Rédigez un article destiné au site Internet municipal relatant cette expérience et votre point de vue. | Writing: write an article for the city website about a debate you attended on AI's impact on education, sharing your experience and opinion. | 1 source | 2025-09 | - |
+| 25 | Vous avez récemment changé votre façon de vous alimenter. Sur un forum en ligne, racontez cette expérience et expliquez les raisons de ce changement. | The candidate must write a forum post recounting a change in eating habits and explaining why they made this decision. | 1 source | 2025-11 | - |
 
 ## Work
 

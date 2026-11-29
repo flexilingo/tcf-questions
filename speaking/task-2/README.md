@@ -4,18 +4,18 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-332 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+334 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (59)
+- [Culture](#culture) (60)
 - [Economy](#economy) (26)
 - [Education](#education) (60)
 - [Environment](#environment) (7)
 - [Family](#family) (80)
 - [Health](#health) (20)
 - [Immigration](#immigration) (9)
-- [Miscellaneous](#miscellaneous) (17)
+- [Miscellaneous](#miscellaneous) (18)
 - [Technology](#technology) (5)
 - [Work](#work) (49)
 
@@ -82,6 +82,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 57 | Vous venez d'emménager dans un quartier inconnu. Posez-moi des questions. | The candidate must ask questions about a newly moved-into neighborhood. | 4 sources | 2022-09 | - |
 | 58 | Je travaille dans une agence de voyage, vous souhaitez partir en vacances pour un week-end. Posez-moi des questions. | The candidate must ask a travel agent questions to plan a weekend getaway. | 4 sources | 2022-11 | - |
 | 59 | Je travaille dans un centre de loisirs et vous semblez intéressé par nos activités. Posez-moi des questions. | Ask the examiner, who works at a leisure centre, questions about it. | 4 sources | 2022-12 | - |
+| 60 | Je partage un appartement à Winnipeg avec des colocataires. Une chambre s'est libérée. Cela vous intéresse. Posez-moi des questions pour obtenir des précisions sur le logement (chambre et espaces communs, loyer, autres colocataires, etc.). | The candidate must ask the examiner (playing a roommate) questions about a room available for rent. | 4 sources | 2023-07 | - |
 
 ## Economy
 
@@ -336,6 +337,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 15 | Je suis votre ami à Ottawa, vous venez juste de vous y installer et vous voulez faire du vélo. Posez-moi des questions. | The candidate must ask questions about cycling in a new city. | 4 sources | 2022-09 | - |
 | 16 | Je travaille pour une entreprise de rénovation d'habitation. Posez-moi des questions. | The candidate must ask questions to a home renovation company employee. | 4 sources | 2022-09 | - |
 | 17 | Je suis votre ami. Je viens tout juste de m'installer au Canada. Posez-moi des questions. | Ask the examiner (your friend) questions about their recent move to Canada. | 4 sources | 2023-02 | - |
+| 18 | Je suis employé(e) dans une agence de location de chambres. Vous êtes intéressé(e) par une location et vous me posez des questions à ce sujet. | The candidate must ask questions to a room rental agency employee. | 4 sources | 2023-07 | - |
 
 ## Technology
 
