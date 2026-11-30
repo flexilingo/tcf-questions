@@ -4,16 +4,16 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-334 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+336 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (42)
+- [Culture](#culture) (43)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
 - [Environment](#environment) (29)
 - [Family](#family) (36)
-- [Health](#health) (35)
+- [Health](#health) (36)
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (12)
 - [Technology](#technology) (22)
@@ -65,6 +65,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 40 | Beaucoup d'étudiants travaillent pendant les vacances afin d'acquérir une première expérience professionnelle. Cela favorise leur autonomie, leur sens des responsabilités et leur découverte du monde du travail. L'aspect financier compte aussi : certains veulent financer leurs loisirs ou voyages, d'autres ont besoin de cet argent pour couvrir leurs études, leur logement ou leurs dépenses courantes. | Write about why students work during their holidays (experience, responsibility, financial reasons). | 2 sources | 2026-02 | - |
 | 41 | Vous exposez des arguments sur la question suivante : existe-t-il une réelle différence entre cuisiniers amateurs et professionnels ? | Write 120-180 words presenting arguments on whether there is a real difference between amateur and professional cooks. | 1 source | 2021-01 | - |
 | 42 | Pratiquée dans un cadre réglementé, la chasse joue un rôle essentiel dans la gestion des écosystèmes. Elle aide à maîtriser les populations animales, évitant la surpopulation et ses déséquilibres. Elle s'inscrit aussi dans les traditions et la culture de nombreuses communautés, procurant nourriture et revenus. Enfin, elle permet de financer des actions de protection de la faune et de ses habitats. | The candidate must write the text in favor of hunting, as part of a two-document comparison task. | 1 source | 2024-04 | - |
+| 43 | Aujourd'hui, le quotidien s'écoule à toute vitesse, rythmé par le travail, les enfants et les loisirs. Beaucoup optent alors pour des repas préparés, à emporter ou à consommer sur place. C'est le cas d'Annette, 28 ans, très investie dans son travail, qui aime dîner au restaurant en bonne compagnie. Cela lui permet de bien manger sans passer des heures en cuisine après une journée fatigante. Célibataire, ce mode de vie lui convient parfaitement : elle découvre de nouvelles adresses, rencontre du monde, et évite les soirées solitaires devant la télévision. Et ce constat vaut aussi pour les jeunes générations. | Rewrite the story about a woman who prefers eating out due to a busy lifestyle. | 1 source | 2024-08 | - |
 
 ## Economy
 
@@ -282,6 +283,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 33 | Point de vue 1 : Les publicités alimentaires destinées aux enfants tiennent une place importante dans leur éveil et leur éducation nutritionnelle. Loin d'être nuisibles, ces campagnes informent et sensibilisent les jeunes à des choix sains et équilibrés. Elles encouragent la découverte d'une alimentation variée et suscitent la curiosité envers de nouveaux aliments. Bien maîtrisées, elles peuvent devenir un véritable outil éducatif pour favoriser de bonnes habitudes alimentaires chez les enfants. | State the viewpoint that food ads targeting children can be educational and beneficial. | 1 source | 2024-05 | - |
 | 34 | Point de vue 2 : Les publicités alimentaires ciblant les enfants suscitent une réelle inquiétude. Loin de promouvoir une alimentation équilibrée, elles vantent des produits ultra-transformés, chargés en sucre, sel et matières grasses. Ces campagnes exploitent la crédulité des plus jeunes pour attiser leur envie de produits malsains. Plutôt que d'éduquer, elles installent de mauvaises habitudes alimentaires aux conséquences potentiellement graves sur la santé à long terme. Un encadrement strict de ces publicités apparaît donc nécessaire. | State the opposing viewpoint that food ads targeting children are harmful and should be regulated. | 1 source | 2024-05 | - |
 | 35 | Les habitudes alimentaires ont une influence déterminante sur la santé générale d'une personne. Une alimentation variée et équilibrée, comprenant fruits, légumes, protéines maigres et céréales complètes, contribue à maintenir un poids sain, à prévenir les maladies chroniques, et à améliorer le niveau d'énergie ainsi que l'humeur. Par ailleurs, des repas pris à heures régulières favorisent un bon métabolisme et limitent les envies de grignotage. | Rewrite the document about healthy eating habits benefiting overall health. | 1 source | 2024-07 | - |
+| 36 | Toutefois, certaines habitudes alimentaires peuvent nuire à la santé. Ainsi, un excès de sucre, de sel ou de graisses saturées favorise des problèmes tels que l'obésité, les maladies cardiovasculaires et le diabète. De même, des horaires de repas irréguliers peuvent dérégler le métabolisme. Enfin, des habitudes comme manger devant l'écran encouragent à trop manger. Adopter une alimentation saine et équilibrée reste donc essentiel. | Rewrite the document about harmful eating habits and their health risks. | 1 source | 2024-07 | - |
 
 ## Immigration
 

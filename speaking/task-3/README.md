@@ -4,17 +4,17 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-311 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+313 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (30)
+- [Culture](#culture) (31)
 - [Economy](#economy) (8)
 - [Education](#education) (33)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (20)
-- [Immigration](#immigration) (45)
+- [Immigration](#immigration) (46)
 - [Miscellaneous](#miscellaneous) (49)
 - [Technology](#technology) (39)
 - [Work](#work) (45)
@@ -53,6 +53,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 28 | Lire, est-ce du temps perdu ? Êtes-vous d’accord avec cette idée ? Pourquoi ? | Give and defend your opinion on whether reading is a waste of time. | 5 sources | 2025-10 | - |
 | 29 | Beaucoup de gens n'aiment pas voyager en solitaire. Êtes-vous d'accord avec cette idée ? Expliquez pourquoi. | The candidate must give and defend their opinion on whether they agree that many people dislike traveling alone. | 5 sources | 2025-12 | - |
 | 30 | Selon vous, est-il nécessaire que chaque membre d'une famille contribue aux corvées domestiques ? Justifiez votre point de vue. | State and defend your opinion on whether every household member should share domestic chores. | 4 sources | 2023-03 | - |
+| 31 | Les outils numériques permettent de gagner du temps au quotidien. Êtes-vous d'accord avec cette affirmation ? | Give and defend an opinion on whether digital tools save time in daily life. | 4 sources | 2023-10 | - |
 
 ## Economy
 
@@ -231,6 +232,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 43 | Les personnes immigrées ont tendance à rester entre elles, en communauté. Qu'en pensez-vous ? | Give and defend your opinion on whether immigrants prefer to stay within their own community. | 4 sources | 2023-02 | - |
 | 44 | S'intégrer dans un pays d'accueil est facile lorsqu'on a des enfants. Êtes-vous d'accord avec cette idée ? | Give and defend your opinion on whether integrating into a host country is easy when you have children. | 4 sources | 2023-02 | - |
 | 45 | Selon vous, est-il facile de conserver sa culture d'origine lorsqu'on vit à l'étranger ? Justifiez votre réponse. | Give and defend your opinion on whether it's easy to preserve one's original culture while living abroad. | 4 sources | 2023-02 | - |
+| 46 | Partir à l'étranger peut changer quelqu'un en profondeur. Qu'en pensez-vous ? | Give and defend an opinion on whether traveling abroad can transform a person. | 4 sources | 2023-10 | - |
 
 ## Miscellaneous
 

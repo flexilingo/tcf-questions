@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-234 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+236 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,8 +12,8 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (14)
 - [Education](#education) (39)
 - [Environment](#environment) (3)
-- [Family](#family) (29)
-- [Health](#health) (20)
+- [Family](#family) (30)
+- [Health](#health) (21)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (31)
 - [Technology](#technology) (4)
@@ -191,6 +191,7 @@ A message to one or more people, 60 to 120 words.
 | 27 | Écrivez un courriel à vos amis pour les convier à une fête surprise en l'honneur de l'anniversaire de votre meilleur ami (lieu, date, heure, etc.). | Write an email inviting friends to a surprise birthday party, including place, date and time. | 1 source | 2024-08 | - |
 | 28 | L'été est là ! Que diriez-vous d'un pique-nique samedi prochain ? Connaissez-vous un endroit agréable, adapté aux enfants comme aux adultes, où l'on pourrait tous se retrouver ? Bisous, à bientôt. – Léa Répondez favorablement à l'invitation de Léa en lui proposant un lieu pour le pique-nique. Décrivez l'endroit et précisez les activités possibles. | Accept Léa's picnic invitation and suggest a place, describing it and the possible activities. | 1 source | 2025-01 | - |
 | 29 | Vous rédigez un message à un ami qui a confirmé sa présence à votre mariage, pour lui indiquer l'adresse du château, où il se trouve et comment y arriver. | Writing: tell a friend attending your wedding the castle's address, location, and how to get there. | 1 source | 2025-07 | - |
+| 30 | Vous envisagez de déménager et venez de visiter un appartement. Rédigez un message à un(e) ami(e) dans lequel vous décrivez ce logement (loyer, quartier, nombre de pièces, etc.). | Write a message to a friend describing an apartment you just visited (price, location, number of rooms, etc.). | 1 source | 2025-11 | - |
 
 ## Health
 
@@ -216,6 +217,7 @@ A message to one or more people, 60 to 120 words.
 | 18 | Répondez au message d'un ami qui veut se mettre au sport et vous demande de lui recommander une salle correspondant à ses attentes. | Reply to a friend who wants to start exercising and recommend a suitable gym. | 1 source | 2025-03 | - |
 | 19 | Vous venez d'adopter un animal et souhaitez en informer votre famille. Rédigez un message expliquant votre décision, décrivant l'animal (nom, aspect, tempérament) et vos soins quotidiens. | Writing: write a message to your family announcing a new pet, describing it and your daily care routine (60-120 words). | 1 source | 2025-03 | - |
 | 20 | La province a mis en place des abonnements de transport en commun à tarif réduit pour les jeunes. Rédigez un courriel à un ami/une amie pour lui annoncer cette nouvelle et donner votre avis. | Writing: write an email to a friend about a new reduced-price public transit pass for young people and give your opinion (60-120 words). | 1 source | 2025-07 | - |
+| 21 | Vous venez de débuter une nouvelle activité de loisir (danse, sport, peinture, etc.). Écrivez un message à vos amis pour partager cette expérience et donner votre opinion sur cette activité. | The candidate must write a message to friends describing a new hobby and giving their opinion on it. | 1 source | 2025-11 | - |
 
 ## Immigration
 

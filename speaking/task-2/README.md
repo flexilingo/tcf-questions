@@ -4,13 +4,13 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-334 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+336 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (60)
+- [Culture](#culture) (61)
 - [Economy](#economy) (26)
-- [Education](#education) (60)
+- [Education](#education) (61)
 - [Environment](#environment) (7)
 - [Family](#family) (80)
 - [Health](#health) (20)
@@ -83,6 +83,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 58 | Je travaille dans une agence de voyage, vous souhaitez partir en vacances pour un week-end. Posez-moi des questions. | The candidate must ask a travel agent questions to plan a weekend getaway. | 4 sources | 2022-11 | - |
 | 59 | Je travaille dans un centre de loisirs et vous semblez intéressé par nos activités. Posez-moi des questions. | Ask the examiner, who works at a leisure centre, questions about it. | 4 sources | 2022-12 | - |
 | 60 | Je partage un appartement à Winnipeg avec des colocataires. Une chambre s'est libérée. Cela vous intéresse. Posez-moi des questions pour obtenir des précisions sur le logement (chambre et espaces communs, loyer, autres colocataires, etc.). | The candidate must ask the examiner (playing a roommate) questions about a room available for rent. | 4 sources | 2023-07 | - |
+| 61 | Vous travaillez dans une agence touristique au Québec et un client vient d'arriver. Il vous pose des questions sur les prestations proposées. | The candidate must ask questions to a tourism agency employee in Quebec. | 4 sources | 2023-07 | - |
 
 ## Economy
 
@@ -179,6 +180,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 58 | Je suis un(e) ami(e). Je connais une personne qui donne des cours de cuisine. Vous voulez en savoir plus et vous me demandez des précisions à son sujet (compétences, disponibilités, tarifs, etc.). | Ask your friend for details about a cooking teacher they know. | 5 sources | 2026-01 | - |
 | 59 | Je suis votre colocataire. J’envisage de recevoir des amis à la maison. Vous me demandez des précisions sur cette réception (nombre d’invités, durée, ambiance, etc.). | Ask your roommate for details about the gathering they plan to host. | 5 sources | 2026-01 | - |
 | 60 | J'ai mis une annonce car je cherche quelqu'un pour accompagner mes enfants à l'école. Vous répondez à cette annonce et nous nous rencontrons. Posez-moi des questions pour comprendre en quoi consistera votre mission (horaires, école, tâches, etc.). | The candidate must ask questions about a childcare/school-accompaniment job they applied for. | 5 sources | 2026-03 | - |
+| 61 | Je suis un(e) ami(e) et je pars en vacances ; pendant ce temps, vous gardez mon chien. Posez-moi des questions afin de savoir comment bien vous occuper de lui (nourriture, soins, promenades, etc.). | The candidate must ask questions about how to take care of a friend's dog while they're away. | 4 sources | 2023-08 | - |
 
 ## Environment
 
