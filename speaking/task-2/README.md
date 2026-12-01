@@ -4,11 +4,11 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-336 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+338 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (61)
+- [Culture](#culture) (62)
 - [Economy](#economy) (26)
 - [Education](#education) (61)
 - [Environment](#environment) (7)
@@ -17,7 +17,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (18)
 - [Technology](#technology) (5)
-- [Work](#work) (49)
+- [Work](#work) (50)
 
 ## Culture
 
@@ -84,6 +84,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 59 | Je travaille dans un centre de loisirs et vous semblez intéressé par nos activités. Posez-moi des questions. | Ask the examiner, who works at a leisure centre, questions about it. | 4 sources | 2022-12 | - |
 | 60 | Je partage un appartement à Winnipeg avec des colocataires. Une chambre s'est libérée. Cela vous intéresse. Posez-moi des questions pour obtenir des précisions sur le logement (chambre et espaces communs, loyer, autres colocataires, etc.). | The candidate must ask the examiner (playing a roommate) questions about a room available for rent. | 4 sources | 2023-07 | - |
 | 61 | Vous travaillez dans une agence touristique au Québec et un client vient d'arriver. Il vous pose des questions sur les prestations proposées. | The candidate must ask questions to a tourism agency employee in Quebec. | 4 sources | 2023-07 | - |
+| 62 | Je suis votre voisin(e). Vous êtes convié(e) à une fête organisée pour accueillir les nouveaux résidents du quartier. Posez-moi des questions à ce sujet. | The candidate must ask questions to a neighbor about a welcome party for new residents. | 4 sources | 2023-08 | - |
 
 ## Economy
 
@@ -404,6 +405,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 47 | Je suis votre collègue de travail, vous êtes nouvellement arrivé. Vous voulez me connaître davantage. Posez-moi des questions. | The candidate must ask questions to get to know a new colleague. | 4 sources | 2022-10 | - |
 | 48 | Je suis votre collègue. J'ai récemment visité une région du Canada. Posez-moi des questions (logement, activités, prix). | Ask the examiner (your colleague) questions about a region of Canada they recently visited. | 4 sources | 2023-02 | - |
 | 49 | Je suis votre collègue. Vous voulez organiser un dîner pour notre équipe. Posez-moi des questions pour préparer cet événement (date, lieu, menu, etc.). | Ask the examiner (your colleague) questions to organise a team dinner. | 4 sources | 2023-03 | - |
+| 50 | Je suis votre collègue de travail. Vous devez aller chercher mes parents à l’aéroport. Posez-moi des questions (date, horaire, bagages, etc.). | The candidate must ask questions to a colleague about picking up their parents at the airport. | 4 sources | 2023-08 | - |
 
 ---
 

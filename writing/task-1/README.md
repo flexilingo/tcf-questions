@@ -4,16 +4,16 @@
 
 A message to one or more people, 60 to 120 words.
 
-236 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+238 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (63)
-- [Economy](#economy) (14)
+- [Economy](#economy) (15)
 - [Education](#education) (39)
 - [Environment](#environment) (3)
 - [Family](#family) (30)
-- [Health](#health) (21)
+- [Health](#health) (22)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (31)
 - [Technology](#technology) (4)
@@ -105,6 +105,7 @@ A message to one or more people, 60 to 120 words.
 | 12 | Répondez par courriel à une annonce concernant un vélo recherché. Décrivez votre propre vélo, précisez son état, indiquez un prix et proposez un rendez-vous pour un essai. | Write an email replying to a bike wanted ad, describing your bike's condition, price and proposing a test ride meeting. | 1 source | 2025-03 | - |
 | 13 | Un couple a remporté le gros lot à la loterie, mais un incident inattendu s'est produit au moment de récupérer son prix. | Writing: describe a couple who won the lottery but faced an unexpected problem collecting their prize. | 1 source | 2025-07 | - |
 | 14 | Vous venez de repérer un appartement qui vous plaît et vous prévoyez d'y emménager. Écrivez à un(e) ami(e) pour lui communiquer les informations essentielles concernant ce logement (type d'habitation, emplacement et loyer). | The candidate must write to a friend giving key details about an apartment they found (type, location, price). | 1 source | 2025-08 | - |
+| 15 | Vous venez de lire un article évoquant la hausse des tarifs des abonnements de streaming musical. Écrivez un message à votre groupe d'amis passionnés de musique pour donner votre avis et connaître le leur. | Writing: message music-loving friends about rising music-streaming subscription prices, sharing your opinion and asking theirs. | 1 source | 2025-11 | - |
 
 ## Education
 
@@ -218,6 +219,7 @@ A message to one or more people, 60 to 120 words.
 | 19 | Vous venez d'adopter un animal et souhaitez en informer votre famille. Rédigez un message expliquant votre décision, décrivant l'animal (nom, aspect, tempérament) et vos soins quotidiens. | Writing: write a message to your family announcing a new pet, describing it and your daily care routine (60-120 words). | 1 source | 2025-03 | - |
 | 20 | La province a mis en place des abonnements de transport en commun à tarif réduit pour les jeunes. Rédigez un courriel à un ami/une amie pour lui annoncer cette nouvelle et donner votre avis. | Writing: write an email to a friend about a new reduced-price public transit pass for young people and give your opinion (60-120 words). | 1 source | 2025-07 | - |
 | 21 | Vous venez de débuter une nouvelle activité de loisir (danse, sport, peinture, etc.). Écrivez un message à vos amis pour partager cette expérience et donner votre opinion sur cette activité. | The candidate must write a message to friends describing a new hobby and giving their opinion on it. | 1 source | 2025-11 | - |
+| 22 | « Coucou ! Je me réjouis de passer la journée avec toi demain ! Le parc d'attractions où tu veux aller, il est comment ? À plus, Léna. » Répondez à votre amie Léna en décrivant le parc (prix d'entrée, attractions, etc.) et en précisant l'organisation de la sortie (heure de rendez-vous, moyen de transport, etc.). | Reply to a friend describing a leisure park (prices, activities) and organizing the outing (time, transport). | 1 source | 2025-11 | - |
 
 ## Immigration
 

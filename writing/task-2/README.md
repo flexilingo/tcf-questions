@@ -4,13 +4,13 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-217 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+219 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (84)
 - [Economy](#economy) (3)
-- [Education](#education) (24)
+- [Education](#education) (26)
 - [Environment](#environment) (6)
 - [Family](#family) (10)
 - [Health](#health) (16)
@@ -144,6 +144,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 22 | Sur un forum de discussion, rédigez un message où vous racontez votre expérience personnelle et vos impressions concernant l'apprentissage d'une langue étrangère. | Write a forum post sharing your personal experience and impressions of learning a foreign language. | 1 source | 2025-09 | - |
 | 23 | Vous rédigez un texte racontant votre expérience d'un cours suivi en ligne avec des participants d'un autre pays. | Writing: write about your experience of an online class with people from another country. | 1 source | 2025-09 | - |
 | 24 | Vous avez commencé des cours de langue. Racontez votre première semaine (emploi du temps, contenu des cours, activités proposées), entre 120 et 150 mots. | Write 120-150 words recounting your first week of language classes (schedule, lessons, activities). | 1 source | 2025-11 | - |
+| 25 | Vous rédigez un rapport sur un cours que vous avez suivi (de langue ou d'une autre matière) en indiquant ce qui vous a plu et ce qui ne vous a pas plu. | Write a report on a course you took, describing what you liked and disliked about it. | 1 source | 2025-12 | - |
+| 26 | Vous rédigez un texte décrivant votre méthode pour apprendre le français. | Writing: describe your method for learning French. | 1 source | 2025-12 | - |
 
 ## Environment
 

@@ -4,17 +4,17 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-313 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+315 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (31)
 - [Economy](#economy) (8)
-- [Education](#education) (33)
+- [Education](#education) (34)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (20)
-- [Immigration](#immigration) (46)
+- [Immigration](#immigration) (47)
 - [Miscellaneous](#miscellaneous) (49)
 - [Technology](#technology) (39)
 - [Work](#work) (45)
@@ -105,6 +105,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 31 | Les smartphones nous garantissent-ils un accès à une information fiable ? Partagez-vous cette opinion ? | The candidate must give and defend an opinion on whether cell phones provide accurate information. | 4 sources | 2023-08 | - |
 | 32 | On peut apprendre à tout âge, sans limite. Êtes-vous de cet avis ? | The candidate must give and defend an opinion on whether there's no age limit to learning. | 4 sources | 2023-09 | - |
 | 33 | Chaque été, les magazines proposent des conseils pour maigrir. Selon vous, ces conseils sont-ils fiables et vraiment utiles ? Expliquez pourquoi. | Give and defend an opinion on whether summer weight-loss advice in magazines is reliable and effective. | 4 sources | 2023-10 | - |
+| 34 | Entre le diplôme et l'expérience, lequel est le plus important selon vous ? | Give and defend your opinion on which is more important: a degree or experience. | 4 sources | 2023-11 | - |
 
 ## Environment
 
@@ -233,6 +234,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 44 | S'intégrer dans un pays d'accueil est facile lorsqu'on a des enfants. Êtes-vous d'accord avec cette idée ? | Give and defend your opinion on whether integrating into a host country is easy when you have children. | 4 sources | 2023-02 | - |
 | 45 | Selon vous, est-il facile de conserver sa culture d'origine lorsqu'on vit à l'étranger ? Justifiez votre réponse. | Give and defend your opinion on whether it's easy to preserve one's original culture while living abroad. | 4 sources | 2023-02 | - |
 | 46 | Partir à l'étranger peut changer quelqu'un en profondeur. Qu'en pensez-vous ? | Give and defend an opinion on whether traveling abroad can transform a person. | 4 sources | 2023-10 | - |
+| 47 | Avant de s'installer dans un nouveau pays, il faut absolument en maîtriser la langue. Partagez-vous ce point de vue ? | Give and defend your opinion on whether one must know the language before immigrating to a country. | 4 sources | 2023-11 | - |
 
 ## Miscellaneous
 

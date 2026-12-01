@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-336 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+338 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (12)
 - [Technology](#technology) (22)
-- [Work](#work) (64)
+- [Work](#work) (66)
 
 ## Culture
 
@@ -404,6 +404,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 62 | Point de vue 2 : Accueillir des animaux de compagnie en entreprise peut sembler séduisant, mais cela risque en réalité de créer davantage de problèmes que de bénéfices. D'après une étude de la National Association for Women in Real Estate (2018), les animaux peuvent occasionner du bruit, des odeurs et des accidents, nuisant ainsi à la productivité et à la confidentialité des employés. Par ailleurs, ils peuvent véhiculer maladies et allergènes, mettant en péril la santé du personnel. Il convient donc de bien peser les coûts et conséquences avant d'introduire des animaux sur le lieu de travail. | State the opposing viewpoint that pets at work create more problems than benefits. | 1 source | 2024-05 | - |
 | 63 | Travailler le week-end : une chance ou une contrainte ? Document 1 : travailler le week-end apporte de la flexibilité et permet d'augmenter ses revenus dans un contexte économique tendu. Document 2 : cela empiète sur la vie privée, accroît le risque d'épuisement et prive du repos nécessaire à l'équilibre physique et mental. | Compare two texts debating whether weekend work is an opportunity or a burden. | 1 source | 2024-06 | - |
 | 64 | Actuellement, les entreprises recherchent sans cesse plus de rendement et d'efficacité, ce qui pousse les employés à rester plus longtemps au travail. Elles multiplient les stratégies pour inciter leurs salariés à en faire davantage tout en prétendant se soucier de leur bien-être. Pour ma part, l'essentiel est d'accomplir ma mission durant mes heures normales de travail, sans être contraint d'enchaîner les heures supplémentaires. « Florian, ingénieur » | Rewrite the viewpoint of an engineer opposing extra work hours beyond normal schedule. | 1 source | 2024-07 | - |
+| 65 | Certains ont choisi de quitter la vie active pour changer d'existence. Pourtant, de nos jours, travailler, c'est aussi exister socialement. La question « Que fais-tu dans la vie ? » revient fréquemment lors d'une première rencontre, preuve que le métier façonne notre identité. Selon le spécialiste Jean-Daniel Remond, la vie professionnelle occupe une place majeure : contacts réguliers, réseaux, amitiés, sentiment d'utilité, mais aussi obstacles à surmonter, tout cela forge notre personnalité et notre identité. | Rewrite the document arguing work is essential to identity and social belonging. | 1 source | 2024-08 | - |
+| 66 | Faut-il mettre une photo sur son CV ? Document 1 : Ce texte défend l'idée que la photo est superflue sur un CV, puisque seuls les diplômes et l'expérience comptent vraiment ; les recruteurs jugent souvent cela une perte de temps, et l'absence de règle claire ouvre la porte à des discriminations liées à l'apparence des candidats. Document 2 : Christophe estime lui aussi que la photo ne doit pas devenir un critère de sélection général, mais il juge qu'elle reste utile pour certains métiers, comme celui d'hôte ou hôtesse d'accueil, où elle donne un aperçu du candidat et aide certains recruteurs à trancher. | Writing: compare two opposing opinions on whether a photo should appear on a CV and give your own view (120-180 words). | 1 source | 2024-08 | - |
 
 ---
 
