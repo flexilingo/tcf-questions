@@ -4,18 +4,18 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-315 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+317 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (31)
+- [Culture](#culture) (32)
 - [Economy](#economy) (8)
 - [Education](#education) (34)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (20)
 - [Immigration](#immigration) (47)
-- [Miscellaneous](#miscellaneous) (49)
+- [Miscellaneous](#miscellaneous) (50)
 - [Technology](#technology) (39)
 - [Work](#work) (45)
 
@@ -54,6 +54,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 29 | Beaucoup de gens n'aiment pas voyager en solitaire. Êtes-vous d'accord avec cette idée ? Expliquez pourquoi. | The candidate must give and defend their opinion on whether they agree that many people dislike traveling alone. | 5 sources | 2025-12 | - |
 | 30 | Selon vous, est-il nécessaire que chaque membre d'une famille contribue aux corvées domestiques ? Justifiez votre point de vue. | State and defend your opinion on whether every household member should share domestic chores. | 4 sources | 2023-03 | - |
 | 31 | Les outils numériques permettent de gagner du temps au quotidien. Êtes-vous d'accord avec cette affirmation ? | Give and defend an opinion on whether digital tools save time in daily life. | 4 sources | 2023-10 | - |
+| 32 | On dit que voyager est indispensable dans une existence. Partagez-vous ce point de vue ? Développez votre opinion avec des arguments. | Give and defend your opinion on whether travel is essential to life. | 4 sources | 2023-11 | - |
 
 ## Economy
 
@@ -289,6 +290,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 47 | Décider de quitter son pays est une chose facile. Partagez-vous cet avis ? | Give and defend your opinion on whether deciding to leave one's country is easy. | 4 sources | 2023-02 | - |
 | 48 | Croyez-vous que l’État soit capable de tout maîtriser ? Donnez votre point de vue. | The candidate must give and defend an opinion on whether the state can control everything. | 4 sources | 2023-09 | - |
 | 49 | Deux personnes qui ont des personnalités très opposées ne peuvent pas demeurer amies toute leur vie. Partagez-vous cette opinion ? | Give and defend an opinion on whether two very different people can stay friends for life. | 4 sources | 2023-10 | - |
+| 50 | Que pensez-vous du bénévolat associatif pratiqué pendant les loisirs ? | Give and defend your opinion on volunteering with associations during free time. | 4 sources | 2023-12 | - |
 
 ## Technology
 

@@ -4,18 +4,18 @@
 
 A message to one or more people, 60 to 120 words.
 
-238 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+240 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (63)
+- [Culture](#culture) (64)
 - [Economy](#economy) (15)
 - [Education](#education) (39)
 - [Environment](#environment) (3)
 - [Family](#family) (30)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (31)
+- [Miscellaneous](#miscellaneous) (32)
 - [Technology](#technology) (4)
 - [Work](#work) (21)
 
@@ -86,6 +86,7 @@ A message to one or more people, 60 to 120 words.
 | 61 | Vous avez organisé une fête pour votre anniversaire dernièrement. Écrivez à vos amis pour leur raconter le déroulement de la soirée. Dites ce que vous avez préféré durant la fête et parlez des cadeaux que vous avez le plus aimés. | Write to friends recounting your birthday party, what you enjoyed most, and your favorite gifts. | 1 source | 2025-04 | - |
 | 62 | Un Salon du livre s'est tenu dans votre ville et vous y êtes allé(e) pour participer à différentes activités (conférences, expositions, rencontres avec des auteurs, etc.). Écrivez un message à vos amis pour leur raconter cette sortie et leur donner votre opinion sur l'événement. | Write a message to friends recounting your visit to a book fair and giving your opinion of the event. | 1 source | 2025-09 | - |
 | 63 | Vous recommandez un site à visiter dans votre région. | Writing: recommend a place to visit in your region. | 1 source | 2025-09 | - |
+| 64 | Écrivez un message à vos amis pour raconter votre passage au salon du livre. Décrivez les temps forts de votre visite (conférences, expositions, rencontres avec des écrivains, etc.). | The candidate must write a message to friends recounting their visit to a book fair and its highlights. | 1 source | 2025-11 | - |
 
 ## Economy
 
@@ -271,6 +272,7 @@ A message to one or more people, 60 to 120 words.
 | 29 | Vous voulez pratiquer le français dans une ambiance détendue ? Trouvez quelqu'un dans votre ville qui veut échanger en français ! Écrivez à [email protected]. Vous répondez à cette annonce : présentez-vous, indiquez vos centres d'intérêt et expliquez pourquoi vous cherchez un partenaire linguistique. | Reply to an ad seeking a French conversation partner, introducing yourself, your interests, and your reasons. | 1 source | 2025-04 | - |
 | 30 | Vous voulez emmener vos amis découvrir un endroit touristique que vous adorez. Écrivez-leur un message présentant votre projet de voyage : lieu, dates, hébergement, etc. (60 à 120 mots). | The candidate must write a message inviting friends to a favorite tourist spot, describing the trip plan (location, dates, accommodation). | 1 source | 2025-06 | - |
 | 31 | « Salut, merci encore pour ce délicieux repas. J'ai adoré le plat : peux-tu me donner la recette ? À bientôt. Nicolas » Répondez à votre ami Nicolas en lui expliquant comment vous avez cuisiné ce plat. | Reply to a friend explaining how you cooked a dish he enjoyed. | 1 source | 2025-10 | - |
+| 32 | Un ami va bientôt arriver dans votre ville ; écrivez-lui un courriel pour lui suggérer un hôtel. | Writing: email a friend arriving soon in your city to suggest a hotel, 60-120 words. | 1 source | 2025-12 | - |
 
 ## Technology
 
