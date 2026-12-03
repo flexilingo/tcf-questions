@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-221 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+223 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (84)
+- [Culture](#culture) (85)
 - [Economy](#economy) (3)
 - [Education](#education) (28)
 - [Environment](#environment) (6)
 - [Family](#family) (10)
 - [Health](#health) (16)
 - [Immigration](#immigration) (16)
-- [Miscellaneous](#miscellaneous) (12)
+- [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (25)
 - [Work](#work) (21)
 
@@ -107,6 +107,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 82 | VENDREDI 21 JUIN — Concerts gratuits partout en ville ! FÊTE DE LA MUSIQUE. Vous avez assisté à cet événement. Racontez cette soirée sur votre blog et partagez vos ressentis. | Write a blog post recounting your experience at a free music festival and share your impressions. | 1 source | 2025-11 | - |
 | 83 | Votre ville vient de lancer une initiative favorisant l'usage quotidien du vélo (pistes cyclables, stations de vélos en libre-service, etc.). Rédigez une lettre au journal local pour raconter votre expérience et inciter d'autres habitants à se mettre au vélo. | Writing: write a letter to the local paper about your experience with a new city cycling initiative, encouraging others to cycle. | 1 source | 2025-11 | - |
 | 84 | Vous avez visité une exposition sur l'intelligence artificielle au musée des sciences. Rédigez un article pour le blog de votre école racontant cette visite, en soulignant ce qui vous a le plus marqué et en donnant votre avis sur l'avenir de l'IA. | Writing: write a school blog article about visiting an AI exhibition, highlighting what struck you and your view on AI's future. | 1 source | 2025-12 | - |
+| 85 | Cher collègue, Nous recherchons une salle pour la fête de fin d'année de notre école de musique, capable d'accueillir une centaine de personnes. Merci de nous soumettre une proposition. La direction de l'école de musique de Louviers. Vous avez déniché une salle correspondant à ces critères et vous êtes allé(e) la visiter. Écrivez à la direction pour raconter votre visite et justifier votre choix (prix, prestations, emplacement, etc.). | Write to the school's management recounting your visit to a suitable venue and justifying your choice (price, services, location, etc.). | 1 source | 2026-01 | - |
 
 ## Economy
 
@@ -233,6 +234,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 10 | Sur votre blog, racontez pourquoi vous avez décidé de quitter la ville pour aller vivre à la campagne. Décrivez les bénéfices de votre nouvelle vie loin de l'agitation urbaine. | Write a blog post explaining why you left the city for the countryside and its benefits. | 1 source | 2025-04 | - |
 | 11 | Rédigez un article de blog racontant votre participation à un concours de cuisine. | Writing: blog post about your experience in a cooking competition. | 1 source | 2025-12 | - |
 | 12 | Rédigez un article de blog sur une brocante que vous avez visitée récemment. | Writing: blog post about a flea market you recently visited. | 1 source | 2025-12 | - |
+| 13 | Depuis le début de l'année, vous tentez de vous déplacer sans voiture. Racontez cette expérience sur votre blog et précisez ce qui s'est révélé simple ou compliqué. | Blog post recounting your experience trying to live without a car, noting what was easy or hard. | 1 source | 2026-01 | - |
 
 ## Technology
 

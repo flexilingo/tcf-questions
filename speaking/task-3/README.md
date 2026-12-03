@@ -4,18 +4,18 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-317 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+319 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (32)
-- [Economy](#economy) (8)
+- [Economy](#economy) (9)
 - [Education](#education) (34)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (20)
 - [Immigration](#immigration) (47)
-- [Miscellaneous](#miscellaneous) (50)
+- [Miscellaneous](#miscellaneous) (51)
 - [Technology](#technology) (39)
 - [Work](#work) (45)
 
@@ -68,6 +68,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 6 | Je travaille dans un office de tourisme. Vous voulez partir en week-end sans dépenser beaucoup d'argent. Demandez-moi des conseils (destinations, activités, moyens de transport, etc.). | Ask a tourism office employee for advice on a low-budget weekend trip. | 5 sources | 2023-06 | - |
 | 7 | En tant qu'ami(e), j'ai mangé dans un restaurant à Ottawa, et vous aimeriez le découvrir aussi. Posez-moi des questions (type de cuisine, prix, atmosphère, etc.). | The candidate must ask the examiner (playing a friend) questions about a restaurant in Ottawa. | 5 sources | 2023-07 | - |
 | 8 | Que pensez-vous des habitudes de consommation dans les pays industrialisés ? | Give and defend your opinion on consumption habits in developed countries. | 4 sources | 2022-08 | - |
+| 9 | Manger des produits biologiques est bon pour la santé. Qu'en pensez-vous ? | Give and defend your opinion on whether eating organic products is beneficial. | 4 sources | 2024-01 | - |
 
 ## Education
 
@@ -291,6 +292,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 48 | Croyez-vous que l’État soit capable de tout maîtriser ? Donnez votre point de vue. | The candidate must give and defend an opinion on whether the state can control everything. | 4 sources | 2023-09 | - |
 | 49 | Deux personnes qui ont des personnalités très opposées ne peuvent pas demeurer amies toute leur vie. Partagez-vous cette opinion ? | Give and defend an opinion on whether two very different people can stay friends for life. | 4 sources | 2023-10 | - |
 | 50 | Que pensez-vous du bénévolat associatif pratiqué pendant les loisirs ? | Give and defend your opinion on volunteering with associations during free time. | 4 sources | 2023-12 | - |
+| 51 | Aimer son métier est indispensable pour l'exercer correctement. Partagez-vous ce point de vue ? Pourquoi ? | Give and defend your opinion on whether loving one's job is necessary to do it well. | 4 sources | 2024-01 | - |
 
 ## Technology
 

@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-340 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+342 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (12)
 - [Technology](#technology) (22)
-- [Work](#work) (66)
+- [Work](#work) (68)
 
 ## Culture
 
@@ -408,6 +408,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 64 | Actuellement, les entreprises recherchent sans cesse plus de rendement et d'efficacité, ce qui pousse les employés à rester plus longtemps au travail. Elles multiplient les stratégies pour inciter leurs salariés à en faire davantage tout en prétendant se soucier de leur bien-être. Pour ma part, l'essentiel est d'accomplir ma mission durant mes heures normales de travail, sans être contraint d'enchaîner les heures supplémentaires. « Florian, ingénieur » | Rewrite the viewpoint of an engineer opposing extra work hours beyond normal schedule. | 1 source | 2024-07 | - |
 | 65 | Certains ont choisi de quitter la vie active pour changer d'existence. Pourtant, de nos jours, travailler, c'est aussi exister socialement. La question « Que fais-tu dans la vie ? » revient fréquemment lors d'une première rencontre, preuve que le métier façonne notre identité. Selon le spécialiste Jean-Daniel Remond, la vie professionnelle occupe une place majeure : contacts réguliers, réseaux, amitiés, sentiment d'utilité, mais aussi obstacles à surmonter, tout cela forge notre personnalité et notre identité. | Rewrite the document arguing work is essential to identity and social belonging. | 1 source | 2024-08 | - |
 | 66 | Faut-il mettre une photo sur son CV ? Document 1 : Ce texte défend l'idée que la photo est superflue sur un CV, puisque seuls les diplômes et l'expérience comptent vraiment ; les recruteurs jugent souvent cela une perte de temps, et l'absence de règle claire ouvre la porte à des discriminations liées à l'apparence des candidats. Document 2 : Christophe estime lui aussi que la photo ne doit pas devenir un critère de sélection général, mais il juge qu'elle reste utile pour certains métiers, comme celui d'hôte ou hôtesse d'accueil, où elle donne un aperçu du candidat et aide certains recruteurs à trancher. | Writing: compare two opposing opinions on whether a photo should appear on a CV and give your own view (120-180 words). | 1 source | 2024-08 | - |
+| 67 | Le travail occupe une place centrale dans nos vies. Depuis l'enfance, on nous demande souvent : « Que veux-tu faire plus tard ? ». Il devrait rimer avec accomplissement et épanouissement, mais il rime trop souvent avec épuisement et contrainte. Beaucoup estiment aujourd'hui que le temps consacré à la famille et aux amis n'est pas suffisant. Il devient urgent de repenser la place du travail dans notre société. Certains considèrent que travailler moins offrirait davantage de temps libre pour mieux profiter de la vie. | Rewrite the document arguing work takes too much space in life and should be reduced. | 1 source | 2024-08 | - |
+| 68 | Au Québec, la parité entre hommes et femmes a bien progressé, en particulier dans des secteurs longtemps réservés aux hommes, tels que les postes à responsabilités. Même si certains domaines restent très masculins, un nombre croissant de femmes accèdent aujourd'hui à des fonctions de direction et à des métiers techniques. Ce phénomène révèle une évolution des mentalités et une réelle volonté de lutter contre les clichés liés au genre. Le fait que les femmes puissent exercer des métiers autrefois exclusivement masculins favorise non seulement l'égalité des chances, mais enrichit aussi la diversité au travail. Ces avancées permettent de bâtir un cadre plus inclusif où chaque personne peut réaliser son potentiel, quel que soit son sexe, dans l'intérêt de la société entière. | The candidate must compare two texts with opposing views on gender equality in professions and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ---
 

@@ -4,15 +4,15 @@
 
 A message to one or more people, 60 to 120 words.
 
-240 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+242 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (64)
 - [Economy](#economy) (15)
-- [Education](#education) (39)
+- [Education](#education) (40)
 - [Environment](#environment) (3)
-- [Family](#family) (30)
+- [Family](#family) (31)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (32)
@@ -151,6 +151,7 @@ A message to one or more people, 60 to 120 words.
 | 37 | Vous écrivez un e-mail à votre ami(e) pour lui donner toutes les indications utiles afin de rejoindre le château (adresse, emplacement, moyens de transport, etc.). | Write an email giving a friend all the details needed to reach the castle. | 1 source | 2025-05 | - |
 | 38 | Message de Mehdi : « Salut ! Je viens d'emménager dans ta ville et j'aimerais prendre les transports en commun. Tu peux m'aider ? Merci d'avance, à bientôt ! » Répondez à Mehdi : présentez-lui les différents moyens de transport disponibles dans votre ville et donnez-lui des informations pratiques (tarifs, types d'abonnement, etc.). | The candidate must reply to a friend's message describing local public transport options and practical details like prices and passes. | 1 source | 2025-06 | - |
 | 39 | Après la lecture d'un article expliquant comment l'intelligence artificielle est introduite dans les écoles pour adapter l'apprentissage à chaque élève, rédigez un message à votre cousin(e), étudiant(e) en sciences de l'éducation, pour lui présenter le sujet et lui demander ce qu'il/elle en pense. | Writing: write a message to a cousin studying education about AI personalizing school learning and ask their opinion. | 1 source | 2025-09 | - |
+| 40 | Vous recherchez quelqu'un pour pratiquer un sport avec vous. Postez une annonce sur le forum des étudiants de votre établissement en indiquant vos créneaux disponibles. | Post a message looking for a sports partner, stating your free time slots. | 1 source | 2025-12 | - |
 
 ## Environment
 
@@ -194,6 +195,7 @@ A message to one or more people, 60 to 120 words.
 | 28 | L'été est là ! Que diriez-vous d'un pique-nique samedi prochain ? Connaissez-vous un endroit agréable, adapté aux enfants comme aux adultes, où l'on pourrait tous se retrouver ? Bisous, à bientôt. – Léa Répondez favorablement à l'invitation de Léa en lui proposant un lieu pour le pique-nique. Décrivez l'endroit et précisez les activités possibles. | Accept Léa's picnic invitation and suggest a place, describing it and the possible activities. | 1 source | 2025-01 | - |
 | 29 | Vous rédigez un message à un ami qui a confirmé sa présence à votre mariage, pour lui indiquer l'adresse du château, où il se trouve et comment y arriver. | Writing: tell a friend attending your wedding the castle's address, location, and how to get there. | 1 source | 2025-07 | - |
 | 30 | Vous envisagez de déménager et venez de visiter un appartement. Rédigez un message à un(e) ami(e) dans lequel vous décrivez ce logement (loyer, quartier, nombre de pièces, etc.). | Write a message to a friend describing an apartment you just visited (price, location, number of rooms, etc.). | 1 source | 2025-11 | - |
+| 31 | Votre province vient d'annoncer un nouveau programme de subventions pour encourager les particuliers à installer des panneaux solaires. Écrivez un courriel à votre voisin(e) pour lui présenter ce programme et l'inciter à s'y intéresser. | Writing: write an email to a neighbor about a new solar-panel subsidy program, encouraging them to look into it. | 1 source | 2025-12 | - |
 
 ## Health
 

@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-340 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+342 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (18)
 - [Technology](#technology) (5)
-- [Work](#work) (50)
+- [Work](#work) (52)
 
 ## Culture
 
@@ -408,6 +408,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 48 | Je suis votre collègue. J'ai récemment visité une région du Canada. Posez-moi des questions (logement, activités, prix). | Ask the examiner (your colleague) questions about a region of Canada they recently visited. | 4 sources | 2023-02 | - |
 | 49 | Je suis votre collègue. Vous voulez organiser un dîner pour notre équipe. Posez-moi des questions pour préparer cet événement (date, lieu, menu, etc.). | Ask the examiner (your colleague) questions to organise a team dinner. | 4 sources | 2023-03 | - |
 | 50 | Je suis votre collègue de travail. Vous devez aller chercher mes parents à l’aéroport. Posez-moi des questions (date, horaire, bagages, etc.). | The candidate must ask questions to a colleague about picking up their parents at the airport. | 4 sources | 2023-08 | - |
+| 51 | Je suis votre ami(e) et je viens de changer d'entreprise. Posez-moi des questions sur mon nouvel emploi (conditions de travail, collègues, etc.). | Ask the examiner (playing your friend) questions about their new job conditions and colleagues. | 4 sources | 2023-11 | - |
+| 52 | Je suis votre ami(e). Vous venez d'arriver au Canada et vous devez passer un entretien d'embauche. Interrogez-moi pour obtenir des informations sur son déroulement. | Ask the examiner (playing your friend) questions about how the job interview will go. | 4 sources | 2023-11 | - |
 
 ---
 
