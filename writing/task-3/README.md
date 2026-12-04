@@ -4,15 +4,15 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-342 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+344 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (43)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
-- [Environment](#environment) (29)
-- [Family](#family) (37)
+- [Environment](#environment) (30)
+- [Family](#family) (38)
 - [Health](#health) (37)
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (12)
@@ -202,6 +202,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 27 | Les parcs zoologiques tiennent une place fondamentale dans la protection des espèces sauvages. Bien plus que de simples lieux de loisir, ils rendent possible une observation scientifique précise des populations animales. En outre, grâce à leurs actions de sensibilisation et d'éducation, ils aident le public à comprendre l'enjeu de préserver la biodiversité. À condition d'être menée de façon responsable, la captivité des animaux sauvages participe donc durablement à leur préservation. | Rewrite the pro-zoo document (zoos help protect wildlife through science and education). | 1 source | 2024-05 | - |
 | 28 | Rédigez un texte comparant deux avis sur le véganisme, l'un le présentant comme un choix éthique respectueux des animaux et de l'environnement, l'autre le jugeant extrême et risqué sur le plan nutritionnel, en 120 à 180 mots. | Compare two opposing views on whether veganism is a responsible lifestyle or an extreme choice, in 120-180 words. | 1 source | 2024-05 | - |
 | 29 | Les animaux de compagnie sont-ils bénéfiques pour les enfants ? Document 1 : posséder un animal aide les enfants à acquérir le sens des responsabilités, des compétences sociales et un soutien affectif. Document 2 : les animaux entraînent des coûts, exigent beaucoup de soins et comportent des risques d'allergies ou de morsures nécessitant une vigilance permanente. | Compare two texts on whether pets are beneficial for children. | 1 source | 2024-06 | - |
+| 30 | La chasse existe depuis l'origine de l'humanité : l'être humain a toujours pratiqué cette activité. Aujourd'hui, elle est strictement encadrée et réglementée, on ne peut chasser ni n'importe quand ni n'importe quelle espèce. Il ne s'agit plus de tuer par plaisir, mais de réguler les populations animales et de protéger la biodiversité. En outre, la chasse constitue une véritable activité économique génératrice d'emplois, particulièrement précieuse pour les territoires ruraux. Enfin, c'est un moment de convivialité qui renforce le lien social. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ## Family
 
@@ -244,6 +245,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 35 | Surveiller ses enfants, même une fois devenus adultes, reste essentiel pour assurer leur sécurité et leur bien-être. En tant que parents ou tuteurs, il faut rester attentifs et garder un dialogue permanent avec eux, quel que soit leur âge. Cette vigilance permet de repérer des signes de mal-être, des comportements dangereux ou des situations à risque. En restant présents dans leur vie, nous pouvons les accompagner, les soutenir et les protéger. Cela renforce les liens familiaux et prévient bien des difficultés. Veiller sur ses enfants à tout âge témoigne d'une protection et d'un amour sans limites. | The candidate must write the text in favor of parental supervision of adult children, as part of a two-document comparison task. | 1 source | 2024-04 | - |
 | 36 | À cette étape de leur vie, les jeunes adultes ont besoin de gagner en autonomie, de prendre leurs propres décisions et d'apprendre par leurs propres erreurs. Une surveillance excessive risquerait de freiner ce processus d'indépendance et de responsabilisation. Cela pourrait nuire à leur confiance en eux et à leur capacité à affronter les difficultés de la vie. Il est important de leur laisser un espace personnel et de leur faire confiance pour qu'ils puissent s'épanouir. Une surveillance trop stricte peut aussi créer des tensions et fragiliser la confiance mutuelle entre parents et enfants. Mieux vaut être présent pour les conseiller et les guider avec respect plutôt que de les surveiller de près. | The candidate must write the text opposing parental supervision of adult children, as part of a two-document comparison task. | 1 source | 2024-04 | - |
 | 37 | La restauration rapide et les chaînes de fast-food ont incité beaucoup de gens à prendre de mauvaises habitudes alimentaires, faites de plats rapides, déséquilibrés et caloriques. Heureusement, certaines familles résistent encore et préfèrent cuisiner chez elles, tout en économisant. C'est le cas de Jeanne, 45 ans, mariée et mère de cinq enfants, qui préfère les repas faits maison. En cuisinant elle-même, elle contrôle ce qu'elle sert à sa famille tout en maîtrisant son budget. Caissière dans un supermarché, elle prépare elle-même ses recettes, autant par nécessité financière que par réel plaisir de cuisiner pour les siens. | Rewrite the story about a woman who prefers home cooking for budget and family reasons. | 1 source | 2024-08 | - |
+| 38 | Confier un animal de compagnie à un enfant s'avère généralement très bénéfique. Cela l'aide à devenir responsable et à se sentir utile. En prenant soin de son animal, il assimile mieux les règles qu'il doit suivre à l'école comme en famille, et gagne en confiance en soi. Le chat, le chien ou encore le cochon d'Inde figurent parmi les animaux les plus plébiscités, car ils créent un lien affectif fort et durable. Marc, 42 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ## Health
 

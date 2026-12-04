@@ -4,15 +4,15 @@
 
 A message to one or more people, 60 to 120 words.
 
-242 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+244 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (64)
+- [Culture](#culture) (65)
 - [Economy](#economy) (15)
 - [Education](#education) (40)
 - [Environment](#environment) (3)
-- [Family](#family) (31)
+- [Family](#family) (32)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (32)
@@ -87,6 +87,7 @@ A message to one or more people, 60 to 120 words.
 | 62 | Un Salon du livre s'est tenu dans votre ville et vous y êtes allé(e) pour participer à différentes activités (conférences, expositions, rencontres avec des auteurs, etc.). Écrivez un message à vos amis pour leur raconter cette sortie et leur donner votre opinion sur l'événement. | Write a message to friends recounting your visit to a book fair and giving your opinion of the event. | 1 source | 2025-09 | - |
 | 63 | Vous recommandez un site à visiter dans votre région. | Writing: recommend a place to visit in your region. | 1 source | 2025-09 | - |
 | 64 | Écrivez un message à vos amis pour raconter votre passage au salon du livre. Décrivez les temps forts de votre visite (conférences, expositions, rencontres avec des écrivains, etc.). | The candidate must write a message to friends recounting their visit to a book fair and its highlights. | 1 source | 2025-11 | - |
+| 65 | « École de musique ! Animations gratuites, concerts et jeux. Rendez-vous vendredi à partir de 9 heures. » Vous avez assisté à cet événement. Écrivez un message à vos amis pour raconter votre expérience et donner votre opinion sur cette journée. | Write a message to friends describing an event you attended and giving your opinion about it. | 1 source | 2025-12 | - |
 
 ## Economy
 
@@ -196,6 +197,7 @@ A message to one or more people, 60 to 120 words.
 | 29 | Vous rédigez un message à un ami qui a confirmé sa présence à votre mariage, pour lui indiquer l'adresse du château, où il se trouve et comment y arriver. | Writing: tell a friend attending your wedding the castle's address, location, and how to get there. | 1 source | 2025-07 | - |
 | 30 | Vous envisagez de déménager et venez de visiter un appartement. Rédigez un message à un(e) ami(e) dans lequel vous décrivez ce logement (loyer, quartier, nombre de pièces, etc.). | Write a message to a friend describing an apartment you just visited (price, location, number of rooms, etc.). | 1 source | 2025-11 | - |
 | 31 | Votre province vient d'annoncer un nouveau programme de subventions pour encourager les particuliers à installer des panneaux solaires. Écrivez un courriel à votre voisin(e) pour lui présenter ce programme et l'inciter à s'y intéresser. | Writing: write an email to a neighbor about a new solar-panel subsidy program, encouraging them to look into it. | 1 source | 2025-12 | - |
+| 32 | Écrivez un courriel à des amis pour les informer de la fête d'anniversaire surprise que vous préparez pour un proche. | Writing: email friends about a surprise birthday party you are organizing for someone, 60-120 words. | 1 source | 2025-12 | - |
 
 ## Health
 

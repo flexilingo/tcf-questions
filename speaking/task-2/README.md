@@ -4,15 +4,15 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-342 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+344 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (63)
+- [Culture](#culture) (64)
 - [Economy](#economy) (26)
 - [Education](#education) (62)
 - [Environment](#environment) (7)
-- [Family](#family) (80)
+- [Family](#family) (81)
 - [Health](#health) (20)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (18)
@@ -86,6 +86,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 61 | Vous travaillez dans une agence touristique au Québec et un client vient d'arriver. Il vous pose des questions sur les prestations proposées. | The candidate must ask questions to a tourism agency employee in Quebec. | 4 sources | 2023-07 | - |
 | 62 | Je suis votre voisin(e). Vous êtes convié(e) à une fête organisée pour accueillir les nouveaux résidents du quartier. Posez-moi des questions à ce sujet. | The candidate must ask questions to a neighbor about a welcome party for new residents. | 4 sources | 2023-08 | - |
 | 63 | Je suis employé(e) dans une agence de voyages, et vous aimeriez passer vos vacances au Québec. Posez-moi des questions (prix, destinations, etc.). | The candidate must ask questions to a travel agency employee about a vacation in Quebec. | 4 sources | 2023-09 | - |
+| 64 | Je suis votre ami(e) et je viens de voir un film au cinéma. Posez-moi des questions pour savoir si ce film mérite d'être vu (sujet, acteurs principaux, horaires des séances, etc.). | Ask the examiner (playing your friend) questions about a movie to decide if it's worth watching. | 4 sources | 2023-12 | - |
 
 ## Economy
 
@@ -281,6 +282,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 78 | Je suis votre voisin. Vous recherchez une baby-sitter et j'en connais une. Posez-moi des questions. | Ask the examiner (your neighbour) questions about a babysitter they know. | 4 sources | 2023-02 | - |
 | 79 | Je suis votre ami(e) et je vous convie à mon mariage. Posez-moi des questions pour connaître les détails de la cérémonie (organisation, repas, tenue, etc.). | Ask the examiner (your friend) questions about the details of their wedding. | 4 sources | 2023-03 | - |
 | 80 | Je suis votre voisin(e). Vous cherchez une solution pour faire garder votre enfant. Posez-moi des questions pour connaître les possibilités du quartier (tarifs, personnes disponibles, horaires, etc.). | Ask the examiner (your neighbour) questions about childcare options in the neighbourhood. | 4 sources | 2023-03 | - |
+| 81 | Je suis votre voisin(e) et je fais du yoga. Cela vous intéresse. Posez-moi des questions (inscription, prix, etc.). | Ask the examiner (playing your neighbor) questions about signing up for yoga and its price. | 4 sources | 2023-11 | - |
 
 ## Health
 

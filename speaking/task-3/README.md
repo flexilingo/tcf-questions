@@ -4,11 +4,11 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-319 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+321 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (32)
+- [Culture](#culture) (33)
 - [Economy](#economy) (9)
 - [Education](#education) (34)
 - [Environment](#environment) (17)
@@ -17,7 +17,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Immigration](#immigration) (47)
 - [Miscellaneous](#miscellaneous) (51)
 - [Technology](#technology) (39)
-- [Work](#work) (45)
+- [Work](#work) (46)
 
 ## Culture
 
@@ -55,6 +55,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 30 | Selon vous, est-il nécessaire que chaque membre d'une famille contribue aux corvées domestiques ? Justifiez votre point de vue. | State and defend your opinion on whether every household member should share domestic chores. | 4 sources | 2023-03 | - |
 | 31 | Les outils numériques permettent de gagner du temps au quotidien. Êtes-vous d'accord avec cette affirmation ? | Give and defend an opinion on whether digital tools save time in daily life. | 4 sources | 2023-10 | - |
 | 32 | On dit que voyager est indispensable dans une existence. Partagez-vous ce point de vue ? Développez votre opinion avec des arguments. | Give and defend your opinion on whether travel is essential to life. | 4 sources | 2023-11 | - |
+| 33 | Les programmes scolaires devraient accorder une place plus importante aux activités artistiques (musique, théâtre, dessin, etc.). | Give and defend your opinion on whether schools should give more space to artistic activities. | 4 sources | 2024-03 | - |
 
 ## Economy
 
@@ -387,6 +388,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 43 | Que pensez-vous de l'usage du téléphone portable sur le lieu de travail ? | The candidate must give and defend an opinion on mobile phone use at work. | 4 sources | 2022-10 | - |
 | 44 | Pensez-vous que le bonheur soit lié à un bon salaire ? | Give and defend your opinion on whether happiness depends on having a good salary. | 4 sources | 2023-03 | - |
 | 45 | On dit souvent que le salaire compte davantage que l’intérêt du travail lui-même. Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether salary matters more than the job itself. | 4 sources | 2023-07 | - |
+| 46 | Est-ce le rôle des entreprises d'aider les nouveaux employés à s'intégrer plus aisément ? Êtes-vous d'accord avec cette affirmation ? | Give and defend your opinion on whether companies should help new employees integrate. | 4 sources | 2024-02 | - |
 
 ---
 
