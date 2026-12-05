@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-244 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+246 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,10 +12,10 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (15)
 - [Education](#education) (40)
 - [Environment](#environment) (3)
-- [Family](#family) (32)
+- [Family](#family) (33)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (32)
+- [Miscellaneous](#miscellaneous) (33)
 - [Technology](#technology) (4)
 - [Work](#work) (21)
 
@@ -198,6 +198,7 @@ A message to one or more people, 60 to 120 words.
 | 30 | Vous envisagez de déménager et venez de visiter un appartement. Rédigez un message à un(e) ami(e) dans lequel vous décrivez ce logement (loyer, quartier, nombre de pièces, etc.). | Write a message to a friend describing an apartment you just visited (price, location, number of rooms, etc.). | 1 source | 2025-11 | - |
 | 31 | Votre province vient d'annoncer un nouveau programme de subventions pour encourager les particuliers à installer des panneaux solaires. Écrivez un courriel à votre voisin(e) pour lui présenter ce programme et l'inciter à s'y intéresser. | Writing: write an email to a neighbor about a new solar-panel subsidy program, encouraging them to look into it. | 1 source | 2025-12 | - |
 | 32 | Écrivez un courriel à des amis pour les informer de la fête d'anniversaire surprise que vous préparez pour un proche. | Writing: email friends about a surprise birthday party you are organizing for someone, 60-120 words. | 1 source | 2025-12 | - |
+| 33 | Écrivez une lettre à vos amis pour leur annoncer votre anniversaire et leur demander de l'aide pour l'organiser. | Writing: letter to friends announcing your birthday and asking for help organizing it, 60-120 words. | 1 source | 2025-12 | - |
 
 ## Health
 
@@ -277,6 +278,7 @@ A message to one or more people, 60 to 120 words.
 | 30 | Vous voulez emmener vos amis découvrir un endroit touristique que vous adorez. Écrivez-leur un message présentant votre projet de voyage : lieu, dates, hébergement, etc. (60 à 120 mots). | The candidate must write a message inviting friends to a favorite tourist spot, describing the trip plan (location, dates, accommodation). | 1 source | 2025-06 | - |
 | 31 | « Salut, merci encore pour ce délicieux repas. J'ai adoré le plat : peux-tu me donner la recette ? À bientôt. Nicolas » Répondez à votre ami Nicolas en lui expliquant comment vous avez cuisiné ce plat. | Reply to a friend explaining how you cooked a dish he enjoyed. | 1 source | 2025-10 | - |
 | 32 | Un ami va bientôt arriver dans votre ville ; écrivez-lui un courriel pour lui suggérer un hôtel. | Writing: email a friend arriving soon in your city to suggest a hotel, 60-120 words. | 1 source | 2025-12 | - |
+| 33 | Écrivez un courriel à une amie pour lui proposer de vous accompagner à la salle de sport. | Writing: email a friend inviting her to the gym with you, 60-120 words. | 1 source | 2025-12 | - |
 
 ## Technology
 

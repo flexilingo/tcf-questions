@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-321 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+323 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Immigration](#immigration) (47)
 - [Miscellaneous](#miscellaneous) (51)
 - [Technology](#technology) (39)
-- [Work](#work) (46)
+- [Work](#work) (48)
 
 ## Culture
 
@@ -389,6 +389,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 44 | Pensez-vous que le bonheur soit lié à un bon salaire ? | Give and defend your opinion on whether happiness depends on having a good salary. | 4 sources | 2023-03 | - |
 | 45 | On dit souvent que le salaire compte davantage que l’intérêt du travail lui-même. Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether salary matters more than the job itself. | 4 sources | 2023-07 | - |
 | 46 | Est-ce le rôle des entreprises d'aider les nouveaux employés à s'intégrer plus aisément ? Êtes-vous d'accord avec cette affirmation ? | Give and defend your opinion on whether companies should help new employees integrate. | 4 sources | 2024-02 | - |
+| 47 | Pour bien fonctionner, une entreprise doit-elle accorder la priorité au bien-être de ses salariés ? Quel est votre avis ? | Give and defend your opinion on whether employee well-being should be a company's top priority. | 4 sources | 2024-05 | - |
+| 48 | Avoir vécu une expérience professionnelle ou universitaire à l'étranger est indispensable pour réussir sa carrière. Partagez-vous cette affirmation ? | Give and defend your opinion on whether international experience is necessary for career success. | 4 sources | 2024-07 | - |
 
 ---
 

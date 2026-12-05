@@ -4,16 +4,16 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-344 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+346 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (64)
+- [Culture](#culture) (65)
 - [Economy](#economy) (26)
 - [Education](#education) (62)
 - [Environment](#environment) (7)
 - [Family](#family) (81)
-- [Health](#health) (20)
+- [Health](#health) (21)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (18)
 - [Technology](#technology) (5)
@@ -87,6 +87,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 62 | Je suis votre voisin(e). Vous êtes convié(e) à une fête organisée pour accueillir les nouveaux résidents du quartier. Posez-moi des questions à ce sujet. | The candidate must ask questions to a neighbor about a welcome party for new residents. | 4 sources | 2023-08 | - |
 | 63 | Je suis employé(e) dans une agence de voyages, et vous aimeriez passer vos vacances au Québec. Posez-moi des questions (prix, destinations, etc.). | The candidate must ask questions to a travel agency employee about a vacation in Quebec. | 4 sources | 2023-09 | - |
 | 64 | Je suis votre ami(e) et je viens de voir un film au cinéma. Posez-moi des questions pour savoir si ce film mérite d'être vu (sujet, acteurs principaux, horaires des séances, etc.). | Ask the examiner (playing your friend) questions about a movie to decide if it's worth watching. | 4 sources | 2023-12 | - |
+| 65 | Je travaille dans une agence de location de vélos au Canada. Vous êtes en vacances et voulez visiter la ville à vélo. Posez-moi des questions sur la location (types de vélos, prix, conditions, etc.). | Ask a bike rental employee in Canada about renting a bike to visit the city (available bikes, prices, conditions, etc.). | 4 sources | 2024-01 | - |
 
 ## Economy
 
@@ -308,6 +309,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 18 | Vous vous adressez au/à la secrétaire de votre médecin, qui est actuellement en vacances. Vous me posez des questions sur son remplacement (médecin remplaçant, horaires, durée, etc.). | The candidate asks the doctor's secretary about a temporary replacement doctor (who, hours, duration). | 5 sources | 2025-03 | - |
 | 19 | Vous venez d'arriver au Canada. Posez-moi des questions sur le système de santé (hôpitaux, médicaments, etc.). | Ask the examiner questions about the healthcare system (hospitals, medication, etc.). | 4 sources | 2023-02 | - |
 | 20 | Je suis votre voisin(e) et j'ai perdu mon animal de compagnie. Posez-moi des questions pour m'aider à le retrouver (apparence, lieu, méthode de recherche, etc.). | Ask the examiner (your neighbour) questions to help find their lost pet. | 4 sources | 2023-03 | - |
+| 21 | Je suis votre voisin(e) et j'anime des activités sportives dans un centre communautaire. Cette activité vous intéresse. Posez-moi des questions sur son organisation (types de séances, horaires, participants, etc.). | Ask your neighbor questions about the sports activities they run at a community center. | 4 sources | 2024-01 | - |
 
 ## Immigration
 

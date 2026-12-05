@@ -4,17 +4,17 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-225 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+227 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (86)
 - [Economy](#economy) (3)
 - [Education](#education) (28)
-- [Environment](#environment) (6)
+- [Environment](#environment) (7)
 - [Family](#family) (10)
 - [Health](#health) (17)
-- [Immigration](#immigration) (16)
+- [Immigration](#immigration) (17)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (25)
 - [Work](#work) (21)
@@ -161,6 +161,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 4 | Vous avez pris part à une action bénévole visant à préserver la nature et l'écosystème. Laissez un commentaire dans lequel vous racontez cette expérience. | The candidate must write a comment sharing their experience volunteering to protect nature and the ecosystem. | 3 sources | 2023-06 | - |
 | 5 | Acheter des vêtements neufs constitue un comportement irresponsable. | Writing: argue that buying new clothes is an irresponsible act. | 1 source | 2025-07 | - |
 | 6 | Vous avez pris part à une opération de nettoyage d'une rivière organisée par une association écologique. Rédigez un article pour le site de l'association racontant votre expérience et encourageant d'autres personnes à participer aux prochaines opérations. | Writing: write an article for an association's website about a river clean-up day, sharing your experience and encouraging others to join (120-150 words). | 1 source | 2025-07 | - |
+| 7 | Votre ville a instauré un système de tri des déchets plus rigoureux afin d'améliorer le recyclage. Membre d'une association locale de protection de l'environnement, rédigez un article (120-150 mots) pour son bulletin décrivant ce nouveau système, votre expérience, et invitant les autres membres à s'impliquer. | Writing: write a 120-150 word article for a local environmental association's newsletter about a new waste-sorting system, sharing your experience and encouraging participation. | 1 source | 2026-01 | - |
 
 ## Family
 
@@ -219,6 +220,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 14 | Un internaute fait part de ses craintes avant de partir étudier à l'étranger. Racontez votre propre expérience : les difficultés rencontrées, les solutions trouvées et ce que cela vous a apporté. | Share your own experience of the challenges, solutions and benefits of studying abroad. | 1 source | 2025-04 | - |
 | 15 | Vous avez suivi des études à l'étranger pendant six mois. Sur un forum, écrivez un message à vos amis pour leur raconter cette expérience. | Write a forum post to your friends recounting your six-month study experience abroad. | 1 source | 2025-04 | - |
 | 16 | Le gouvernement fédéral vient d'annoncer de nouvelles mesures simplifiant l'accès à la citoyenneté canadienne. Vous travaillez pour une association d'aide aux immigrants. Rédigez un article pour le site Internet de l'association présentant cette annonce et votre opinion sur ces mesures. | Writing: write an article for an immigrant-support association's website reporting on new federal citizenship measures and giving your opinion. | 1 source | 2025-10 | - |
+| 17 | Un nouveau voisin vous a sollicité(e) pour l'aider dans son installation. Racontez ce que vous avez fait pour lui et décrivez la relation qui en est née. | Recount how you helped a new neighbor settle in and describe the relationship that developed. | 1 source | 2026-01 | - |
 
 ## Miscellaneous
 

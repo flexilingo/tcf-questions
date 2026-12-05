@@ -4,18 +4,18 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-344 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+346 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (43)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
-- [Environment](#environment) (30)
+- [Environment](#environment) (31)
 - [Family](#family) (38)
 - [Health](#health) (37)
 - [Immigration](#immigration) (2)
-- [Miscellaneous](#miscellaneous) (12)
+- [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (22)
 - [Work](#work) (68)
 
@@ -203,6 +203,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 28 | Rédigez un texte comparant deux avis sur le véganisme, l'un le présentant comme un choix éthique respectueux des animaux et de l'environnement, l'autre le jugeant extrême et risqué sur le plan nutritionnel, en 120 à 180 mots. | Compare two opposing views on whether veganism is a responsible lifestyle or an extreme choice, in 120-180 words. | 1 source | 2024-05 | - |
 | 29 | Les animaux de compagnie sont-ils bénéfiques pour les enfants ? Document 1 : posséder un animal aide les enfants à acquérir le sens des responsabilités, des compétences sociales et un soutien affectif. Document 2 : les animaux entraînent des coûts, exigent beaucoup de soins et comportent des risques d'allergies ou de morsures nécessitant une vigilance permanente. | Compare two texts on whether pets are beneficial for children. | 1 source | 2024-06 | - |
 | 30 | La chasse existe depuis l'origine de l'humanité : l'être humain a toujours pratiqué cette activité. Aujourd'hui, elle est strictement encadrée et réglementée, on ne peut chasser ni n'importe quand ni n'importe quelle espèce. Il ne s'agit plus de tuer par plaisir, mais de réguler les populations animales et de protéger la biodiversité. En outre, la chasse constitue une véritable activité économique génératrice d'emplois, particulièrement précieuse pour les territoires ruraux. Enfin, c'est un moment de convivialité qui renforce le lien social. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 31 | La chasse, autrement dit l'action de tuer des animaux sauvages, servait autrefois à assurer la survie de l'homme. Aujourd'hui, elle est devenue une simple activité de loisir et a perdu son caractère vital. Chaque année, des millions d'animaux sauvages meurent sous les balles des chasseurs, qui portent une lourde responsabilité dans la disparition de certaines espèces. Il conviendrait donc d'interdire la chasse et de confier la gestion des milieux naturels à des spécialistes qualifiés. Ainsi, les hommes et la faune sauvage pourraient cohabiter en harmonie dans ces espaces. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ## Family
 
@@ -312,6 +313,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 10 | Louer sa maison sur une durée limitée peut apporter de nombreux bénéfices aux propriétaires. D'abord, cela permet de générer un revenu complémentaire régulier, rentabilisant ainsi l'investissement immobilier. De plus, une location à durée déterminée laisse au propriétaire une certaine souplesse, lui permettant de profiter lui-même du logement pendant les créneaux libres. Il garde également la liberté de choisir quand et à qui louer son bien, selon ses besoins. C'est donc une solution efficace pour rentabiliser une propriété tout en gardant la possibilité de l'utiliser à sa convenance. | The candidate must write the text in favor of periodic home rental, listing its benefits for owners, as part of a two-document comparison task. | 1 source | 2024-04 | - |
 | 11 | Point de vue 1 : Pierre, conseiller d'orientation, s'exprime ainsi : | State the first viewpoint, given by Pierre, a career counselor. | 1 source | 2024-05 | - |
 | 12 | Point de vue 2 : Sophie, psychologue spécialisée dans l'adolescence, répond ainsi : | State the second viewpoint, given by Sophie, a psychologist for teenagers. | 1 source | 2024-05 | - |
+| 13 | La colocation peut s'avérer compliquée certains soirs où l'on aspire simplement à la tranquillité et à la solitude. Il faut aussi accepter d'accueillir des amis qui ne sont pas les vôtres, et veiller au respect des tâches ménagères partagées, plutôt que de tout assumer soi-même (ou de laisser l'autre tout faire). En somme, il faut savoir faire preuve de diplomatie sur bien des aspects. À moins de tomber sur le colocataire idéal. D'après ngjfr.com | The candidate must compare two texts with opposing views on shared housing and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ## Technology
 
