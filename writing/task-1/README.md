@@ -4,13 +4,13 @@
 
 A message to one or more people, 60 to 120 words.
 
-246 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+248 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (65)
+- [Culture](#culture) (66)
 - [Economy](#economy) (15)
-- [Education](#education) (40)
+- [Education](#education) (41)
 - [Environment](#environment) (3)
 - [Family](#family) (33)
 - [Health](#health) (22)
@@ -88,6 +88,7 @@ A message to one or more people, 60 to 120 words.
 | 63 | Vous recommandez un site à visiter dans votre région. | Writing: recommend a place to visit in your region. | 1 source | 2025-09 | - |
 | 64 | Écrivez un message à vos amis pour raconter votre passage au salon du livre. Décrivez les temps forts de votre visite (conférences, expositions, rencontres avec des écrivains, etc.). | The candidate must write a message to friends recounting their visit to a book fair and its highlights. | 1 source | 2025-11 | - |
 | 65 | « École de musique ! Animations gratuites, concerts et jeux. Rendez-vous vendredi à partir de 9 heures. » Vous avez assisté à cet événement. Écrivez un message à vos amis pour raconter votre expérience et donner votre opinion sur cette journée. | Write a message to friends describing an event you attended and giving your opinion about it. | 1 source | 2025-12 | - |
+| 66 | Informez votre entourage qu'une bourse d'échange de livres est organisée par la médiathèque de votre quartier. Communiquez les détails pratiques et encouragez-les à y participer. | Announce to your circle a book-swap event organized by the library, giving practical details and inviting them to join. | 1 source | 2026-01 | - |
 
 ## Economy
 
@@ -153,6 +154,7 @@ A message to one or more people, 60 to 120 words.
 | 38 | Message de Mehdi : « Salut ! Je viens d'emménager dans ta ville et j'aimerais prendre les transports en commun. Tu peux m'aider ? Merci d'avance, à bientôt ! » Répondez à Mehdi : présentez-lui les différents moyens de transport disponibles dans votre ville et donnez-lui des informations pratiques (tarifs, types d'abonnement, etc.). | The candidate must reply to a friend's message describing local public transport options and practical details like prices and passes. | 1 source | 2025-06 | - |
 | 39 | Après la lecture d'un article expliquant comment l'intelligence artificielle est introduite dans les écoles pour adapter l'apprentissage à chaque élève, rédigez un message à votre cousin(e), étudiant(e) en sciences de l'éducation, pour lui présenter le sujet et lui demander ce qu'il/elle en pense. | Writing: write a message to a cousin studying education about AI personalizing school learning and ask their opinion. | 1 source | 2025-09 | - |
 | 40 | Vous recherchez quelqu'un pour pratiquer un sport avec vous. Postez une annonce sur le forum des étudiants de votre établissement en indiquant vos créneaux disponibles. | Post a message looking for a sports partner, stating your free time slots. | 1 source | 2025-12 | - |
+| 41 | Coucou ! Comment ça va ? Je vais bientôt passer un week-end dans ta ville. Pourrais-tu m'indiquer les moyens de transport disponibles pour la découvrir ? Merci d'avance ! Anna. Répondez à Anna en présentant les différents moyens de transport de votre ville (métro, tramway, vélo, etc.). | Reply to a friend describing the transportation options in your city. | 1 source | 2026-01 | - |
 
 ## Environment
 

@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-323 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+325 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Family](#family) (25)
 - [Health](#health) (20)
 - [Immigration](#immigration) (47)
-- [Miscellaneous](#miscellaneous) (51)
+- [Miscellaneous](#miscellaneous) (53)
 - [Technology](#technology) (39)
 - [Work](#work) (48)
 
@@ -294,6 +294,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 49 | Deux personnes qui ont des personnalités très opposées ne peuvent pas demeurer amies toute leur vie. Partagez-vous cette opinion ? | Give and defend an opinion on whether two very different people can stay friends for life. | 4 sources | 2023-10 | - |
 | 50 | Que pensez-vous du bénévolat associatif pratiqué pendant les loisirs ? | Give and defend your opinion on volunteering with associations during free time. | 4 sources | 2023-12 | - |
 | 51 | Aimer son métier est indispensable pour l'exercer correctement. Partagez-vous ce point de vue ? Pourquoi ? | Give and defend your opinion on whether loving one's job is necessary to do it well. | 4 sources | 2024-01 | - |
+| 52 | Certains choisissent de se désintéresser complètement de la politique. Quel est votre avis sur cette attitude ? | Give and defend your opinion on people who choose not to care about politics. | 4 sources | 2024-07 | - |
+| 53 | D'après vous, pour quelles raisons certaines personnes se désintéressent-elles de la politique ? | The candidate must give and defend an opinion on why some people are not interested in politics. | 4 sources | 2024-07 | - |
 
 ## Technology
 

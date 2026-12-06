@@ -4,20 +4,20 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-346 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+348 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (43)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
-- [Environment](#environment) (31)
+- [Environment](#environment) (32)
 - [Family](#family) (38)
 - [Health](#health) (37)
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (22)
-- [Work](#work) (68)
+- [Work](#work) (69)
 
 ## Culture
 
@@ -204,6 +204,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 29 | Les animaux de compagnie sont-ils bénéfiques pour les enfants ? Document 1 : posséder un animal aide les enfants à acquérir le sens des responsabilités, des compétences sociales et un soutien affectif. Document 2 : les animaux entraînent des coûts, exigent beaucoup de soins et comportent des risques d'allergies ou de morsures nécessitant une vigilance permanente. | Compare two texts on whether pets are beneficial for children. | 1 source | 2024-06 | - |
 | 30 | La chasse existe depuis l'origine de l'humanité : l'être humain a toujours pratiqué cette activité. Aujourd'hui, elle est strictement encadrée et réglementée, on ne peut chasser ni n'importe quand ni n'importe quelle espèce. Il ne s'agit plus de tuer par plaisir, mais de réguler les populations animales et de protéger la biodiversité. En outre, la chasse constitue une véritable activité économique génératrice d'emplois, particulièrement précieuse pour les territoires ruraux. Enfin, c'est un moment de convivialité qui renforce le lien social. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 31 | La chasse, autrement dit l'action de tuer des animaux sauvages, servait autrefois à assurer la survie de l'homme. Aujourd'hui, elle est devenue une simple activité de loisir et a perdu son caractère vital. Chaque année, des millions d'animaux sauvages meurent sous les balles des chasseurs, qui portent une lourde responsabilité dans la disparition de certaines espèces. Il conviendrait donc d'interdire la chasse et de confier la gestion des milieux naturels à des spécialistes qualifiés. Ainsi, les hommes et la faune sauvage pourraient cohabiter en harmonie dans ces espaces. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 32 | Mon garçon rêvait depuis toujours d'avoir des poissons. Pour ses cinq ans, nous lui avons offert des poissons japonais installés dans un grand aquarium équipé de tout le nécessaire : algues, nourriture, décorations, filtre... Il était aux anges pendant deux semaines environ, puis il s'en est totalement désintéressé. C'est désormais son père qui s'occupe de tout. Depuis cette expérience, je pense qu'il ne faut pas offrir d'animal à un enfant : ce n'est pas un jouet ! Pour lui, l'animal n'est guère plus qu'une peluche, et son envie n'est souvent qu'un caprice passager. Emmanuelle, 35 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ## Family
 
@@ -414,6 +415,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 66 | Faut-il mettre une photo sur son CV ? Document 1 : Ce texte défend l'idée que la photo est superflue sur un CV, puisque seuls les diplômes et l'expérience comptent vraiment ; les recruteurs jugent souvent cela une perte de temps, et l'absence de règle claire ouvre la porte à des discriminations liées à l'apparence des candidats. Document 2 : Christophe estime lui aussi que la photo ne doit pas devenir un critère de sélection général, mais il juge qu'elle reste utile pour certains métiers, comme celui d'hôte ou hôtesse d'accueil, où elle donne un aperçu du candidat et aide certains recruteurs à trancher. | Writing: compare two opposing opinions on whether a photo should appear on a CV and give your own view (120-180 words). | 1 source | 2024-08 | - |
 | 67 | Le travail occupe une place centrale dans nos vies. Depuis l'enfance, on nous demande souvent : « Que veux-tu faire plus tard ? ». Il devrait rimer avec accomplissement et épanouissement, mais il rime trop souvent avec épuisement et contrainte. Beaucoup estiment aujourd'hui que le temps consacré à la famille et aux amis n'est pas suffisant. Il devient urgent de repenser la place du travail dans notre société. Certains considèrent que travailler moins offrirait davantage de temps libre pour mieux profiter de la vie. | Rewrite the document arguing work takes too much space in life and should be reduced. | 1 source | 2024-08 | - |
 | 68 | Au Québec, la parité entre hommes et femmes a bien progressé, en particulier dans des secteurs longtemps réservés aux hommes, tels que les postes à responsabilités. Même si certains domaines restent très masculins, un nombre croissant de femmes accèdent aujourd'hui à des fonctions de direction et à des métiers techniques. Ce phénomène révèle une évolution des mentalités et une réelle volonté de lutter contre les clichés liés au genre. Le fait que les femmes puissent exercer des métiers autrefois exclusivement masculins favorise non seulement l'égalité des chances, mais enrichit aussi la diversité au travail. Ces avancées permettent de bâtir un cadre plus inclusif où chaque personne peut réaliser son potentiel, quel que soit son sexe, dans l'intérêt de la société entière. | The candidate must compare two texts with opposing views on gender equality in professions and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 69 | Malgré les efforts pour atteindre la parité dans les entreprises et les collectivités, certains métiers, comme celui de sage-femme, restent très majoritairement féminins. Ce constat interroge sur la manière dont les rôles sont répartis dans nos sociétés. D'une part, il importe de valoriser les professions à dominante féminine, tant elles sont essentielles au bien-être collectif. D'autre part, l'idée selon laquelle les femmes devraient se limiter à certains métiers pour élever leurs enfants persiste dans certains esprits. Cette vision freine leur épanouissement professionnel et perpétue des inégalités. Il est donc essentiel de défendre l'idée que toute personne, homme ou femme, peut prétendre à n'importe quelle carrière sans être enfermée dans des stéréotypes de genre. | The candidate must compare two texts with opposing views on gender equality in professions and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 
 ---
 

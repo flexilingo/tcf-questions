@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-227 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+229 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (86)
+- [Culture](#culture) (87)
 - [Economy](#economy) (3)
 - [Education](#education) (28)
 - [Environment](#environment) (7)
@@ -16,7 +16,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Health](#health) (17)
 - [Immigration](#immigration) (17)
 - [Miscellaneous](#miscellaneous) (13)
-- [Technology](#technology) (25)
+- [Technology](#technology) (26)
 - [Work](#work) (21)
 
 ## Culture
@@ -109,6 +109,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 84 | Vous avez visité une exposition sur l'intelligence artificielle au musée des sciences. Rédigez un article pour le blog de votre école racontant cette visite, en soulignant ce qui vous a le plus marqué et en donnant votre avis sur l'avenir de l'IA. | Writing: write a school blog article about visiting an AI exhibition, highlighting what struck you and your view on AI's future. | 1 source | 2025-12 | - |
 | 85 | Cher collègue, Nous recherchons une salle pour la fête de fin d'année de notre école de musique, capable d'accueillir une centaine de personnes. Merci de nous soumettre une proposition. La direction de l'école de musique de Louviers. Vous avez déniché une salle correspondant à ces critères et vous êtes allé(e) la visiter. Écrivez à la direction pour raconter votre visite et justifier votre choix (prix, prestations, emplacement, etc.). | Write to the school's management recounting your visit to a suitable venue and justifying your choice (price, services, location, etc.). | 1 source | 2026-01 | - |
 | 86 | Le journal « Bienvenue » prépare un dossier sur les habitants de la ville et vous demande d'y contribuer par un article. Comme vous venez d'arriver, présentez-vous brièvement, puis parlez de vos endroits préférés. | Write a newspaper article introducing yourself as a new resident and describing your favorite places. | 1 source | 2026-01 | - |
+| 87 | Vous avez découvert un marché nocturne dans votre ville. Rédigez un article présentant cette sortie et expliquez ce qui vous a étonné. | Write an article presenting a night market outing and what surprised you. | 1 source | 2026-01 | - |
 
 ## Economy
 
@@ -269,6 +270,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 23 | France Télévision réalise un reportage consacré au sport amateur. Envoyez un message sur leur site pour témoigner de votre propre pratique sportive. | Write a testimonial message on a TV channel's website about your amateur sports practice. | 1 source | 2025-03 | - |
 | 24 | Sur le site Internet, vous répondez à cette sollicitation : racontez votre expérience et donnez votre avis sur les services offerts. | On the website, respond by recounting your experience and giving your opinion on the services offered. | 1 source | 2025-04 | - |
 | 25 | Vous avez assisté à un débat organisé dans votre ville sur l'avenir de l'enseignement face au développement des outils d'intelligence artificielle. Rédigez un article destiné au site Internet municipal relatant cette expérience et votre point de vue. | Writing: write an article for the city website about a debate you attended on AI's impact on education, sharing your experience and opinion. | 1 source | 2025-09 | - |
+| 26 | Vous avez consacré une semaine à limiter votre usage du téléphone. Racontez cette expérience et donnez votre opinion sur cette pratique. | Recount a week-long experience reducing phone use and give your opinion on it. | 1 source | 2026-01 | - |
 
 ## Work
 

@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-346 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+348 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,9 +15,9 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Family](#family) (81)
 - [Health](#health) (21)
 - [Immigration](#immigration) (9)
-- [Miscellaneous](#miscellaneous) (18)
+- [Miscellaneous](#miscellaneous) (19)
 - [Technology](#technology) (5)
-- [Work](#work) (52)
+- [Work](#work) (53)
 
 ## Culture
 
@@ -347,6 +347,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 16 | Je travaille pour une entreprise de rénovation d'habitation. Posez-moi des questions. | The candidate must ask questions to a home renovation company employee. | 4 sources | 2022-09 | - |
 | 17 | Je suis votre ami. Je viens tout juste de m'installer au Canada. Posez-moi des questions. | Ask the examiner (your friend) questions about their recent move to Canada. | 4 sources | 2023-02 | - |
 | 18 | Je suis employé(e) dans une agence de location de chambres. Vous êtes intéressé(e) par une location et vous me posez des questions à ce sujet. | The candidate must ask questions to a room rental agency employee. | 4 sources | 2023-07 | - |
+| 19 | Nous faisons connaissance dans une gare. Curieux(se) de ma passion pour la montagne, posez-moi des questions pour en apprendre davantage à ce sujet. | Ask the examiner (playing a stranger met at a station) questions about their passion for mountains. | 4 sources | 2024-02 | - |
 
 ## Technology
 
@@ -414,6 +415,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 50 | Je suis votre collègue de travail. Vous devez aller chercher mes parents à l’aéroport. Posez-moi des questions (date, horaire, bagages, etc.). | The candidate must ask questions to a colleague about picking up their parents at the airport. | 4 sources | 2023-08 | - |
 | 51 | Je suis votre ami(e) et je viens de changer d'entreprise. Posez-moi des questions sur mon nouvel emploi (conditions de travail, collègues, etc.). | Ask the examiner (playing your friend) questions about their new job conditions and colleagues. | 4 sources | 2023-11 | - |
 | 52 | Je suis votre ami(e). Vous venez d'arriver au Canada et vous devez passer un entretien d'embauche. Interrogez-moi pour obtenir des informations sur son déroulement. | Ask the examiner (playing your friend) questions about how the job interview will go. | 4 sources | 2023-11 | - |
+| 53 | Vous discutez avec votre professeur de français. Vous partez bientôt effectuer un stage professionnel de courte durée au Canada et vous ne connaissez personne sur place. Vous lui posez des questions sur la façon dont les Canadiens passent leurs soirées habituellement (endroits fréquentés, options disponibles, coutumes, etc.). | Ask your French teacher questions about how Canadians typically spend their evenings. | 4 sources | 2024-05 | - |
 
 ---
 
