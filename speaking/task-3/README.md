@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-325 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+327 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,9 +14,9 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (20)
-- [Immigration](#immigration) (47)
+- [Immigration](#immigration) (48)
 - [Miscellaneous](#miscellaneous) (53)
-- [Technology](#technology) (39)
+- [Technology](#technology) (40)
 - [Work](#work) (48)
 
 ## Culture
@@ -238,6 +238,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 45 | Selon vous, est-il facile de conserver sa culture d'origine lorsqu'on vit à l'étranger ? Justifiez votre réponse. | Give and defend your opinion on whether it's easy to preserve one's original culture while living abroad. | 4 sources | 2023-02 | - |
 | 46 | Partir à l'étranger peut changer quelqu'un en profondeur. Qu'en pensez-vous ? | Give and defend an opinion on whether traveling abroad can transform a person. | 4 sources | 2023-10 | - |
 | 47 | Avant de s'installer dans un nouveau pays, il faut absolument en maîtriser la langue. Partagez-vous ce point de vue ? | Give and defend your opinion on whether one must know the language before immigrating to a country. | 4 sources | 2023-11 | - |
+| 48 | Pensez-vous que les jeunes parviennent aisément à apprendre une langue étrangère ? Pourquoi ? | Give and defend your opinion on whether young people easily master foreign languages. | 4 sources | 2024-07 | - |
 
 ## Miscellaneous
 
@@ -340,6 +341,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 37 | On observe que les gens regardent la télévision de moins en moins souvent. Partagez-vous ce constat ? | Give and defend your opinion on whether people watch less television nowadays. | 4 sources | 2022-11 | - |
 | 38 | Certains pensent que les réseaux sociaux isolent les individus. Quel est votre avis sur cette idée ? | The candidate must give and defend an opinion on whether social media isolates people. | 4 sources | 2023-07 | - |
 | 39 | Quel regard portez-vous sur l’impact de la télévision sur la jeunesse actuelle ? | The candidate must give and defend an opinion on TV's influence on young people. | 4 sources | 2023-07 | - |
+| 40 | Les liens d'amitié noués sur Internet ont-ils autant de force que les liens familiaux ? Expliquez pourquoi. | Give and defend your opinion on whether online friendships are as strong as family bonds. | 4 sources | 2024-07 | - |
 
 ## Work
 

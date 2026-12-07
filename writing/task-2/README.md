@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-229 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+231 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (87)
+- [Culture](#culture) (88)
 - [Economy](#economy) (3)
 - [Education](#education) (28)
 - [Environment](#environment) (7)
 - [Family](#family) (10)
 - [Health](#health) (17)
 - [Immigration](#immigration) (17)
-- [Miscellaneous](#miscellaneous) (13)
+- [Miscellaneous](#miscellaneous) (14)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -110,6 +110,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 85 | Cher collègue, Nous recherchons une salle pour la fête de fin d'année de notre école de musique, capable d'accueillir une centaine de personnes. Merci de nous soumettre une proposition. La direction de l'école de musique de Louviers. Vous avez déniché une salle correspondant à ces critères et vous êtes allé(e) la visiter. Écrivez à la direction pour raconter votre visite et justifier votre choix (prix, prestations, emplacement, etc.). | Write to the school's management recounting your visit to a suitable venue and justifying your choice (price, services, location, etc.). | 1 source | 2026-01 | - |
 | 86 | Le journal « Bienvenue » prépare un dossier sur les habitants de la ville et vous demande d'y contribuer par un article. Comme vous venez d'arriver, présentez-vous brièvement, puis parlez de vos endroits préférés. | Write a newspaper article introducing yourself as a new resident and describing your favorite places. | 1 source | 2026-01 | - |
 | 87 | Vous avez découvert un marché nocturne dans votre ville. Rédigez un article présentant cette sortie et expliquez ce qui vous a étonné. | Write an article presenting a night market outing and what surprised you. | 1 source | 2026-01 | - |
+| 88 | Vous avez participé à la fête des voisins organisée dans votre quartier. Publiez un billet sur votre blog dans lequel vous racontez cet événement et expliquez pourquoi vous avez apprécié y prendre part. | Write a blog post recounting a neighborhood block party and explaining why you enjoyed attending. | 1 source | 2026-01 | - |
 
 ## Economy
 
@@ -240,6 +241,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 11 | Rédigez un article de blog racontant votre participation à un concours de cuisine. | Writing: blog post about your experience in a cooking competition. | 1 source | 2025-12 | - |
 | 12 | Rédigez un article de blog sur une brocante que vous avez visitée récemment. | Writing: blog post about a flea market you recently visited. | 1 source | 2025-12 | - |
 | 13 | Depuis le début de l'année, vous tentez de vous déplacer sans voiture. Racontez cette expérience sur votre blog et précisez ce qui s'est révélé simple ou compliqué. | Blog post recounting your experience trying to live without a car, noting what was easy or hard. | 1 source | 2026-01 | - |
+| 14 | Vous avez participé à un cours de cuisine avec des inconnus. Racontez comment s'est déroulée cette séance et ce que vous en retenez. | Recount a cooking class with strangers and what you took away from it. | 1 source | 2026-01 | - |
 
 ## Technology
 

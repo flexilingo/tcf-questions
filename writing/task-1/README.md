@@ -4,15 +4,15 @@
 
 A message to one or more people, 60 to 120 words.
 
-248 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+250 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (66)
 - [Economy](#economy) (15)
-- [Education](#education) (41)
+- [Education](#education) (42)
 - [Environment](#environment) (3)
-- [Family](#family) (33)
+- [Family](#family) (34)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (33)
@@ -155,6 +155,7 @@ A message to one or more people, 60 to 120 words.
 | 39 | Après la lecture d'un article expliquant comment l'intelligence artificielle est introduite dans les écoles pour adapter l'apprentissage à chaque élève, rédigez un message à votre cousin(e), étudiant(e) en sciences de l'éducation, pour lui présenter le sujet et lui demander ce qu'il/elle en pense. | Writing: write a message to a cousin studying education about AI personalizing school learning and ask their opinion. | 1 source | 2025-09 | - |
 | 40 | Vous recherchez quelqu'un pour pratiquer un sport avec vous. Postez une annonce sur le forum des étudiants de votre établissement en indiquant vos créneaux disponibles. | Post a message looking for a sports partner, stating your free time slots. | 1 source | 2025-12 | - |
 | 41 | Coucou ! Comment ça va ? Je vais bientôt passer un week-end dans ta ville. Pourrais-tu m'indiquer les moyens de transport disponibles pour la découvrir ? Merci d'avance ! Anna. Répondez à Anna en présentant les différents moyens de transport de votre ville (métro, tramway, vélo, etc.). | Reply to a friend describing the transportation options in your city. | 1 source | 2026-01 | - |
+| 42 | L'intelligence artificielle prend une place grandissante dans notre vie de tous les jours. Vous avez testé une application d'IA pour apprendre une langue étrangère. Rédigez un court message (60-120 mots) à un groupe d'amis sur un réseau social pour raconter cette expérience et donner votre avis. | Writing: write a 60-120 word message to friends on social media about trying a language-learning AI app and your opinion of it. | 1 source | 2026-01 | - |
 
 ## Environment
 
@@ -201,6 +202,7 @@ A message to one or more people, 60 to 120 words.
 | 31 | Votre province vient d'annoncer un nouveau programme de subventions pour encourager les particuliers à installer des panneaux solaires. Écrivez un courriel à votre voisin(e) pour lui présenter ce programme et l'inciter à s'y intéresser. | Writing: write an email to a neighbor about a new solar-panel subsidy program, encouraging them to look into it. | 1 source | 2025-12 | - |
 | 32 | Écrivez un courriel à des amis pour les informer de la fête d'anniversaire surprise que vous préparez pour un proche. | Writing: email friends about a surprise birthday party you are organizing for someone, 60-120 words. | 1 source | 2025-12 | - |
 | 33 | Écrivez une lettre à vos amis pour leur annoncer votre anniversaire et leur demander de l'aide pour l'organiser. | Writing: letter to friends announcing your birthday and asking for help organizing it, 60-120 words. | 1 source | 2025-12 | - |
+| 34 | Invitez votre ami(e) à faire une balade photo hivernale dans votre quartier. Précisez l'itinéraire, la date et le matériel nécessaire. | Invite a friend to a winter photo walk, giving the route, date, and equipment needed. | 1 source | 2026-01 | - |
 
 ## Health
 

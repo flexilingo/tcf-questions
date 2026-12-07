@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-348 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+350 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,12 +12,12 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (26)
 - [Education](#education) (62)
 - [Environment](#environment) (7)
-- [Family](#family) (81)
+- [Family](#family) (82)
 - [Health](#health) (21)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (19)
 - [Technology](#technology) (5)
-- [Work](#work) (53)
+- [Work](#work) (54)
 
 ## Culture
 
@@ -284,6 +284,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 79 | Je suis votre ami(e) et je vous convie à mon mariage. Posez-moi des questions pour connaître les détails de la cérémonie (organisation, repas, tenue, etc.). | Ask the examiner (your friend) questions about the details of their wedding. | 4 sources | 2023-03 | - |
 | 80 | Je suis votre voisin(e). Vous cherchez une solution pour faire garder votre enfant. Posez-moi des questions pour connaître les possibilités du quartier (tarifs, personnes disponibles, horaires, etc.). | Ask the examiner (your neighbour) questions about childcare options in the neighbourhood. | 4 sources | 2023-03 | - |
 | 81 | Je suis votre voisin(e) et je fais du yoga. Cela vous intéresse. Posez-moi des questions (inscription, prix, etc.). | Ask the examiner (playing your neighbor) questions about signing up for yoga and its price. | 4 sources | 2023-11 | - |
+| 82 | Vous jouez le rôle d'un ami. L'examinateur va bientôt recevoir des amis qui ne connaissent pas sa ville et vous pose des questions pour les aider à préparer leur séjour (restaurants, lieux à visiter, sorties, etc.). | Ask a friend questions to help plan visitors' stay in the city. | 4 sources | 2024-05 | - |
 
 ## Health
 
@@ -416,6 +417,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 51 | Je suis votre ami(e) et je viens de changer d'entreprise. Posez-moi des questions sur mon nouvel emploi (conditions de travail, collègues, etc.). | Ask the examiner (playing your friend) questions about their new job conditions and colleagues. | 4 sources | 2023-11 | - |
 | 52 | Je suis votre ami(e). Vous venez d'arriver au Canada et vous devez passer un entretien d'embauche. Interrogez-moi pour obtenir des informations sur son déroulement. | Ask the examiner (playing your friend) questions about how the job interview will go. | 4 sources | 2023-11 | - |
 | 53 | Vous discutez avec votre professeur de français. Vous partez bientôt effectuer un stage professionnel de courte durée au Canada et vous ne connaissez personne sur place. Vous lui posez des questions sur la façon dont les Canadiens passent leurs soirées habituellement (endroits fréquentés, options disponibles, coutumes, etc.). | Ask your French teacher questions about how Canadians typically spend their evenings. | 4 sources | 2024-05 | - |
+| 54 | Vous jouez le rôle d'un collègue qui a assisté à un mariage ce week-end. L'examinateur veut savoir comment s'est passée la cérémonie (repas, lieu, ambiance, etc.). | Ask a colleague questions about the wedding they attended over the weekend. | 4 sources | 2024-05 | - |
 
 ---
 

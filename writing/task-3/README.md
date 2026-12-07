@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-348 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+350 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (22)
-- [Work](#work) (69)
+- [Work](#work) (71)
 
 ## Culture
 
@@ -416,6 +416,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 67 | Le travail occupe une place centrale dans nos vies. Depuis l'enfance, on nous demande souvent : « Que veux-tu faire plus tard ? ». Il devrait rimer avec accomplissement et épanouissement, mais il rime trop souvent avec épuisement et contrainte. Beaucoup estiment aujourd'hui que le temps consacré à la famille et aux amis n'est pas suffisant. Il devient urgent de repenser la place du travail dans notre société. Certains considèrent que travailler moins offrirait davantage de temps libre pour mieux profiter de la vie. | Rewrite the document arguing work takes too much space in life and should be reduced. | 1 source | 2024-08 | - |
 | 68 | Au Québec, la parité entre hommes et femmes a bien progressé, en particulier dans des secteurs longtemps réservés aux hommes, tels que les postes à responsabilités. Même si certains domaines restent très masculins, un nombre croissant de femmes accèdent aujourd'hui à des fonctions de direction et à des métiers techniques. Ce phénomène révèle une évolution des mentalités et une réelle volonté de lutter contre les clichés liés au genre. Le fait que les femmes puissent exercer des métiers autrefois exclusivement masculins favorise non seulement l'égalité des chances, mais enrichit aussi la diversité au travail. Ces avancées permettent de bâtir un cadre plus inclusif où chaque personne peut réaliser son potentiel, quel que soit son sexe, dans l'intérêt de la société entière. | The candidate must compare two texts with opposing views on gender equality in professions and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 69 | Malgré les efforts pour atteindre la parité dans les entreprises et les collectivités, certains métiers, comme celui de sage-femme, restent très majoritairement féminins. Ce constat interroge sur la manière dont les rôles sont répartis dans nos sociétés. D'une part, il importe de valoriser les professions à dominante féminine, tant elles sont essentielles au bien-être collectif. D'autre part, l'idée selon laquelle les femmes devraient se limiter à certains métiers pour élever leurs enfants persiste dans certains esprits. Cette vision freine leur épanouissement professionnel et perpétue des inégalités. Il est donc essentiel de défendre l'idée que toute personne, homme ou femme, peut prétendre à n'importe quelle carrière sans être enfermée dans des stéréotypes de genre. | The candidate must compare two texts with opposing views on gender equality in professions and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 70 | Les avis divergent sur les salaires des sportifs : seule une minorité parvient au niveau professionnel. Cela suffit-il à justifier leur fortune ? Certains estiment que ces rémunérations élevées s'expliquent par la brièveté de leur carrière et la rareté de leur talent. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
+| 71 | Les rémunérations très élevées des athlètes de haut niveau font débat. Chaque saison, ils empochent des sommes considérables grâce aux contrats de sponsoring. Ces revenus sont-ils compatibles avec les valeurs de partage propres au sport ? Pour beaucoup, cela paraît injustifiable, surtout dans un contexte de chômage important. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
 
 ---
 
