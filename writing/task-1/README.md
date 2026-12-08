@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-250 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+252 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,12 +12,12 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (15)
 - [Education](#education) (42)
 - [Environment](#environment) (3)
-- [Family](#family) (34)
+- [Family](#family) (35)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (33)
 - [Technology](#technology) (4)
-- [Work](#work) (21)
+- [Work](#work) (22)
 
 ## Culture
 
@@ -203,6 +203,7 @@ A message to one or more people, 60 to 120 words.
 | 32 | Écrivez un courriel à des amis pour les informer de la fête d'anniversaire surprise que vous préparez pour un proche. | Writing: email friends about a surprise birthday party you are organizing for someone, 60-120 words. | 1 source | 2025-12 | - |
 | 33 | Écrivez une lettre à vos amis pour leur annoncer votre anniversaire et leur demander de l'aide pour l'organiser. | Writing: letter to friends announcing your birthday and asking for help organizing it, 60-120 words. | 1 source | 2025-12 | - |
 | 34 | Invitez votre ami(e) à faire une balade photo hivernale dans votre quartier. Précisez l'itinéraire, la date et le matériel nécessaire. | Invite a friend to a winter photo walk, giving the route, date, and equipment needed. | 1 source | 2026-01 | - |
+| 35 | Rédigez un courriel pour répondre à votre ami(e) qui prévoit de passer le week-end dans votre ville. | Write an email replying to a friend who will spend the weekend in your city. | 1 source | 2026-01 | - |
 
 ## Health
 
@@ -318,6 +319,7 @@ A message to one or more people, 60 to 120 words.
 | 19 | Répondez au courriel d'un ami qui vous demande des renseignements sur les nouveaux bureaux de votre société : précisez leur situation géographique, l'organisation des différents espaces et les équipements mis à disposition. | Reply to a friend's email describing your company's new offices: location, layout, and equipment. | 1 source | 2025-03 | - |
 | 20 | Votre entreprise cherche une salle capable d'accueillir une centaine de personnes pour la soirée de fin d'année. Vous avez déniché un lieu qui vous semble parfait et vous écrivez à votre direction pour lui en présenter les caractéristiques (emplacement, prix, prestations, etc.) | Write to your company's management with details of a venue you found for a year-end party for 100 guests. | 1 source | 2025-03 | - |
 | 21 | Écrivez à un ami pour lui raconter comment s'est déroulé votre entretien d'embauche (entreprise, salaire, poste proposé). | Write to a friend describing your job interview (company, salary, position). | 1 source | 2025-04 | - |
+| 22 | Proposez à un(e) collègue un déjeuner pour parler de vos objectifs professionnels pour la nouvelle année. Précisez le lieu et l'heure. | Invite a colleague to lunch to discuss professional goals for the new year, giving place and time. | 1 source | 2026-01 | - |
 
 ---
 

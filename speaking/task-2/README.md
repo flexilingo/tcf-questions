@@ -4,11 +4,11 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-350 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+352 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (65)
+- [Culture](#culture) (66)
 - [Economy](#economy) (26)
 - [Education](#education) (62)
 - [Environment](#environment) (7)
@@ -17,7 +17,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (19)
 - [Technology](#technology) (5)
-- [Work](#work) (54)
+- [Work](#work) (55)
 
 ## Culture
 
@@ -88,6 +88,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 63 | Je suis employé(e) dans une agence de voyages, et vous aimeriez passer vos vacances au Québec. Posez-moi des questions (prix, destinations, etc.). | The candidate must ask questions to a travel agency employee about a vacation in Quebec. | 4 sources | 2023-09 | - |
 | 64 | Je suis votre ami(e) et je viens de voir un film au cinéma. Posez-moi des questions pour savoir si ce film mérite d'être vu (sujet, acteurs principaux, horaires des séances, etc.). | Ask the examiner (playing your friend) questions about a movie to decide if it's worth watching. | 4 sources | 2023-12 | - |
 | 65 | Je travaille dans une agence de location de vélos au Canada. Vous êtes en vacances et voulez visiter la ville à vélo. Posez-moi des questions sur la location (types de vélos, prix, conditions, etc.). | Ask a bike rental employee in Canada about renting a bike to visit the city (available bikes, prices, conditions, etc.). | 4 sources | 2024-01 | - |
+| 66 | Vous jouez le rôle d'un habitant du quartier de l'examinateur. Vous partez une semaine en vacances et cherchez quelqu'un pour s'occuper de votre chien pendant votre absence. L'examinateur est intéressé et vous pose des questions précises (dates, rémunération, tâches à accomplir, etc.). | Ask a neighbor questions about a dog-sitting job offer while they're on vacation. | 4 sources | 2024-05 | - |
 
 ## Economy
 
@@ -418,6 +419,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 52 | Je suis votre ami(e). Vous venez d'arriver au Canada et vous devez passer un entretien d'embauche. Interrogez-moi pour obtenir des informations sur son déroulement. | Ask the examiner (playing your friend) questions about how the job interview will go. | 4 sources | 2023-11 | - |
 | 53 | Vous discutez avec votre professeur de français. Vous partez bientôt effectuer un stage professionnel de courte durée au Canada et vous ne connaissez personne sur place. Vous lui posez des questions sur la façon dont les Canadiens passent leurs soirées habituellement (endroits fréquentés, options disponibles, coutumes, etc.). | Ask your French teacher questions about how Canadians typically spend their evenings. | 4 sources | 2024-05 | - |
 | 54 | Vous jouez le rôle d'un collègue qui a assisté à un mariage ce week-end. L'examinateur veut savoir comment s'est passée la cérémonie (repas, lieu, ambiance, etc.). | Ask a colleague questions about the wedding they attended over the weekend. | 4 sources | 2024-05 | - |
+| 55 | Je suis votre collègue et je vous propose de partager un logement avec moi. Posez-moi des questions sur l'appartement, les règles de cohabitation et mes habitudes quotidiennes afin de décider si vous acceptez cette colocation. | The candidate must ask the examiner (a colleague proposing to be a roommate) questions about the housing, house rules and habits to decide whether to accept. | 4 sources | 2024-07 | - |
 
 ---
 

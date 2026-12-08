@@ -4,16 +4,16 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-327 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+329 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (33)
 - [Economy](#economy) (9)
-- [Education](#education) (34)
+- [Education](#education) (35)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
-- [Health](#health) (20)
+- [Health](#health) (21)
 - [Immigration](#immigration) (48)
 - [Miscellaneous](#miscellaneous) (53)
 - [Technology](#technology) (40)
@@ -109,6 +109,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 32 | On peut apprendre à tout âge, sans limite. Êtes-vous de cet avis ? | The candidate must give and defend an opinion on whether there's no age limit to learning. | 4 sources | 2023-09 | - |
 | 33 | Chaque été, les magazines proposent des conseils pour maigrir. Selon vous, ces conseils sont-ils fiables et vraiment utiles ? Expliquez pourquoi. | Give and defend an opinion on whether summer weight-loss advice in magazines is reliable and effective. | 4 sources | 2023-10 | - |
 | 34 | Entre le diplôme et l'expérience, lequel est le plus important selon vous ? | Give and defend your opinion on which is more important: a degree or experience. | 4 sources | 2023-11 | - |
+| 35 | À votre avis, les jeunes apprennent-ils plus facilement une langue étrangère que les personnes plus âgées ? | The candidate must give and defend an opinion on whether young people learn foreign languages more easily than older people. | 4 sources | 2024-07 | - |
 
 ## Environment
 
@@ -186,6 +187,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 18 | Que pensez-vous de la qualité de la nourriture dans votre pays ? Justifiez votre appréciation. | Explain and justify your assessment of the quality of food in your country. | 5 sources | 2025-09 | - |
 | 19 | Pour préserver sa santé, faut-il se limiter aux produits biologiques ? Partagez-vous cette opinion ? | Give and defend your opinion on whether staying healthy requires eating only organic products. | 5 sources | 2025-10 | - |
 | 20 | Pour être en bonne santé, l’essentiel est-il d’avoir une alimentation équilibrée ? Quel est votre avis sur ce sujet ? | Give and defend your opinion on whether balanced eating is the key to good health. | 5 sources | 2025-10 | - |
+| 21 | Selon vous, habiter en ville engendre-t-il forcément du stress ? Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living in a city always causes stress. | 4 sources | 2024-07 | - |
 
 ## Immigration
 

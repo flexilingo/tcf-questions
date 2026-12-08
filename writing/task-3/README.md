@@ -4,14 +4,14 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-350 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+352 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (43)
+- [Culture](#culture) (44)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
-- [Environment](#environment) (32)
+- [Environment](#environment) (33)
 - [Family](#family) (38)
 - [Health](#health) (37)
 - [Immigration](#immigration) (2)
@@ -66,6 +66,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 41 | Vous exposez des arguments sur la question suivante : existe-t-il une réelle différence entre cuisiniers amateurs et professionnels ? | Write 120-180 words presenting arguments on whether there is a real difference between amateur and professional cooks. | 1 source | 2021-01 | - |
 | 42 | Pratiquée dans un cadre réglementé, la chasse joue un rôle essentiel dans la gestion des écosystèmes. Elle aide à maîtriser les populations animales, évitant la surpopulation et ses déséquilibres. Elle s'inscrit aussi dans les traditions et la culture de nombreuses communautés, procurant nourriture et revenus. Enfin, elle permet de financer des actions de protection de la faune et de ses habitats. | The candidate must write the text in favor of hunting, as part of a two-document comparison task. | 1 source | 2024-04 | - |
 | 43 | Aujourd'hui, le quotidien s'écoule à toute vitesse, rythmé par le travail, les enfants et les loisirs. Beaucoup optent alors pour des repas préparés, à emporter ou à consommer sur place. C'est le cas d'Annette, 28 ans, très investie dans son travail, qui aime dîner au restaurant en bonne compagnie. Cela lui permet de bien manger sans passer des heures en cuisine après une journée fatigante. Célibataire, ce mode de vie lui convient parfaitement : elle découvre de nouvelles adresses, rencontre du monde, et évite les soirées solitaires devant la télévision. Et ce constat vaut aussi pour les jeunes générations. | Rewrite the story about a woman who prefers eating out due to a busy lifestyle. | 1 source | 2024-08 | - |
+| 44 | Présentez le déroulement du séjour : les activités prévues, la destination, l'hébergement, etc. | The candidate must describe a trip's itinerary, including activities, destination and accommodation. | 1 source | 2024-11 | - |
 
 ## Economy
 
@@ -205,6 +206,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 30 | La chasse existe depuis l'origine de l'humanité : l'être humain a toujours pratiqué cette activité. Aujourd'hui, elle est strictement encadrée et réglementée, on ne peut chasser ni n'importe quand ni n'importe quelle espèce. Il ne s'agit plus de tuer par plaisir, mais de réguler les populations animales et de protéger la biodiversité. En outre, la chasse constitue une véritable activité économique génératrice d'emplois, particulièrement précieuse pour les territoires ruraux. Enfin, c'est un moment de convivialité qui renforce le lien social. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 31 | La chasse, autrement dit l'action de tuer des animaux sauvages, servait autrefois à assurer la survie de l'homme. Aujourd'hui, elle est devenue une simple activité de loisir et a perdu son caractère vital. Chaque année, des millions d'animaux sauvages meurent sous les balles des chasseurs, qui portent une lourde responsabilité dans la disparition de certaines espèces. Il conviendrait donc d'interdire la chasse et de confier la gestion des milieux naturels à des spécialistes qualifiés. Ainsi, les hommes et la faune sauvage pourraient cohabiter en harmonie dans ces espaces. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 32 | Mon garçon rêvait depuis toujours d'avoir des poissons. Pour ses cinq ans, nous lui avons offert des poissons japonais installés dans un grand aquarium équipé de tout le nécessaire : algues, nourriture, décorations, filtre... Il était aux anges pendant deux semaines environ, puis il s'en est totalement désintéressé. C'est désormais son père qui s'occupe de tout. Depuis cette expérience, je pense qu'il ne faut pas offrir d'animal à un enfant : ce n'est pas un jouet ! Pour lui, l'animal n'est guère plus qu'une peluche, et son envie n'est souvent qu'un caprice passager. Emmanuelle, 35 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 33 | La diminution du nombre de voitures en ville est essentielle pour améliorer le cadre de vie urbain. Elle limite la pollution atmosphérique, réduit les nuisances sonores et encourage des déplacements plus durables comme la marche, le vélo ou les transports en commun. Une circulation automobile réduite rend également les rues plus attrayantes pour le commerce local, ce qui dynamise l'économie de proximité. Selon certaines études, les zones piétonnes peuvent stimuler les ventes des commerces de quartier (source : Centre de recherche en économie urbaine, 2021). Par ailleurs, cette démarche participe à la lutte contre le réchauffement climatique en favorisant un mode de vie plus écologique. En somme, limiter la place de la voiture en ville représente un enjeu majeur pour l'avenir des villes. Centre de recherche en économie urbaine, 2021 | The candidate must compare two texts with opposing views on reducing cars in cities and write a synthesis of 120-180 words. | 1 source | 2024-12 | - |
 
 ## Family
 

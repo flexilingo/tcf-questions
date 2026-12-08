@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-231 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+233 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (88)
+- [Culture](#culture) (90)
 - [Economy](#economy) (3)
 - [Education](#education) (28)
 - [Environment](#environment) (7)
@@ -111,6 +111,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 86 | Le journal « Bienvenue » prépare un dossier sur les habitants de la ville et vous demande d'y contribuer par un article. Comme vous venez d'arriver, présentez-vous brièvement, puis parlez de vos endroits préférés. | Write a newspaper article introducing yourself as a new resident and describing your favorite places. | 1 source | 2026-01 | - |
 | 87 | Vous avez découvert un marché nocturne dans votre ville. Rédigez un article présentant cette sortie et expliquez ce qui vous a étonné. | Write an article presenting a night market outing and what surprised you. | 1 source | 2026-01 | - |
 | 88 | Vous avez participé à la fête des voisins organisée dans votre quartier. Publiez un billet sur votre blog dans lequel vous racontez cet événement et expliquez pourquoi vous avez apprécié y prendre part. | Write a blog post recounting a neighborhood block party and explaining why you enjoyed attending. | 1 source | 2026-01 | - |
+| 89 | Vous avez participé à une fête organisée entre voisins de votre quartier. | Write about attending a neighborhood party with your neighbors. | 1 source | 2026-01 | - |
+| 90 | Vous êtes allé(e) récemment à un festival de cinéma où un film vous a particulièrement touché. Écrivez à vos amis pour leur raconter votre passage à ce festival et leur parler du film que vous avez préféré. | Write a message to friends recounting your visit to a film festival and describing your favorite film. | 1 source | 2026-01 | - |
 
 ## Economy
 
