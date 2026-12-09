@@ -4,13 +4,13 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-233 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+235 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (90)
+- [Culture](#culture) (91)
 - [Economy](#economy) (3)
-- [Education](#education) (28)
+- [Education](#education) (29)
 - [Environment](#environment) (7)
 - [Family](#family) (10)
 - [Health](#health) (17)
@@ -113,6 +113,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 88 | Vous avez participé à la fête des voisins organisée dans votre quartier. Publiez un billet sur votre blog dans lequel vous racontez cet événement et expliquez pourquoi vous avez apprécié y prendre part. | Write a blog post recounting a neighborhood block party and explaining why you enjoyed attending. | 1 source | 2026-01 | - |
 | 89 | Vous avez participé à une fête organisée entre voisins de votre quartier. | Write about attending a neighborhood party with your neighbors. | 1 source | 2026-01 | - |
 | 90 | Vous êtes allé(e) récemment à un festival de cinéma où un film vous a particulièrement touché. Écrivez à vos amis pour leur raconter votre passage à ce festival et leur parler du film que vous avez préféré. | Write a message to friends recounting your visit to a film festival and describing your favorite film. | 1 source | 2026-01 | - |
+| 91 | Le retard d'un train a bouleversé le programme de l'un de vos voyages. Racontez cette journée et dites comment vous avez fait face à la situation. | Tell the story of a day when a delayed train completely disrupted your trip plans and how you reacted. | 1 source | 2026-02 | - |
 
 ## Economy
 
@@ -154,6 +155,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 26 | Vous rédigez un texte décrivant votre méthode pour apprendre le français. | Writing: describe your method for learning French. | 1 source | 2025-12 | - |
 | 27 | Vous rédigez un texte sur un cours ou une activité que vous avez suivi, en précisant ce qui vous a plu et ce qui vous a moins plu. | Writing: write about a course or activity you took, explaining what you liked and disliked. | 1 source | 2025-12 | - |
 | 28 | Vous êtes à la recherche d'un(e) partenaire sportif(ve). Publiez une annonce sur le forum des étudiants de votre établissement en mentionnant vos disponibilités. | Post a message looking for a sports partner, stating your availability. | 1 source | 2025-12 | - |
+| 29 | Le gouvernement vient de lancer un nouveau programme incitant à installer des panneaux solaires sur les toits des habitations. Vous avez assisté à une séance d'information. Rédigez un article pour le site de votre association de quartier, relatant votre expérience et donnant votre opinion sur l'initiative. | Writing: write an article for a neighborhood association's website about attending an information session on a solar-panel program, sharing your experience and opinion. | 1 source | 2026-02 | - |
 
 ## Environment
 

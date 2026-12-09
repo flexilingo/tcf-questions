@@ -4,16 +4,16 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-352 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+354 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (44)
+- [Culture](#culture) (45)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
 - [Environment](#environment) (33)
 - [Family](#family) (38)
-- [Health](#health) (37)
+- [Health](#health) (38)
 - [Immigration](#immigration) (2)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (22)
@@ -67,6 +67,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 42 | Pratiquée dans un cadre réglementé, la chasse joue un rôle essentiel dans la gestion des écosystèmes. Elle aide à maîtriser les populations animales, évitant la surpopulation et ses déséquilibres. Elle s'inscrit aussi dans les traditions et la culture de nombreuses communautés, procurant nourriture et revenus. Enfin, elle permet de financer des actions de protection de la faune et de ses habitats. | The candidate must write the text in favor of hunting, as part of a two-document comparison task. | 1 source | 2024-04 | - |
 | 43 | Aujourd'hui, le quotidien s'écoule à toute vitesse, rythmé par le travail, les enfants et les loisirs. Beaucoup optent alors pour des repas préparés, à emporter ou à consommer sur place. C'est le cas d'Annette, 28 ans, très investie dans son travail, qui aime dîner au restaurant en bonne compagnie. Cela lui permet de bien manger sans passer des heures en cuisine après une journée fatigante. Célibataire, ce mode de vie lui convient parfaitement : elle découvre de nouvelles adresses, rencontre du monde, et évite les soirées solitaires devant la télévision. Et ce constat vaut aussi pour les jeunes générations. | Rewrite the story about a woman who prefers eating out due to a busy lifestyle. | 1 source | 2024-08 | - |
 | 44 | Présentez le déroulement du séjour : les activités prévues, la destination, l'hébergement, etc. | The candidate must describe a trip's itinerary, including activities, destination and accommodation. | 1 source | 2024-11 | - |
+| 45 | Bien que des progrès notables aient été accomplis au Québec en matière d'égalité entre hommes et femmes, celles-ci se heurtent encore à des difficultés pour accéder à des postes à responsabilité et à des fonctions politiques. Certains secteurs comptent davantage de femmes dirigeantes, mais l'écart demeure, surtout dans les lieux de pouvoir. Les stéréotypes de genre et les inégalités structurelles qui persistent freinent l'accès des femmes aux postes de direction, limitant leur rôle dans la prise de décision et la vie politique. Ce manque de représentation féminine dans ces domaines clés montre qu'il faut poursuivre les efforts pour une véritable égalité des chances et lever les obstacles qui empêchent les femmes de réaliser pleinement leur potentiel. | Present the viewpoint that women still face obstacles reaching leadership and political positions. | 1 source | 2025-01 | - |
 
 ## Economy
 
@@ -292,6 +293,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 35 | Point de vue 2 : Les publicités alimentaires ciblant les enfants suscitent une réelle inquiétude. Loin de promouvoir une alimentation équilibrée, elles vantent des produits ultra-transformés, chargés en sucre, sel et matières grasses. Ces campagnes exploitent la crédulité des plus jeunes pour attiser leur envie de produits malsains. Plutôt que d'éduquer, elles installent de mauvaises habitudes alimentaires aux conséquences potentiellement graves sur la santé à long terme. Un encadrement strict de ces publicités apparaît donc nécessaire. | State the opposing viewpoint that food ads targeting children are harmful and should be regulated. | 1 source | 2024-05 | - |
 | 36 | Les habitudes alimentaires ont une influence déterminante sur la santé générale d'une personne. Une alimentation variée et équilibrée, comprenant fruits, légumes, protéines maigres et céréales complètes, contribue à maintenir un poids sain, à prévenir les maladies chroniques, et à améliorer le niveau d'énergie ainsi que l'humeur. Par ailleurs, des repas pris à heures régulières favorisent un bon métabolisme et limitent les envies de grignotage. | Rewrite the document about healthy eating habits benefiting overall health. | 1 source | 2024-07 | - |
 | 37 | Toutefois, certaines habitudes alimentaires peuvent nuire à la santé. Ainsi, un excès de sucre, de sel ou de graisses saturées favorise des problèmes tels que l'obésité, les maladies cardiovasculaires et le diabète. De même, des horaires de repas irréguliers peuvent dérégler le métabolisme. Enfin, des habitudes comme manger devant l'écran encouragent à trop manger. Adopter une alimentation saine et équilibrée reste donc essentiel. | Rewrite the document about harmful eating habits and their health risks. | 1 source | 2024-07 | - |
+| 38 | Adrian : Les consultations médicales à distance constituent une solution pratique et efficace pour prendre soin de sa santé. Grâce à elles, on évite les longues attentes et le stress liés aux visites en établissement de santé. Le temps ainsi gagné peut être consacré à d'autres priorités : travail, famille, loisirs. La téléconsultation rend aussi les soins accessibles aux personnes ayant des difficultés à se déplacer. Cette avancée médicale facilite la prise en charge et améliore la qualité de vie, en permettant à chacun de mieux gérer son emploi du temps. | Present Adrian's viewpoint favoring remote medical appointments. | 1 source | 2025-01 | - |
 
 ## Immigration
 

@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-252 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+254 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,10 +12,10 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (15)
 - [Education](#education) (42)
 - [Environment](#environment) (3)
-- [Family](#family) (35)
+- [Family](#family) (36)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (33)
+- [Miscellaneous](#miscellaneous) (34)
 - [Technology](#technology) (4)
 - [Work](#work) (22)
 
@@ -204,6 +204,7 @@ A message to one or more people, 60 to 120 words.
 | 33 | Écrivez une lettre à vos amis pour leur annoncer votre anniversaire et leur demander de l'aide pour l'organiser. | Writing: letter to friends announcing your birthday and asking for help organizing it, 60-120 words. | 1 source | 2025-12 | - |
 | 34 | Invitez votre ami(e) à faire une balade photo hivernale dans votre quartier. Précisez l'itinéraire, la date et le matériel nécessaire. | Invite a friend to a winter photo walk, giving the route, date, and equipment needed. | 1 source | 2026-01 | - |
 | 35 | Rédigez un courriel pour répondre à votre ami(e) qui prévoit de passer le week-end dans votre ville. | Write an email replying to a friend who will spend the weekend in your city. | 1 source | 2026-01 | - |
+| 36 | Sollicitez un ami ou une amie pour qu'il/elle vienne avec vous faire du bénévolat un matin dans une banque alimentaire. Précisez comment cela se déroulera et où vous vous retrouverez. | Ask a friend to join you for a morning of volunteering at a food bank, explaining the organization and meeting point. | 1 source | 2026-01 | - |
 
 ## Health
 
@@ -284,6 +285,7 @@ A message to one or more people, 60 to 120 words.
 | 31 | « Salut, merci encore pour ce délicieux repas. J'ai adoré le plat : peux-tu me donner la recette ? À bientôt. Nicolas » Répondez à votre ami Nicolas en lui expliquant comment vous avez cuisiné ce plat. | Reply to a friend explaining how you cooked a dish he enjoyed. | 1 source | 2025-10 | - |
 | 32 | Un ami va bientôt arriver dans votre ville ; écrivez-lui un courriel pour lui suggérer un hôtel. | Writing: email a friend arriving soon in your city to suggest a hotel, 60-120 words. | 1 source | 2025-12 | - |
 | 33 | Écrivez un courriel à une amie pour lui proposer de vous accompagner à la salle de sport. | Writing: email a friend inviting her to the gym with you, 60-120 words. | 1 source | 2025-12 | - |
+| 34 | Un ami vous écrit qu'il aimerait trouver une activité à faire à l'intérieur. Répondez-lui en lui conseillant un atelier créatif : précisez le contenu du programme ainsi que le prix à payer. | Reply to a friend recommending an indoor creative workshop, giving the program and price. | 1 source | 2026-01 | - |
 
 ## Technology
 

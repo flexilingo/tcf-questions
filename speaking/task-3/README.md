@@ -4,16 +4,16 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-329 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+331 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (33)
+- [Culture](#culture) (34)
 - [Economy](#economy) (9)
 - [Education](#education) (35)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
-- [Health](#health) (21)
+- [Health](#health) (22)
 - [Immigration](#immigration) (48)
 - [Miscellaneous](#miscellaneous) (53)
 - [Technology](#technology) (40)
@@ -56,6 +56,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 31 | Les outils numériques permettent de gagner du temps au quotidien. Êtes-vous d'accord avec cette affirmation ? | Give and defend an opinion on whether digital tools save time in daily life. | 4 sources | 2023-10 | - |
 | 32 | On dit que voyager est indispensable dans une existence. Partagez-vous ce point de vue ? Développez votre opinion avec des arguments. | Give and defend your opinion on whether travel is essential to life. | 4 sources | 2023-11 | - |
 | 33 | Les programmes scolaires devraient accorder une place plus importante aux activités artistiques (musique, théâtre, dessin, etc.). | Give and defend your opinion on whether schools should give more space to artistic activities. | 4 sources | 2024-03 | - |
+| 34 | Trouvez-vous que les jeunes générations sont moins polies qu'autrefois ? Donnez votre avis. | The candidate must give and defend an opinion on whether today's youth are less polite than before. | 4 sources | 2024-08 | - |
 
 ## Economy
 
@@ -188,6 +189,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 19 | Pour préserver sa santé, faut-il se limiter aux produits biologiques ? Partagez-vous cette opinion ? | Give and defend your opinion on whether staying healthy requires eating only organic products. | 5 sources | 2025-10 | - |
 | 20 | Pour être en bonne santé, l’essentiel est-il d’avoir une alimentation équilibrée ? Quel est votre avis sur ce sujet ? | Give and defend your opinion on whether balanced eating is the key to good health. | 5 sources | 2025-10 | - |
 | 21 | Selon vous, habiter en ville engendre-t-il forcément du stress ? Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living in a city always causes stress. | 4 sources | 2024-07 | - |
+| 22 | À votre avis, vivre en ville génère-t-il davantage de stress que vivre à la campagne ? Donnez votre opinion. | Say whether city life is more stressful than country life and justify your opinion. | 4 sources | 2024-07 | - |
 
 ## Immigration
 

@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-352 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+354 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (19)
 - [Technology](#technology) (5)
-- [Work](#work) (55)
+- [Work](#work) (57)
 
 ## Culture
 
@@ -420,6 +420,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 53 | Vous discutez avec votre professeur de français. Vous partez bientôt effectuer un stage professionnel de courte durée au Canada et vous ne connaissez personne sur place. Vous lui posez des questions sur la façon dont les Canadiens passent leurs soirées habituellement (endroits fréquentés, options disponibles, coutumes, etc.). | Ask your French teacher questions about how Canadians typically spend their evenings. | 4 sources | 2024-05 | - |
 | 54 | Vous jouez le rôle d'un collègue qui a assisté à un mariage ce week-end. L'examinateur veut savoir comment s'est passée la cérémonie (repas, lieu, ambiance, etc.). | Ask a colleague questions about the wedding they attended over the weekend. | 4 sources | 2024-05 | - |
 | 55 | Je suis votre collègue et je vous propose de partager un logement avec moi. Posez-moi des questions sur l'appartement, les règles de cohabitation et mes habitudes quotidiennes afin de décider si vous acceptez cette colocation. | The candidate must ask the examiner (a colleague proposing to be a roommate) questions about the housing, house rules and habits to decide whether to accept. | 4 sources | 2024-07 | - |
+| 56 | Nous sommes collègues de travail. Je propose de vendre un lot de vêtements d'occasion pour enfants. Vous êtes intéressé(e) par cet achat : posez-moi des questions sur ces vêtements (tailles, prix, quantité disponible, etc.). | The candidate must ask the examiner, a colleague selling used children's clothes, questions about sizes, price and quantity. | 4 sources | 2024-07 | - |
+| 57 | Je suis un(e) ami(e) canadien(ne). Vous avez prochainement un entretien d'embauche dans une société canadienne. Posez-moi des questions afin de bien vous y préparer (tenue vestimentaire, attitude à adopter, durée prévue, etc.). | The candidate must ask a friend questions to prepare for a job interview. | 4 sources | 2024-09 | - |
 
 ---
 
