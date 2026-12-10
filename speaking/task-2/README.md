@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-354 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+356 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,8 +12,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (26)
 - [Education](#education) (62)
 - [Environment](#environment) (7)
-- [Family](#family) (82)
-- [Health](#health) (21)
+- [Family](#family) (83)
+- [Health](#health) (22)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (19)
 - [Technology](#technology) (5)
@@ -286,6 +286,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 80 | Je suis votre voisin(e). Vous cherchez une solution pour faire garder votre enfant. Posez-moi des questions pour connaître les possibilités du quartier (tarifs, personnes disponibles, horaires, etc.). | Ask the examiner (your neighbour) questions about childcare options in the neighbourhood. | 4 sources | 2023-03 | - |
 | 81 | Je suis votre voisin(e) et je fais du yoga. Cela vous intéresse. Posez-moi des questions (inscription, prix, etc.). | Ask the examiner (playing your neighbor) questions about signing up for yoga and its price. | 4 sources | 2023-11 | - |
 | 82 | Vous jouez le rôle d'un ami. L'examinateur va bientôt recevoir des amis qui ne connaissent pas sa ville et vous pose des questions pour les aider à préparer leur séjour (restaurants, lieux à visiter, sorties, etc.). | Ask a friend questions to help plan visitors' stay in the city. | 4 sources | 2024-05 | - |
+| 83 | Je suis votre ami(e). Vous cherchez un logement à Toronto. Posez-moi des questions pour obtenir de bons conseils (budget, démarches à suivre, sites à consulter, etc.). | The candidate must ask a friend questions to get advice on finding housing in Toronto. | 4 sources | 2024-09 | - |
 
 ## Health
 
@@ -312,6 +313,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 19 | Vous venez d'arriver au Canada. Posez-moi des questions sur le système de santé (hôpitaux, médicaments, etc.). | Ask the examiner questions about the healthcare system (hospitals, medication, etc.). | 4 sources | 2023-02 | - |
 | 20 | Je suis votre voisin(e) et j'ai perdu mon animal de compagnie. Posez-moi des questions pour m'aider à le retrouver (apparence, lieu, méthode de recherche, etc.). | Ask the examiner (your neighbour) questions to help find their lost pet. | 4 sources | 2023-03 | - |
 | 21 | Je suis votre voisin(e) et j'anime des activités sportives dans un centre communautaire. Cette activité vous intéresse. Posez-moi des questions sur son organisation (types de séances, horaires, participants, etc.). | Ask your neighbor questions about the sports activities they run at a community center. | 4 sources | 2024-01 | - |
+| 22 | Vous discutez avec un(e) ami(e). Vous venez d'emménager dans sa ville et vous lui demandez des conseils pour organiser une sortie économique (endroits à visiter, options disponibles, moyens de transport, etc.). | The candidate must ask a friend for advice on a cheap outing (places, options, transport). | 4 sources | 2024-09 | - |
 
 ## Immigration
 

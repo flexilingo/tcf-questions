@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-354 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+356 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,9 +14,9 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Environment](#environment) (33)
 - [Family](#family) (38)
 - [Health](#health) (38)
-- [Immigration](#immigration) (2)
+- [Immigration](#immigration) (3)
 - [Miscellaneous](#miscellaneous) (13)
-- [Technology](#technology) (22)
+- [Technology](#technology) (23)
 - [Work](#work) (71)
 
 ## Culture
@@ -301,6 +301,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | --- | --- | --- | --- | --- | --- |
 | 1 | Bonjour, je suis étudiante et je pars bientôt étudier à l'étranger pendant un an, mais j'appréhende un peu ce départ. Est-ce que certains d'entre vous ont déjà vécu cette expérience ? Justine. | A student named Justine, worried about studying abroad, asks whether others have had this experience. | 2 sources | 2024-11 | - |
 | 2 | La multiplication des caméras peut conduire à une surveillance démesurée qui grignote les libertés individuelles. Se sachant en permanence observés, les citoyens peuvent perdre en spontanéité dans leurs déplacements et leurs échanges. S'ajoute à cela un vrai risque de piratage et de détournement des données personnelles collectées. Recueillir des images sans consentement pose un problème éthique certain. Ainsi, censée protéger, la vidéosurveillance peut finalement porter atteinte aux droits fondamentaux. | Compare two texts with opposing views on public video surveillance and write a synthesis of 120-180 words. | 1 source | 2023-12 | - |
+| 3 | Bonjour à tous, j'ai 19 ans et je m'apprête à partir vivre à l'étranger pour poursuivre mes études. | Rewrite a forum-post opening from a 19-year-old about to study abroad. | 1 source | 2025-01 | - |
 
 ## Miscellaneous
 
@@ -346,6 +347,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 20 | Plus besoin de manuels ni de cahiers pour réviser. Élève de 16 ans, Elsa termine sa journée de lycée puis révise ses mathématiques directement en ligne, sur son ordinateur. Grâce à un menu clair et intuitif, elle accède à des vidéos et des exercices faciles à comprendre. Ce dispositif est encadré par un comité scientifique qui valide les contenus de toutes les matières, y compris les sciences naturelles et l'informatique. | Compare two texts with opposing views on online learning versus classroom teaching and write a synthesis of 120-180 words. | 1 source | 2023-11 | - |
 | 21 | J'ai remarqué que mon fils se sentait oppressé par les limites qu'imposait le contrôle parental. Il ressentait de la méfiance et une sensation d'enfermement, ce qui a creusé une distance entre nous. J'ai compris que le dialogue et l'éducation numérique comptaient autant que les interdictions. Plutôt que de multiplier les restrictions, j'ai privilégié l'échange et la pédagogie. J'ai pris le temps de lui expliquer les dangers du web, les bons comportements à adopter et les conséquences possibles de ses actes. Ensemble, nous avons abordé sans tabou les risques et les atouts du numérique. Franck | Compare two texts with opposing views on parental control online and write a synthesis of 120-180 words. | 1 source | 2023-12 | - |
 | 22 | Le contrôle parental joue un rôle clé dans la protection des enfants face aux contenus inadaptés du web. Une expérience vécue, lorsque ma fille est tombée par hasard sur des images choquantes en ligne, a confirmé combien cette mesure était nécessaire. Depuis l'activation du contrôle parental, elle navigue sur Internet en toute sécurité. Cela me rassure en tant que parent et me permet de lui laisser davantage d'autonomie tout en restant attentif à sa sécurité en ligne. Protéger nos enfants sur le web est une priorité, et le contrôle parental en est un outil précieux. | Compare two texts with opposing views on parental control online and write a synthesis of 120-180 words. | 1 source | 2023-12 | - |
+| 23 | Colette : Les rendez-vous médicaux en ligne posent des problèmes non négligeables. Il faut être à l'aise avec les outils numériques pour en profiter, ce qui écarte une partie de la population, en particulier les personnes âgées ou peu familières avec la technologie. Des soucis de connexion ou des pannes de réseau peuvent perturber le déroulement des consultations et nuire au suivi médical. Ces difficultés techniques risquent d'affecter la qualité des soins et la confiance des patients envers ce type de prise en charge. Enfin, la téléconsultation ne saurait remplacer le contact humain et l'examen direct qu'offre une consultation en personne. | Present Colette's viewpoint opposing remote medical appointments. | 1 source | 2025-01 | - |
 
 ## Work
 

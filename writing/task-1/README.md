@@ -4,13 +4,13 @@
 
 A message to one or more people, 60 to 120 words.
 
-254 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+256 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (66)
+- [Culture](#culture) (67)
 - [Economy](#economy) (15)
-- [Education](#education) (42)
+- [Education](#education) (43)
 - [Environment](#environment) (3)
 - [Family](#family) (36)
 - [Health](#health) (22)
@@ -89,6 +89,7 @@ A message to one or more people, 60 to 120 words.
 | 64 | Écrivez un message à vos amis pour raconter votre passage au salon du livre. Décrivez les temps forts de votre visite (conférences, expositions, rencontres avec des écrivains, etc.). | The candidate must write a message to friends recounting their visit to a book fair and its highlights. | 1 source | 2025-11 | - |
 | 65 | « École de musique ! Animations gratuites, concerts et jeux. Rendez-vous vendredi à partir de 9 heures. » Vous avez assisté à cet événement. Écrivez un message à vos amis pour raconter votre expérience et donner votre opinion sur cette journée. | Write a message to friends describing an event you attended and giving your opinion about it. | 1 source | 2025-12 | - |
 | 66 | Informez votre entourage qu'une bourse d'échange de livres est organisée par la médiathèque de votre quartier. Communiquez les détails pratiques et encouragez-les à y participer. | Announce to your circle a book-swap event organized by the library, giving practical details and inviting them to join. | 1 source | 2026-01 | - |
+| 67 | Vous répondez à ce message publié sur le forum. Vous présentez votre pays et sa culture, en essayant de susciter chez les internautes l'envie de le visiter. | Write a forum reply describing your country and culture to make people want to visit it. | 1 source | 2026-01 | - |
 
 ## Economy
 
@@ -156,6 +157,7 @@ A message to one or more people, 60 to 120 words.
 | 40 | Vous recherchez quelqu'un pour pratiquer un sport avec vous. Postez une annonce sur le forum des étudiants de votre établissement en indiquant vos créneaux disponibles. | Post a message looking for a sports partner, stating your free time slots. | 1 source | 2025-12 | - |
 | 41 | Coucou ! Comment ça va ? Je vais bientôt passer un week-end dans ta ville. Pourrais-tu m'indiquer les moyens de transport disponibles pour la découvrir ? Merci d'avance ! Anna. Répondez à Anna en présentant les différents moyens de transport de votre ville (métro, tramway, vélo, etc.). | Reply to a friend describing the transportation options in your city. | 1 source | 2026-01 | - |
 | 42 | L'intelligence artificielle prend une place grandissante dans notre vie de tous les jours. Vous avez testé une application d'IA pour apprendre une langue étrangère. Rédigez un court message (60-120 mots) à un groupe d'amis sur un réseau social pour raconter cette expérience et donner votre avis. | Writing: write a 60-120 word message to friends on social media about trying a language-learning AI app and your opinion of it. | 1 source | 2026-01 | - |
+| 43 | « Salut, j'espère que tout va bien pour toi. Dis-moi, comment trouves-tu ta nouvelle université ? L'ambiance avec les autres étudiants est-elle agréable ? Que penses-tu des enseignants ? À bientôt, Martin. » Répondez à Martin en lui décrivant votre université (les enseignants, les étudiants, les activités, etc.). | Write a reply to Martin describing your university, teachers, students and activities. | 1 source | 2026-01 | - |
 
 ## Environment
 

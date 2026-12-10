@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-235 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+237 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (91)
+- [Culture](#culture) (93)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (7)
@@ -114,6 +114,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 89 | Vous avez participé à une fête organisée entre voisins de votre quartier. | Write about attending a neighborhood party with your neighbors. | 1 source | 2026-01 | - |
 | 90 | Vous êtes allé(e) récemment à un festival de cinéma où un film vous a particulièrement touché. Écrivez à vos amis pour leur raconter votre passage à ce festival et leur parler du film que vous avez préféré. | Write a message to friends recounting your visit to a film festival and describing your favorite film. | 1 source | 2026-01 | - |
 | 91 | Le retard d'un train a bouleversé le programme de l'un de vos voyages. Racontez cette journée et dites comment vous avez fait face à la situation. | Tell the story of a day when a delayed train completely disrupted your trip plans and how you reacted. | 1 source | 2026-02 | - |
+| 92 | Plutôt que de sortir, vous avez organisé une fête toute simple chez vous. Racontez cette soirée et comparez-la à une sortie au restaurant. | Tell the story of hosting a simple party at home instead of going out, comparing it to a restaurant outing. | 1 source | 2026-02 | - |
+| 93 | Que vous viviez en ville ou à la campagne, racontez votre vécu sur votre blog en comparant les avantages et les inconvénients, et donnez votre opinion personnelle. | The candidate must write a blog post comparing the pros and cons of living in the city or the countryside, with a personal opinion. | 1 source | 2026-02 | - |
 
 ## Economy
 

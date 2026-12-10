@@ -4,11 +4,11 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-331 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+333 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (34)
+- [Culture](#culture) (35)
 - [Economy](#economy) (9)
 - [Education](#education) (35)
 - [Environment](#environment) (17)
@@ -16,7 +16,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Health](#health) (22)
 - [Immigration](#immigration) (48)
 - [Miscellaneous](#miscellaneous) (53)
-- [Technology](#technology) (40)
+- [Technology](#technology) (41)
 - [Work](#work) (48)
 
 ## Culture
@@ -57,6 +57,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 32 | On dit que voyager est indispensable dans une existence. Partagez-vous ce point de vue ? Développez votre opinion avec des arguments. | Give and defend your opinion on whether travel is essential to life. | 4 sources | 2023-11 | - |
 | 33 | Les programmes scolaires devraient accorder une place plus importante aux activités artistiques (musique, théâtre, dessin, etc.). | Give and defend your opinion on whether schools should give more space to artistic activities. | 4 sources | 2024-03 | - |
 | 34 | Trouvez-vous que les jeunes générations sont moins polies qu'autrefois ? Donnez votre avis. | The candidate must give and defend an opinion on whether today's youth are less polite than before. | 4 sources | 2024-08 | - |
+| 35 | Faudrait-il accorder davantage de place aux activités artistiques (musique, théâtre, dessin, etc.) dans les programmes scolaires ? Donnez votre avis sur cette question. | The candidate must give and defend an opinion on whether schools should focus more on arts. | 4 sources | 2024-09 | - |
 
 ## Economy
 
@@ -346,6 +347,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 38 | Certains pensent que les réseaux sociaux isolent les individus. Quel est votre avis sur cette idée ? | The candidate must give and defend an opinion on whether social media isolates people. | 4 sources | 2023-07 | - |
 | 39 | Quel regard portez-vous sur l’impact de la télévision sur la jeunesse actuelle ? | The candidate must give and defend an opinion on TV's influence on young people. | 4 sources | 2023-07 | - |
 | 40 | Les liens d'amitié noués sur Internet ont-ils autant de force que les liens familiaux ? Expliquez pourquoi. | Give and defend your opinion on whether online friendships are as strong as family bonds. | 4 sources | 2024-07 | - |
+| 41 | Certaines personnes changent très souvent de téléphone portable. Que pensez-vous de cette habitude de consommation ? | The candidate must give and defend an opinion on the habit of frequently replacing one's mobile phone. | 4 sources | 2024-09 | - |
 
 ## Work
 
