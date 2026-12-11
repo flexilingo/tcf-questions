@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-237 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+239 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,9 +13,9 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Education](#education) (29)
 - [Environment](#environment) (7)
 - [Family](#family) (10)
-- [Health](#health) (17)
+- [Health](#health) (18)
 - [Immigration](#immigration) (17)
-- [Miscellaneous](#miscellaneous) (14)
+- [Miscellaneous](#miscellaneous) (15)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -207,6 +207,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 15 | Tu partages ton expérience d'une salle de sport dans un article de blog, en décrivant l'atmosphère, les équipements et l'accompagnement, et en donnant ton avis sur la qualité de cette expérience. | Write a blog post about your gym experience, describing atmosphere, equipment, coaching and your opinion. | 1 source | 2025-02 | - |
 | 16 | Vous avez visité une salle de sport récemment et vous laissez votre avis sur son site internet. | Writing: leave your opinion on a gym's website after a recent visit. | 1 source | 2025-09 | - |
 | 17 | Pendant une semaine entière, vous avez utilisé exclusivement les transports en commun. Racontez cette expérience en la comparant à vos habitudes antérieures. | Recount a week using only public transport, comparing it to your previous habits. | 1 source | 2026-01 | - |
+| 18 | Un inconnu vous a rendu un grand service dans les transports en commun. Racontez cette rencontre et expliquez en quoi elle vous a marqué. | Tell the story of a stranger who helped you a lot on public transport and explain why it left a mark on you. | 1 source | 2026-02 | - |
 
 ## Immigration
 
@@ -248,6 +249,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 12 | Rédigez un article de blog sur une brocante que vous avez visitée récemment. | Writing: blog post about a flea market you recently visited. | 1 source | 2025-12 | - |
 | 13 | Depuis le début de l'année, vous tentez de vous déplacer sans voiture. Racontez cette expérience sur votre blog et précisez ce qui s'est révélé simple ou compliqué. | Blog post recounting your experience trying to live without a car, noting what was easy or hard. | 1 source | 2026-01 | - |
 | 14 | Vous avez participé à un cours de cuisine avec des inconnus. Racontez comment s'est déroulée cette séance et ce que vous en retenez. | Recount a cooking class with strangers and what you took away from it. | 1 source | 2026-01 | - |
+| 15 | Vous avez appris le patin à glace en compagnie d'un proche. Racontez vos premiers essais et décrivez les moments les plus drôles. | Tell the story of learning to ice-skate with a close relative or friend and describe the funniest moments. | 1 source | 2026-02 | - |
 
 ## Technology
 

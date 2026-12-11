@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-356 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+358 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,11 +13,11 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Education](#education) (49)
 - [Environment](#environment) (33)
 - [Family](#family) (38)
-- [Health](#health) (38)
+- [Health](#health) (39)
 - [Immigration](#immigration) (3)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (23)
-- [Work](#work) (71)
+- [Work](#work) (72)
 
 ## Culture
 
@@ -294,6 +294,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 36 | Les habitudes alimentaires ont une influence déterminante sur la santé générale d'une personne. Une alimentation variée et équilibrée, comprenant fruits, légumes, protéines maigres et céréales complètes, contribue à maintenir un poids sain, à prévenir les maladies chroniques, et à améliorer le niveau d'énergie ainsi que l'humeur. Par ailleurs, des repas pris à heures régulières favorisent un bon métabolisme et limitent les envies de grignotage. | Rewrite the document about healthy eating habits benefiting overall health. | 1 source | 2024-07 | - |
 | 37 | Toutefois, certaines habitudes alimentaires peuvent nuire à la santé. Ainsi, un excès de sucre, de sel ou de graisses saturées favorise des problèmes tels que l'obésité, les maladies cardiovasculaires et le diabète. De même, des horaires de repas irréguliers peuvent dérégler le métabolisme. Enfin, des habitudes comme manger devant l'écran encouragent à trop manger. Adopter une alimentation saine et équilibrée reste donc essentiel. | Rewrite the document about harmful eating habits and their health risks. | 1 source | 2024-07 | - |
 | 38 | Adrian : Les consultations médicales à distance constituent une solution pratique et efficace pour prendre soin de sa santé. Grâce à elles, on évite les longues attentes et le stress liés aux visites en établissement de santé. Le temps ainsi gagné peut être consacré à d'autres priorités : travail, famille, loisirs. La téléconsultation rend aussi les soins accessibles aux personnes ayant des difficultés à se déplacer. Cette avancée médicale facilite la prise en charge et améliore la qualité de vie, en permettant à chacun de mieux gérer son emploi du temps. | Present Adrian's viewpoint favoring remote medical appointments. | 1 source | 2025-01 | - |
+| 39 | Depuis quelques années, les municipalités encouragent l'usage du vélo en ville, présenté comme plus écologique et silencieux que l'automobile. Mais rouler à vélo en ville n'est-il pas risqué ? Parmi les cyclistes français, 88 % admettent ne pas toujours respecter le code de la route. Résultat : les accidents impliquant des cyclistes se multiplient. Autant privilégier la voiture ! | Second text: cycling in cities is dangerous because cyclists often break traffic rules, leading to more accidents. | 1 source | 2025-01 | - |
 
 ## Immigration
 
@@ -424,6 +425,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 69 | Malgré les efforts pour atteindre la parité dans les entreprises et les collectivités, certains métiers, comme celui de sage-femme, restent très majoritairement féminins. Ce constat interroge sur la manière dont les rôles sont répartis dans nos sociétés. D'une part, il importe de valoriser les professions à dominante féminine, tant elles sont essentielles au bien-être collectif. D'autre part, l'idée selon laquelle les femmes devraient se limiter à certains métiers pour élever leurs enfants persiste dans certains esprits. Cette vision freine leur épanouissement professionnel et perpétue des inégalités. Il est donc essentiel de défendre l'idée que toute personne, homme ou femme, peut prétendre à n'importe quelle carrière sans être enfermée dans des stéréotypes de genre. | The candidate must compare two texts with opposing views on gender equality in professions and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 70 | Les avis divergent sur les salaires des sportifs : seule une minorité parvient au niveau professionnel. Cela suffit-il à justifier leur fortune ? Certains estiment que ces rémunérations élevées s'expliquent par la brièveté de leur carrière et la rareté de leur talent. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
 | 71 | Les rémunérations très élevées des athlètes de haut niveau font débat. Chaque saison, ils empochent des sommes considérables grâce aux contrats de sponsoring. Ces revenus sont-ils compatibles avec les valeurs de partage propres au sport ? Pour beaucoup, cela paraît injustifiable, surtout dans un contexte de chômage important. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
+| 72 | Dans beaucoup de pays, les femmes ont moins facilement accès que les hommes au monde professionnel et à la vie politique. Pour combler cet écart et encourager la parité, certains gouvernements imposent des quotas hommes-femmes dans les administrations et la fonction publique, obligeant ces institutions à employer autant de femmes que d'hommes. Grâce à ces mesures, davantage de femmes accèdent à des postes de responsabilité, et les mentalités changent peu à peu face au fait d'être dirigé par une femme. | First text: gender quotas in public administration help achieve parity and change attitudes. | 1 source | 2025-01 | - |
 
 ---
 

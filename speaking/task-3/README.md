@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-333 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+335 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,11 +13,11 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Education](#education) (35)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
-- [Health](#health) (22)
+- [Health](#health) (23)
 - [Immigration](#immigration) (48)
 - [Miscellaneous](#miscellaneous) (53)
 - [Technology](#technology) (41)
-- [Work](#work) (48)
+- [Work](#work) (49)
 
 ## Culture
 
@@ -191,6 +191,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 20 | Pour être en bonne santé, l’essentiel est-il d’avoir une alimentation équilibrée ? Quel est votre avis sur ce sujet ? | Give and defend your opinion on whether balanced eating is the key to good health. | 5 sources | 2025-10 | - |
 | 21 | Selon vous, habiter en ville engendre-t-il forcément du stress ? Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living in a city always causes stress. | 4 sources | 2024-07 | - |
 | 22 | À votre avis, vivre en ville génère-t-il davantage de stress que vivre à la campagne ? Donnez votre opinion. | Say whether city life is more stressful than country life and justify your opinion. | 4 sources | 2024-07 | - |
+| 23 | Pour préserver sa santé, faut-il obligatoirement manger uniquement bio ? Êtes-vous d'accord avec cette idée ? | The candidate must give and defend an opinion on whether everyone should eat organic food. | 4 sources | 2024-10 | - |
 
 ## Immigration
 
@@ -401,6 +402,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 46 | Est-ce le rôle des entreprises d'aider les nouveaux employés à s'intégrer plus aisément ? Êtes-vous d'accord avec cette affirmation ? | Give and defend your opinion on whether companies should help new employees integrate. | 4 sources | 2024-02 | - |
 | 47 | Pour bien fonctionner, une entreprise doit-elle accorder la priorité au bien-être de ses salariés ? Quel est votre avis ? | Give and defend your opinion on whether employee well-being should be a company's top priority. | 4 sources | 2024-05 | - |
 | 48 | Avoir vécu une expérience professionnelle ou universitaire à l'étranger est indispensable pour réussir sa carrière. Partagez-vous cette affirmation ? | Give and defend your opinion on whether international experience is necessary for career success. | 4 sources | 2024-07 | - |
+| 49 | Selon vous, quelles mesures les entreprises devraient-elles mettre en place pour faciliter l'intégration des nouvelles recrues ? | The candidate must give and defend an opinion on how companies should help new employees integrate. | 4 sources | 2024-09 | - |
 
 ---
 

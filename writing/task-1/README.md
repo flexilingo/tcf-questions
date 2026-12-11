@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-256 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+258 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,8 +12,8 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (15)
 - [Education](#education) (43)
 - [Environment](#environment) (3)
-- [Family](#family) (36)
-- [Health](#health) (22)
+- [Family](#family) (37)
+- [Health](#health) (23)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (34)
 - [Technology](#technology) (4)
@@ -207,6 +207,7 @@ A message to one or more people, 60 to 120 words.
 | 34 | Invitez votre ami(e) à faire une balade photo hivernale dans votre quartier. Précisez l'itinéraire, la date et le matériel nécessaire. | Invite a friend to a winter photo walk, giving the route, date, and equipment needed. | 1 source | 2026-01 | - |
 | 35 | Rédigez un courriel pour répondre à votre ami(e) qui prévoit de passer le week-end dans votre ville. | Write an email replying to a friend who will spend the weekend in your city. | 1 source | 2026-01 | - |
 | 36 | Sollicitez un ami ou une amie pour qu'il/elle vienne avec vous faire du bénévolat un matin dans une banque alimentaire. Précisez comment cela se déroulera et où vous vous retrouverez. | Ask a friend to join you for a morning of volunteering at a food bank, explaining the organization and meeting point. | 1 source | 2026-01 | - |
+| 37 | Écrivez à vos voisins pour organiser une réunion sur le déblaiement de la neige et l'entretien des espaces communs. | Write to neighbors to organize a meeting about snow removal and maintenance of shared spaces. | 1 source | 2026-01 | - |
 
 ## Health
 
@@ -234,6 +235,7 @@ A message to one or more people, 60 to 120 words.
 | 20 | La province a mis en place des abonnements de transport en commun à tarif réduit pour les jeunes. Rédigez un courriel à un ami/une amie pour lui annoncer cette nouvelle et donner votre avis. | Writing: write an email to a friend about a new reduced-price public transit pass for young people and give your opinion (60-120 words). | 1 source | 2025-07 | - |
 | 21 | Vous venez de débuter une nouvelle activité de loisir (danse, sport, peinture, etc.). Écrivez un message à vos amis pour partager cette expérience et donner votre opinion sur cette activité. | The candidate must write a message to friends describing a new hobby and giving their opinion on it. | 1 source | 2025-11 | - |
 | 22 | « Coucou ! Je me réjouis de passer la journée avec toi demain ! Le parc d'attractions où tu veux aller, il est comment ? À plus, Léna. » Répondez à votre amie Léna en décrivant le parc (prix d'entrée, attractions, etc.) et en précisant l'organisation de la sortie (heure de rendez-vous, moyen de transport, etc.). | Reply to a friend describing a leisure park (prices, activities) and organizing the outing (time, transport). | 1 source | 2025-11 | - |
+| 23 | Suite à une hausse récente des tarifs des transports en commun dans votre ville, écrivez un courriel à un responsable de la société de transport pour exprimer votre mécontentement et proposer une solution. | Writing: write an email to a transit company representative expressing dissatisfaction over a fare increase and suggesting a solution. | 1 source | 2026-02 | - |
 
 ## Immigration
 

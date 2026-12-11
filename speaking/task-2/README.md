@@ -4,18 +4,18 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-356 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+358 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (66)
 - [Economy](#economy) (26)
-- [Education](#education) (62)
+- [Education](#education) (63)
 - [Environment](#environment) (7)
 - [Family](#family) (83)
 - [Health](#health) (22)
 - [Immigration](#immigration) (9)
-- [Miscellaneous](#miscellaneous) (19)
+- [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
 - [Work](#work) (57)
 
@@ -187,6 +187,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 60 | J'ai mis une annonce car je cherche quelqu'un pour accompagner mes enfants à l'école. Vous répondez à cette annonce et nous nous rencontrons. Posez-moi des questions pour comprendre en quoi consistera votre mission (horaires, école, tâches, etc.). | The candidate must ask questions about a childcare/school-accompaniment job they applied for. | 5 sources | 2026-03 | - |
 | 61 | Je suis un(e) ami(e) et je pars en vacances ; pendant ce temps, vous gardez mon chien. Posez-moi des questions afin de savoir comment bien vous occuper de lui (nourriture, soins, promenades, etc.). | The candidate must ask questions about how to take care of a friend's dog while they're away. | 4 sources | 2023-08 | - |
 | 62 | Je travaille dans un centre sportif. Vous souhaitez trouver une activité pour occuper vos loisirs. Posez-moi des questions sur les activités disponibles. | The candidate must ask questions to a sports center employee about available activities. | 4 sources | 2023-09 | - |
+| 63 | Je travaille comme réceptionniste d'hôtel et vous souhaitez connaître les services proposés. Posez-moi des questions (tarifs, prestations, etc.). | The candidate must ask a hotel receptionist questions about available services. | 4 sources | 2024-10 | - |
 
 ## Environment
 
@@ -352,6 +353,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 17 | Je suis votre ami. Je viens tout juste de m'installer au Canada. Posez-moi des questions. | Ask the examiner (your friend) questions about their recent move to Canada. | 4 sources | 2023-02 | - |
 | 18 | Je suis employé(e) dans une agence de location de chambres. Vous êtes intéressé(e) par une location et vous me posez des questions à ce sujet. | The candidate must ask questions to a room rental agency employee. | 4 sources | 2023-07 | - |
 | 19 | Nous faisons connaissance dans une gare. Curieux(se) de ma passion pour la montagne, posez-moi des questions pour en apprendre davantage à ce sujet. | Ask the examiner (playing a stranger met at a station) questions about their passion for mountains. | 4 sources | 2024-02 | - |
+| 20 | Je suis votre ami(e), je propose du covoiturage et cela vous intéresse. Posez-moi des questions (itinéraires, prix, disponibilités, etc.). | The candidate must ask a friend questions about a carpooling offer. | 4 sources | 2024-10 | - |
 
 ## Technology
 
