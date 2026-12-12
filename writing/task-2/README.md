@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-239 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+241 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (93)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
-- [Environment](#environment) (7)
+- [Environment](#environment) (8)
 - [Family](#family) (10)
 - [Health](#health) (18)
 - [Immigration](#immigration) (17)
-- [Miscellaneous](#miscellaneous) (15)
+- [Miscellaneous](#miscellaneous) (16)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -143,20 +143,20 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 12 | Sur votre blog, racontez comment s'est déroulé votre apprentissage d'une langue étrangère. | Write a blog post about your experience learning a foreign language. | 2 sources | 2025-04 | - |
 | 13 | Vous avez suivi un cours de langue. Sur un forum en ligne, vous écrivez un article où vous racontez votre expérience (endroit, déroulement, durée, etc.) et donnez votre avis sur ce cours. | Write a forum article about a language course you took, describing it and giving your opinion. | 2 sources | 2025-04 | - |
 | 14 | Un forum en ligne invite ses membres à partager leur expérience d'apprentissage des langues étrangères. Rédigez un message pour ce forum dans lequel vous racontez comment vous avez appris le français, ou une autre langue, et expliquez en quoi il est important, selon vous, d'apprendre des langues étrangères. | Write a forum post recounting how you learned French (or another language) and explaining why learning foreign languages matters. | 2 sources | 2025-05 | - |
-| 15 | Sur un forum, vous exposez votre point de vue sur la manière et les raisons d'apprendre une langue étrangère. | Write a 120-150 word forum post giving your opinion on how and why to learn a foreign language. | 1 source | 2021-01 | - |
-| 16 | Vous avez participé à des cours de langue ; racontez comment s'est déroulée votre première semaine (emploi du temps, contenu des cours, activités). | Write a text sharing your first week experience of language classes (schedule, courses, activities). | 1 source | 2023-12 | - |
-| 17 | Vous venez de commencer vos études à l'université de Montréal. Écrivez à un ami ou une amie pour lui raconter votre première semaine sur le campus. | Write a message to a friend about your first week at university in Montreal. | 1 source | 2024-01 | - |
-| 18 | Suite à un cours de langue qui n'a pas répondu à vos attentes, écrivez une note au directeur de l'institut pour lui exposer vos remarques et vos propositions d'amélioration, en 60 à 120 mots. | Write a note to a language school director with feedback and suggestions after an unsatisfactory course. | 1 source | 2024-04 | - |
-| 19 | Suite à une formation en ligne insatisfaisante, écrivez à l'organisateur pour faire le bilan de votre expérience et lui suggérer des améliorations, en 60 à 120 mots. | Write to an online course organizer summarizing your experience and suggesting improvements. | 1 source | 2024-05 | - |
-| 20 | Vous avez participé à un séjour dans un établissement spécialisé dans l'enseignement des langues. Rédigez un article pour votre site personnel afin de raconter cette expérience et de donner vos impressions. | Write a personal website article sharing your experience and impressions of a language-learning program you attended. | 1 source | 2025-04 | - |
-| 21 | Vous publiez un message sur un forum racontant votre expérience d'apprentissage d'une langue étrangère et expliquant pourquoi apprendre une langue étrangère est important. | Writing: post on a forum about your experience learning a foreign language and why it matters. | 1 source | 2025-07 | - |
-| 22 | Sur un forum de discussion, rédigez un message où vous racontez votre expérience personnelle et vos impressions concernant l'apprentissage d'une langue étrangère. | Write a forum post sharing your personal experience and impressions of learning a foreign language. | 1 source | 2025-09 | - |
-| 23 | Vous rédigez un texte racontant votre expérience d'un cours suivi en ligne avec des participants d'un autre pays. | Writing: write about your experience of an online class with people from another country. | 1 source | 2025-09 | - |
-| 24 | Vous avez commencé des cours de langue. Racontez votre première semaine (emploi du temps, contenu des cours, activités proposées), entre 120 et 150 mots. | Write 120-150 words recounting your first week of language classes (schedule, lessons, activities). | 1 source | 2025-11 | - |
-| 25 | Vous rédigez un rapport sur un cours que vous avez suivi (de langue ou d'une autre matière) en indiquant ce qui vous a plu et ce qui ne vous a pas plu. | Write a report on a course you took, describing what you liked and disliked about it. | 1 source | 2025-12 | - |
-| 26 | Vous rédigez un texte décrivant votre méthode pour apprendre le français. | Writing: describe your method for learning French. | 1 source | 2025-12 | - |
-| 27 | Vous rédigez un texte sur un cours ou une activité que vous avez suivi, en précisant ce qui vous a plu et ce qui vous a moins plu. | Writing: write about a course or activity you took, explaining what you liked and disliked. | 1 source | 2025-12 | - |
-| 28 | Vous êtes à la recherche d'un(e) partenaire sportif(ve). Publiez une annonce sur le forum des étudiants de votre établissement en mentionnant vos disponibilités. | Post a message looking for a sports partner, stating your availability. | 1 source | 2025-12 | - |
+| 15 | Vous êtes à la recherche d'un(e) partenaire sportif(ve). Publiez une annonce sur le forum des étudiants de votre établissement en mentionnant vos disponibilités. | Post a message looking for a sports partner, stating your availability. | 2 sources | 2025-12 | - |
+| 16 | Sur un forum, vous exposez votre point de vue sur la manière et les raisons d'apprendre une langue étrangère. | Write a 120-150 word forum post giving your opinion on how and why to learn a foreign language. | 1 source | 2021-01 | - |
+| 17 | Vous avez participé à des cours de langue ; racontez comment s'est déroulée votre première semaine (emploi du temps, contenu des cours, activités). | Write a text sharing your first week experience of language classes (schedule, courses, activities). | 1 source | 2023-12 | - |
+| 18 | Vous venez de commencer vos études à l'université de Montréal. Écrivez à un ami ou une amie pour lui raconter votre première semaine sur le campus. | Write a message to a friend about your first week at university in Montreal. | 1 source | 2024-01 | - |
+| 19 | Suite à un cours de langue qui n'a pas répondu à vos attentes, écrivez une note au directeur de l'institut pour lui exposer vos remarques et vos propositions d'amélioration, en 60 à 120 mots. | Write a note to a language school director with feedback and suggestions after an unsatisfactory course. | 1 source | 2024-04 | - |
+| 20 | Suite à une formation en ligne insatisfaisante, écrivez à l'organisateur pour faire le bilan de votre expérience et lui suggérer des améliorations, en 60 à 120 mots. | Write to an online course organizer summarizing your experience and suggesting improvements. | 1 source | 2024-05 | - |
+| 21 | Vous avez participé à un séjour dans un établissement spécialisé dans l'enseignement des langues. Rédigez un article pour votre site personnel afin de raconter cette expérience et de donner vos impressions. | Write a personal website article sharing your experience and impressions of a language-learning program you attended. | 1 source | 2025-04 | - |
+| 22 | Vous publiez un message sur un forum racontant votre expérience d'apprentissage d'une langue étrangère et expliquant pourquoi apprendre une langue étrangère est important. | Writing: post on a forum about your experience learning a foreign language and why it matters. | 1 source | 2025-07 | - |
+| 23 | Sur un forum de discussion, rédigez un message où vous racontez votre expérience personnelle et vos impressions concernant l'apprentissage d'une langue étrangère. | Write a forum post sharing your personal experience and impressions of learning a foreign language. | 1 source | 2025-09 | - |
+| 24 | Vous rédigez un texte racontant votre expérience d'un cours suivi en ligne avec des participants d'un autre pays. | Writing: write about your experience of an online class with people from another country. | 1 source | 2025-09 | - |
+| 25 | Vous avez commencé des cours de langue. Racontez votre première semaine (emploi du temps, contenu des cours, activités proposées), entre 120 et 150 mots. | Write 120-150 words recounting your first week of language classes (schedule, lessons, activities). | 1 source | 2025-11 | - |
+| 26 | Vous rédigez un rapport sur un cours que vous avez suivi (de langue ou d'une autre matière) en indiquant ce qui vous a plu et ce qui ne vous a pas plu. | Write a report on a course you took, describing what you liked and disliked about it. | 1 source | 2025-12 | - |
+| 27 | Vous rédigez un texte décrivant votre méthode pour apprendre le français. | Writing: describe your method for learning French. | 1 source | 2025-12 | - |
+| 28 | Vous rédigez un texte sur un cours ou une activité que vous avez suivi, en précisant ce qui vous a plu et ce qui vous a moins plu. | Writing: write about a course or activity you took, explaining what you liked and disliked. | 1 source | 2025-12 | - |
 | 29 | Le gouvernement vient de lancer un nouveau programme incitant à installer des panneaux solaires sur les toits des habitations. Vous avez assisté à une séance d'information. Rédigez un article pour le site de votre association de quartier, relatant votre expérience et donnant votre opinion sur l'initiative. | Writing: write an article for a neighborhood association's website about attending an information session on a solar-panel program, sharing your experience and opinion. | 1 source | 2026-02 | - |
 
 ## Environment
@@ -170,6 +170,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 5 | Acheter des vêtements neufs constitue un comportement irresponsable. | Writing: argue that buying new clothes is an irresponsible act. | 1 source | 2025-07 | - |
 | 6 | Vous avez pris part à une opération de nettoyage d'une rivière organisée par une association écologique. Rédigez un article pour le site de l'association racontant votre expérience et encourageant d'autres personnes à participer aux prochaines opérations. | Writing: write an article for an association's website about a river clean-up day, sharing your experience and encouraging others to join (120-150 words). | 1 source | 2025-07 | - |
 | 7 | Votre ville a instauré un système de tri des déchets plus rigoureux afin d'améliorer le recyclage. Membre d'une association locale de protection de l'environnement, rédigez un article (120-150 mots) pour son bulletin décrivant ce nouveau système, votre expérience, et invitant les autres membres à s'impliquer. | Writing: write a 120-150 word article for a local environmental association's newsletter about a new waste-sorting system, sharing your experience and encouraging participation. | 1 source | 2026-01 | - |
+| 8 | Vous avez fait du bénévolat pendant une journée dans un refuge pour animaux. Décrivez cette expérience et ce qu'elle vous a appris. | Describe a day spent volunteering at an animal shelter and what you learned from it. | 1 source | 2026-02 | - |
 
 ## Family
 
@@ -195,10 +196,10 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 3 | Vous avez vu cette annonce. Rédigez un article destiné aux lecteurs du site « www.manger-international.com », dans lequel vous expliquerez les habitudes alimentaires des habitants de votre pays et préciserez celles que vous appréciez ou non, et pourquoi. | Write an article for a website about your country's eating habits, saying which you like or dislike and why. | 4 sources | 2023-06 | - |
 | 4 | Vous êtes allé(e) assister à une compétition sportive. Décrivez cette expérience dans un article publié sur le blog de votre site web (ambiance, organisation, préparatifs, réactions des supporters, etc.). | The candidate must write a blog article about attending a sporting event, describing atmosphere, preparations and fans' reactions. | 4 sources | 2024-07 | - |
 | 5 | www.manger-international.com Ce mois-ci, notre dossier porte sur les habitudes alimentaires à travers le monde. Partagez-nous la façon dont on mange dans votre pays ! Les dix premiers témoignages reçus seront publiés sur notre site ! Après avoir lu cette annonce, rédigez un article destiné aux lecteurs du site « www.manger-international.com ». Décrivez les habitudes alimentaires des habitants de votre pays et précisez celles que vous appréciez ou non, et pour quelles raisons. | The candidate must write an article for a website describing eating habits in their country and explaining which habits they like or dislike and why. | 4 sources | 2024-08 | - |
-| 6 | Vous avez commencé une nouvelle activité sportive. Racontez cette expérience et incitez les autres à s'y mettre également. | Describe your experience starting a sport and encourage others to try it too. | 3 sources | 2023-04 | - |
-| 7 | Vous pratiquez un sport au sein d'un club et vous venez de gagner une compétition. Écrivez un courriel à vos amis pour leur raconter cet événement et leur annoncer votre victoire. | Write an email to friends telling them about winning a sports competition at your club. | 3 sources | 2023-04 | - |
-| 8 | Vous avez participé à une compétition sportive : rédigez un article (blog, magazine, etc.) en précisant le lieu, la date et l'organisation de l'événement. | Write an article about a sports competition you took part in, giving place, date and organization. | 3 sources | 2024-10 | - |
-| 9 | Vous venez de vous lancer dans une nouvelle activité de loisir, par exemple la danse, la peinture ou un sport ; rédigez un message à vos amis pour leur raconter cette première expérience et dire ce que vous en pensez. | Write a message to friends telling them about a new leisure activity you have started and giving your opinion of it. | 3 sources | 2025-11 | - |
+| 6 | Vous venez de vous lancer dans une nouvelle activité de loisir, par exemple la danse, la peinture ou un sport ; rédigez un message à vos amis pour leur raconter cette première expérience et dire ce que vous en pensez. | Write a message to friends telling them about a new leisure activity you have started and giving your opinion of it. | 4 sources | 2025-11 | - |
+| 7 | Vous avez commencé une nouvelle activité sportive. Racontez cette expérience et incitez les autres à s'y mettre également. | Describe your experience starting a sport and encourage others to try it too. | 3 sources | 2023-04 | - |
+| 8 | Vous pratiquez un sport au sein d'un club et vous venez de gagner une compétition. Écrivez un courriel à vos amis pour leur raconter cet événement et leur annoncer votre victoire. | Write an email to friends telling them about winning a sports competition at your club. | 3 sources | 2023-04 | - |
+| 9 | Vous avez participé à une compétition sportive : rédigez un article (blog, magazine, etc.) en précisant le lieu, la date et l'organisation de l'événement. | Write an article about a sports competition you took part in, giving place, date and organization. | 3 sources | 2024-10 | - |
 | 10 | Vous avez pris part à une compétition sportive. Rédigez un article de blog pour raconter cette expérience. | The candidate must write a blog article recounting participation in a sports competition. | 2 sources | 2022-08 | - |
 | 11 | Vous avez assisté à un festival (gastronomie, musique, sport). Racontez sur votre blog ce que vous avez apprécié et ce qui vous a déplu, en 120 à 150 mots. | The candidate must write a blog post about what they liked and disliked at a festival. | 2 sources | 2023-11 | - |
 | 12 | Je sais que tu fréquentes une salle de sport. Qu'en penses-tu ? Peux-tu m'en dire davantage ? J'aimerais savoir si elle te convient vraiment ! | Ask the examiner questions to find out about the gym they attend and whether it is good. | 2 sources | 2024-05 | - |
@@ -250,6 +251,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 13 | Depuis le début de l'année, vous tentez de vous déplacer sans voiture. Racontez cette expérience sur votre blog et précisez ce qui s'est révélé simple ou compliqué. | Blog post recounting your experience trying to live without a car, noting what was easy or hard. | 1 source | 2026-01 | - |
 | 14 | Vous avez participé à un cours de cuisine avec des inconnus. Racontez comment s'est déroulée cette séance et ce que vous en retenez. | Recount a cooking class with strangers and what you took away from it. | 1 source | 2026-01 | - |
 | 15 | Vous avez appris le patin à glace en compagnie d'un proche. Racontez vos premiers essais et décrivez les moments les plus drôles. | Tell the story of learning to ice-skate with a close relative or friend and describe the funniest moments. | 1 source | 2026-02 | - |
+| 16 | Vous vous êtes mis à planifier vos repas pour toute la semaine. Expliquez comment vous vous y êtes pris et jugez les résultats obtenus. | Explain how you started planning your weekly meals and evaluate the results. | 1 source | 2026-02 | - |
 
 ## Technology
 

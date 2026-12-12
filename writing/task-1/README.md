@@ -4,15 +4,15 @@
 
 A message to one or more people, 60 to 120 words.
 
-258 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+260 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (67)
+- [Culture](#culture) (68)
 - [Economy](#economy) (15)
 - [Education](#education) (43)
 - [Environment](#environment) (3)
-- [Family](#family) (37)
+- [Family](#family) (38)
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (34)
@@ -90,6 +90,7 @@ A message to one or more people, 60 to 120 words.
 | 65 | « École de musique ! Animations gratuites, concerts et jeux. Rendez-vous vendredi à partir de 9 heures. » Vous avez assisté à cet événement. Écrivez un message à vos amis pour raconter votre expérience et donner votre opinion sur cette journée. | Write a message to friends describing an event you attended and giving your opinion about it. | 1 source | 2025-12 | - |
 | 66 | Informez votre entourage qu'une bourse d'échange de livres est organisée par la médiathèque de votre quartier. Communiquez les détails pratiques et encouragez-les à y participer. | Announce to your circle a book-swap event organized by the library, giving practical details and inviting them to join. | 1 source | 2026-01 | - |
 | 67 | Vous répondez à ce message publié sur le forum. Vous présentez votre pays et sa culture, en essayant de susciter chez les internautes l'envie de le visiter. | Write a forum reply describing your country and culture to make people want to visit it. | 1 source | 2026-01 | - |
+| 68 | Vous avez participé à un concours de cuisine. Pour le site internet de votre association, vous écrivez un article racontant le déroulement de la journée et expliquant ce qui vous a plu ou déplu dans cette expérience. | Write a short article about taking part in a cooking competition, recounting the day and saying what you liked or disliked. | 1 source | 2026-02 | - |
 
 ## Economy
 
@@ -208,6 +209,7 @@ A message to one or more people, 60 to 120 words.
 | 35 | Rédigez un courriel pour répondre à votre ami(e) qui prévoit de passer le week-end dans votre ville. | Write an email replying to a friend who will spend the weekend in your city. | 1 source | 2026-01 | - |
 | 36 | Sollicitez un ami ou une amie pour qu'il/elle vienne avec vous faire du bénévolat un matin dans une banque alimentaire. Précisez comment cela se déroulera et où vous vous retrouverez. | Ask a friend to join you for a morning of volunteering at a food bank, explaining the organization and meeting point. | 1 source | 2026-01 | - |
 | 37 | Écrivez à vos voisins pour organiser une réunion sur le déblaiement de la neige et l'entretien des espaces communs. | Write to neighbors to organize a meeting about snow removal and maintenance of shared spaces. | 1 source | 2026-01 | - |
+| 38 | Vous invitez un ami ou une amie à passer un moment dans un café-jeux de société. Précisez le lieu, la date, les jeux ou activités proposés et le budget prévu. | Write a message inviting a friend to a board-game café, giving the place, date, activities, and budget. | 1 source | 2026-02 | - |
 
 ## Health
 
@@ -244,8 +246,8 @@ A message to one or more people, 60 to 120 words.
 | 1 | Bonjour, bonne nouvelle, j'ai reçu mon visa pour le Canada ! J'arriverai le 3 mars. Pourrais-tu m'aider à réserver un hôtel pour ma première semaine ? Merci beaucoup. Matthias. Vous avez trouvé un hôtel pour Matthias. Écrivez-lui un courriel dans lequel vous présentez l'hôtel et lui donnez toutes les informations nécessaires (emplacement, prix, etc.). | The candidate must write an email to a friend presenting a hotel found for them, with all useful details. | 7 sources | 2023-05 | - |
 | 2 | Vous comptez déménager et avez déniché un appartement. Vous souhaitez en informer un ami en précisant les caractéristiques du logement : nombre de pièces, situation géographique et loyer. | The candidate must write a message informing a friend about a new apartment they found, giving details like rooms, location and price. | 6 sources | 2023-04 | - |
 | 3 | Vous êtes parti(e) à l'étranger dans le cadre d'un séjour organisé par une agence de voyage et vous avez été déçu(e) par les prestations fournies. Écrivez à l'agence pour raconter votre expérience et donner votre avis sur ce séjour. | Write a message to a travel agency describing a disappointing organized trip and giving an opinion. | 3 sources | 2025-11 | - |
-| 4 | Répondez à Justine en respectant ces consignes : - Racontez un séjour d'études que vous avez effectué dans un autre pays. - Précisez pourquoi cette expérience a été, selon vous, positive ou négative. | Reply to Justine describing a study-abroad experience and explaining whether it was positive or negative. | 2 sources | 2024-11 | - |
-| 5 | Vous débarquez dans un nouveau pays. Écrivez à vos amis pour leur raconter votre arrivée et vos toutes premières impressions. | The candidate must write a message describing their arrival and first impressions in a new country. | 2 sources | 2025-12 | - |
+| 4 | Vous débarquez dans un nouveau pays. Écrivez à vos amis pour leur raconter votre arrivée et vos toutes premières impressions. | The candidate must write a message describing their arrival and first impressions in a new country. | 3 sources | 2025-12 | - |
+| 5 | Répondez à Justine en respectant ces consignes : - Racontez un séjour d'études que vous avez effectué dans un autre pays. - Précisez pourquoi cette expérience a été, selon vous, positive ou négative. | Reply to Justine describing a study-abroad experience and explaining whether it was positive or negative. | 2 sources | 2024-11 | - |
 | 6 | Vous venez de vous installer dans un pays étranger. Un ami vous écrit et souhaite que vous lui parliez de votre nouvelle ville : décrivez-la (architecture, paysages, votre logement). | Write a message to a friend describing your new city (architecture, scenery, apartment). | 1 source | 2024-05 | - |
 | 7 | Votre ami Mehdi vient d'arriver dans votre ville et souhaite des conseils sur les transports. Répondez-lui en présentant les différents moyens de circuler (bus, métro, tram), les formules d'abonnement et les tarifs. | Reply to a friend who just moved to your city, explaining transport options, subscriptions and prices. | 1 source | 2024-07 | - |
 | 8 | Matthias vient de t'annoncer une grande nouvelle : son visa pour le Canada est accepté et il débarquera le 3 mars. Il te sollicite pour lui trouver un hôtel où loger durant sa première semaine. | Write about a friend who got his Canada visa and needs help finding a hotel for his first week. | 1 source | 2025-02 | - |

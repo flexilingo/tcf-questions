@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-335 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+337 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Family](#family) (25)
 - [Health](#health) (23)
 - [Immigration](#immigration) (48)
-- [Miscellaneous](#miscellaneous) (53)
+- [Miscellaneous](#miscellaneous) (55)
 - [Technology](#technology) (41)
 - [Work](#work) (49)
 
@@ -303,6 +303,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 51 | Aimer son métier est indispensable pour l'exercer correctement. Partagez-vous ce point de vue ? Pourquoi ? | Give and defend your opinion on whether loving one's job is necessary to do it well. | 4 sources | 2024-01 | - |
 | 52 | Certains choisissent de se désintéresser complètement de la politique. Quel est votre avis sur cette attitude ? | Give and defend your opinion on people who choose not to care about politics. | 4 sources | 2024-07 | - |
 | 53 | D'après vous, pour quelles raisons certaines personnes se désintéressent-elles de la politique ? | The candidate must give and defend an opinion on why some people are not interested in politics. | 4 sources | 2024-07 | - |
+| 54 | À quoi servent réellement les zoos ? Justifiez votre réponse. | The candidate must give and defend an opinion on the usefulness of zoos. | 4 sources | 2024-10 | - |
+| 55 | Pensez-vous que l'éducation des filles doit différer de celle des garçons ? Justifiez votre réponse. | The candidate must give and defend an opinion on whether girls and boys should be raised differently. | 4 sources | 2024-12 | - |
 
 ## Technology
 

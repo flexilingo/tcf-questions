@@ -4,11 +4,11 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-358 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+360 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (45)
+- [Culture](#culture) (46)
 - [Economy](#economy) (43)
 - [Education](#education) (49)
 - [Environment](#environment) (33)
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (3)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (23)
-- [Work](#work) (72)
+- [Work](#work) (73)
 
 ## Culture
 
@@ -68,6 +68,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 43 | Aujourd'hui, le quotidien s'écoule à toute vitesse, rythmé par le travail, les enfants et les loisirs. Beaucoup optent alors pour des repas préparés, à emporter ou à consommer sur place. C'est le cas d'Annette, 28 ans, très investie dans son travail, qui aime dîner au restaurant en bonne compagnie. Cela lui permet de bien manger sans passer des heures en cuisine après une journée fatigante. Célibataire, ce mode de vie lui convient parfaitement : elle découvre de nouvelles adresses, rencontre du monde, et évite les soirées solitaires devant la télévision. Et ce constat vaut aussi pour les jeunes générations. | Rewrite the story about a woman who prefers eating out due to a busy lifestyle. | 1 source | 2024-08 | - |
 | 44 | Présentez le déroulement du séjour : les activités prévues, la destination, l'hébergement, etc. | The candidate must describe a trip's itinerary, including activities, destination and accommodation. | 1 source | 2024-11 | - |
 | 45 | Bien que des progrès notables aient été accomplis au Québec en matière d'égalité entre hommes et femmes, celles-ci se heurtent encore à des difficultés pour accéder à des postes à responsabilité et à des fonctions politiques. Certains secteurs comptent davantage de femmes dirigeantes, mais l'écart demeure, surtout dans les lieux de pouvoir. Les stéréotypes de genre et les inégalités structurelles qui persistent freinent l'accès des femmes aux postes de direction, limitant leur rôle dans la prise de décision et la vie politique. Ce manque de représentation féminine dans ces domaines clés montre qu'il faut poursuivre les efforts pour une véritable égalité des chances et lever les obstacles qui empêchent les femmes de réaliser pleinement leur potentiel. | Present the viewpoint that women still face obstacles reaching leadership and political positions. | 1 source | 2025-01 | - |
+| 46 | Je n'utilise plus les compagnies aériennes low cost ! Leurs appareils sont peu confortables, et les conditions de travail du personnel navigant me semblent difficiles, ce qui me dérange. De plus, la sécurité est-elle vraiment équivalente à celle des compagnies traditionnelles ? Selon moi, pour partir en vacances sans se ruiner, mieux vaut opter pour le train ou la voiture. Certes, on ne peut pas aller aussi loin qu'en avion, mais il existe tant de merveilles à découvrir à proximité ! Roméo, 28 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
 
 ## Economy
 
@@ -426,6 +427,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 70 | Les avis divergent sur les salaires des sportifs : seule une minorité parvient au niveau professionnel. Cela suffit-il à justifier leur fortune ? Certains estiment que ces rémunérations élevées s'expliquent par la brièveté de leur carrière et la rareté de leur talent. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
 | 71 | Les rémunérations très élevées des athlètes de haut niveau font débat. Chaque saison, ils empochent des sommes considérables grâce aux contrats de sponsoring. Ces revenus sont-ils compatibles avec les valeurs de partage propres au sport ? Pour beaucoup, cela paraît injustifiable, surtout dans un contexte de chômage important. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
 | 72 | Dans beaucoup de pays, les femmes ont moins facilement accès que les hommes au monde professionnel et à la vie politique. Pour combler cet écart et encourager la parité, certains gouvernements imposent des quotas hommes-femmes dans les administrations et la fonction publique, obligeant ces institutions à employer autant de femmes que d'hommes. Grâce à ces mesures, davantage de femmes accèdent à des postes de responsabilité, et les mentalités changent peu à peu face au fait d'être dirigé par une femme. | First text: gender quotas in public administration help achieve parity and change attitudes. | 1 source | 2025-01 | - |
+| 73 | En ville, le vélo gagne de plus en plus d'adeptes comme moyen de déplacement. Rouler à bicyclette plutôt qu'en voiture, c'est simple et sans frais. C'est également souvent plus rapide que la voiture ou le bus pour les trajets de moins de huit kilomètres ! Enfin, se rendre au travail à vélo permet de faire du sport pendant ses trajets. Vous serez étonné des bienfaits sur votre forme physique, votre concentration au bureau, et même votre humeur. Lancez-vous, vous ne serez pas déçu ! | First text: promoting cycling in the city as fast, free and healthy compared to cars. | 1 source | 2025-01 | - |
 
 ---
 

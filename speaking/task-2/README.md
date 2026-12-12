@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-358 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+360 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,7 +12,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (26)
 - [Education](#education) (63)
 - [Environment](#environment) (7)
-- [Family](#family) (83)
+- [Family](#family) (85)
 - [Health](#health) (22)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (20)
@@ -288,6 +288,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 81 | Je suis votre voisin(e) et je fais du yoga. Cela vous intéresse. Posez-moi des questions (inscription, prix, etc.). | Ask the examiner (playing your neighbor) questions about signing up for yoga and its price. | 4 sources | 2023-11 | - |
 | 82 | Vous jouez le rôle d'un ami. L'examinateur va bientôt recevoir des amis qui ne connaissent pas sa ville et vous pose des questions pour les aider à préparer leur séjour (restaurants, lieux à visiter, sorties, etc.). | Ask a friend questions to help plan visitors' stay in the city. | 4 sources | 2024-05 | - |
 | 83 | Je suis votre ami(e). Vous cherchez un logement à Toronto. Posez-moi des questions pour obtenir de bons conseils (budget, démarches à suivre, sites à consulter, etc.). | The candidate must ask a friend questions to get advice on finding housing in Toronto. | 4 sources | 2024-09 | - |
+| 84 | Vous discutez avec votre voisin(e). Je conduis régulièrement et je propose de partager mes trajets aller-retour en voiture. Intéressé(e), vous me posez des questions sur ce service (tarif, horaires, organisation, etc.). | The candidate must ask a neighbor questions about a carpooling arrangement. | 4 sources | 2024-10 | - |
+| 85 | Vous parlez avec un(e) ami(e). J'ai un colis à envoyer mais je ne peux pas m'en occuper, alors je vous sollicite. Posez-moi des questions afin de décider si vous acceptez de m'aider (délai, taille du colis, temps nécessaire, etc.). | The candidate must ask questions to decide whether to help a friend send a package. | 4 sources | 2024-10 | - |
 
 ## Health
 
