@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-260 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+262 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ A message to one or more people, 60 to 120 words.
 - [Family](#family) (38)
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (34)
+- [Miscellaneous](#miscellaneous) (36)
 - [Technology](#technology) (4)
 - [Work](#work) (22)
 
@@ -292,6 +292,8 @@ A message to one or more people, 60 to 120 words.
 | 32 | Un ami va bientôt arriver dans votre ville ; écrivez-lui un courriel pour lui suggérer un hôtel. | Writing: email a friend arriving soon in your city to suggest a hotel, 60-120 words. | 1 source | 2025-12 | - |
 | 33 | Écrivez un courriel à une amie pour lui proposer de vous accompagner à la salle de sport. | Writing: email a friend inviting her to the gym with you, 60-120 words. | 1 source | 2025-12 | - |
 | 34 | Un ami vous écrit qu'il aimerait trouver une activité à faire à l'intérieur. Répondez-lui en lui conseillant un atelier créatif : précisez le contenu du programme ainsi que le prix à payer. | Reply to a friend recommending an indoor creative workshop, giving the program and price. | 1 source | 2026-01 | - |
+| 35 | Vous laissez un message à votre colocataire pour lui indiquer comment s'occuper de vos plantes pendant votre absence, en précisant les précautions à respecter. | Write a message to your roommate explaining how to water your plants while you're away and what precautions to take. | 1 source | 2026-02 | - |
+| 36 | Vous parlez à votre cousin ou cousine d'un festival hivernal organisé dans votre ville et vous l'invitez à venir avec vous. | Write to your cousin about a winter festival in your city and invite them to join you. | 1 source | 2026-02 | - |
 
 ## Technology
 

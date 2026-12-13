@@ -4,17 +4,17 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-337 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+339 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (35)
-- [Economy](#economy) (9)
+- [Economy](#economy) (10)
 - [Education](#education) (35)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (23)
-- [Immigration](#immigration) (48)
+- [Immigration](#immigration) (49)
 - [Miscellaneous](#miscellaneous) (55)
 - [Technology](#technology) (41)
 - [Work](#work) (49)
@@ -72,6 +72,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 7 | En tant qu'ami(e), j'ai mangé dans un restaurant à Ottawa, et vous aimeriez le découvrir aussi. Posez-moi des questions (type de cuisine, prix, atmosphère, etc.). | The candidate must ask the examiner (playing a friend) questions about a restaurant in Ottawa. | 5 sources | 2023-07 | - |
 | 8 | Que pensez-vous des habitudes de consommation dans les pays industrialisés ? | Give and defend your opinion on consumption habits in developed countries. | 4 sources | 2022-08 | - |
 | 9 | Manger des produits biologiques est bon pour la santé. Qu'en pensez-vous ? | Give and defend your opinion on whether eating organic products is beneficial. | 4 sources | 2024-01 | - |
+| 10 | À votre avis, faudrait-il interdire les jeux d'argent et les jeux de hasard ? Expliquez pourquoi. | The candidate must give and defend an opinion on whether gambling should be banned. | 4 sources | 2024-12 | - |
 
 ## Education
 
@@ -245,6 +246,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 46 | Partir à l'étranger peut changer quelqu'un en profondeur. Qu'en pensez-vous ? | Give and defend an opinion on whether traveling abroad can transform a person. | 4 sources | 2023-10 | - |
 | 47 | Avant de s'installer dans un nouveau pays, il faut absolument en maîtriser la langue. Partagez-vous ce point de vue ? | Give and defend your opinion on whether one must know the language before immigrating to a country. | 4 sources | 2023-11 | - |
 | 48 | Pensez-vous que les jeunes parviennent aisément à apprendre une langue étrangère ? Pourquoi ? | Give and defend your opinion on whether young people easily master foreign languages. | 4 sources | 2024-07 | - |
+| 49 | Quelles raisons peuvent pousser une personne à s'installer dans un autre pays ? | The candidate must explain and defend reasons why someone would move abroad. | 4 sources | 2024-12 | - |
 
 ## Miscellaneous
 

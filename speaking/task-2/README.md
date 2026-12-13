@@ -4,20 +4,20 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-360 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+362 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (66)
 - [Economy](#economy) (26)
-- [Education](#education) (63)
+- [Education](#education) (64)
 - [Environment](#environment) (7)
 - [Family](#family) (85)
 - [Health](#health) (22)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
-- [Work](#work) (57)
+- [Work](#work) (58)
 
 ## Culture
 
@@ -188,6 +188,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 61 | Je suis un(e) ami(e) et je pars en vacances ; pendant ce temps, vous gardez mon chien. Posez-moi des questions afin de savoir comment bien vous occuper de lui (nourriture, soins, promenades, etc.). | The candidate must ask questions about how to take care of a friend's dog while they're away. | 4 sources | 2023-08 | - |
 | 62 | Je travaille dans un centre sportif. Vous souhaitez trouver une activité pour occuper vos loisirs. Posez-moi des questions sur les activités disponibles. | The candidate must ask questions to a sports center employee about available activities. | 4 sources | 2023-09 | - |
 | 63 | Je travaille comme réceptionniste d'hôtel et vous souhaitez connaître les services proposés. Posez-moi des questions (tarifs, prestations, etc.). | The candidate must ask a hotel receptionist questions about available services. | 4 sources | 2024-10 | - |
+| 64 | Je suis votre enseignant(e) de français. Vous souhaitez travailler au Canada cet été. Posez-moi des questions pour savoir comment trouver un emploi là-bas (régions, types d'emplois, salaires, etc.). | The candidate must ask the examiner, playing their French teacher, questions about finding a summer job in Canada (regions, jobs, pay, etc.). | 4 sources | 2025-01 | - |
 
 ## Environment
 
@@ -428,6 +429,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 55 | Je suis votre collègue et je vous propose de partager un logement avec moi. Posez-moi des questions sur l'appartement, les règles de cohabitation et mes habitudes quotidiennes afin de décider si vous acceptez cette colocation. | The candidate must ask the examiner (a colleague proposing to be a roommate) questions about the housing, house rules and habits to decide whether to accept. | 4 sources | 2024-07 | - |
 | 56 | Nous sommes collègues de travail. Je propose de vendre un lot de vêtements d'occasion pour enfants. Vous êtes intéressé(e) par cet achat : posez-moi des questions sur ces vêtements (tailles, prix, quantité disponible, etc.). | The candidate must ask the examiner, a colleague selling used children's clothes, questions about sizes, price and quantity. | 4 sources | 2024-07 | - |
 | 57 | Je suis un(e) ami(e) canadien(ne). Vous avez prochainement un entretien d'embauche dans une société canadienne. Posez-moi des questions afin de bien vous y préparer (tenue vestimentaire, attitude à adopter, durée prévue, etc.). | The candidate must ask a friend questions to prepare for a job interview. | 4 sources | 2024-09 | - |
+| 58 | Vous venez d'intégrer une entreprise et je suis votre nouveau (nouvelle) collègue. Nous nous croisons pour la première fois. Posez-moi des questions afin de mieux me connaître (mon poste, ma famille, mes loisirs, etc.). | The candidate must ask the examiner, playing a new colleague, questions to get to know them (job, family, hobbies, etc.). | 4 sources | 2024-12 | - |
 
 ---
 

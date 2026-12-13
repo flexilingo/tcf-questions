@@ -4,14 +4,14 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-241 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+243 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (93)
+- [Culture](#culture) (94)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
-- [Environment](#environment) (8)
+- [Environment](#environment) (9)
 - [Family](#family) (10)
 - [Health](#health) (18)
 - [Immigration](#immigration) (17)
@@ -116,6 +116,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 91 | Le retard d'un train a bouleversé le programme de l'un de vos voyages. Racontez cette journée et dites comment vous avez fait face à la situation. | Tell the story of a day when a delayed train completely disrupted your trip plans and how you reacted. | 1 source | 2026-02 | - |
 | 92 | Plutôt que de sortir, vous avez organisé une fête toute simple chez vous. Racontez cette soirée et comparez-la à une sortie au restaurant. | Tell the story of hosting a simple party at home instead of going out, comparing it to a restaurant outing. | 1 source | 2026-02 | - |
 | 93 | Que vous viviez en ville ou à la campagne, racontez votre vécu sur votre blog en comparant les avantages et les inconvénients, et donnez votre opinion personnelle. | The candidate must write a blog post comparing the pros and cons of living in the city or the countryside, with a personal opinion. | 1 source | 2026-02 | - |
+| 94 | Après un voyage à l'étranger organisé par une agence, vous envoyez un courriel à celle-ci pour partager vos impressions et votre avis. | Writing: email a travel agency about your impressions of a trip they organized. | 1 source | 2026-03 | - |
 
 ## Economy
 
@@ -171,6 +172,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 6 | Vous avez pris part à une opération de nettoyage d'une rivière organisée par une association écologique. Rédigez un article pour le site de l'association racontant votre expérience et encourageant d'autres personnes à participer aux prochaines opérations. | Writing: write an article for an association's website about a river clean-up day, sharing your experience and encouraging others to join (120-150 words). | 1 source | 2025-07 | - |
 | 7 | Votre ville a instauré un système de tri des déchets plus rigoureux afin d'améliorer le recyclage. Membre d'une association locale de protection de l'environnement, rédigez un article (120-150 mots) pour son bulletin décrivant ce nouveau système, votre expérience, et invitant les autres membres à s'impliquer. | Writing: write a 120-150 word article for a local environmental association's newsletter about a new waste-sorting system, sharing your experience and encouraging participation. | 1 source | 2026-01 | - |
 | 8 | Vous avez fait du bénévolat pendant une journée dans un refuge pour animaux. Décrivez cette expérience et ce qu'elle vous a appris. | Describe a day spent volunteering at an animal shelter and what you learned from it. | 1 source | 2026-02 | - |
+| 9 | Suite à l'annonce d'investissements massifs du Canada dans les énergies renouvelables et l'électrification des transports, vous avez visité une usine de batteries pour véhicules électriques financée par ce programme. Rédigez un billet de blog pour un site d'actualités local relatant votre visite, évaluant les retombées économiques et environnementales possibles, et donnant votre point de vue sur cette transition énergétique. | Write a blog post about visiting an EV battery factory and evaluating the impact of government green energy investment. | 1 source | 2026-03 | - |
 
 ## Family
 
