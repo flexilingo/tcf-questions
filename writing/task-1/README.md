@@ -4,20 +4,20 @@
 
 A message to one or more people, 60 to 120 words.
 
-262 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+264 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (68)
 - [Economy](#economy) (15)
 - [Education](#education) (43)
-- [Environment](#environment) (3)
+- [Environment](#environment) (4)
 - [Family](#family) (38)
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (36)
 - [Technology](#technology) (4)
-- [Work](#work) (22)
+- [Work](#work) (23)
 
 ## Culture
 
@@ -167,6 +167,7 @@ A message to one or more people, 60 to 120 words.
 | 1 | Répondez à votre ami dans un message en décrivant un lieu qui vaut le détour (ville, monument, site naturel, etc.). | Reply describing an interesting place to visit (city, monument, natural site, etc.). | 1 source | 2025-01 | - |
 | 2 | Votre municipalité lance une campagne pour promouvoir le recyclage. Vous décidez d'y participer. Écrivez à un ami/une amie pour expliquer vos motivations, vos actions prévues, et l'inviter à se joindre à vous. | Writing: write a message to a friend explaining why you joined a recycling campaign, what you will do, and inviting them to join (60-120 words). | 1 source | 2025-01 | - |
 | 3 | Vous avez passé deux jours à travailler dans une ferme. Écrivez un message à vos amis pour leur raconter le déroulement de ces journées (travaux réalisés, animaux rencontrés, ce que vous avez appris, etc.) et donnez votre impression sur cette expérience. | Write to friends recounting two days working on a farm and give your opinion of the experience. | 1 source | 2025-10 | - |
+| 4 | Vous répondez à un ami ou une amie qui vous demande de garder son animal le temps d'un week-end. Posez vos questions et expliquez comment vous allez vous organiser. | Reply to a friend asking you to look after their pet for a weekend, asking questions and explaining your plan. | 1 source | 2026-02 | - |
 
 ## Family
 
@@ -330,6 +331,7 @@ A message to one or more people, 60 to 120 words.
 | 20 | Votre entreprise cherche une salle capable d'accueillir une centaine de personnes pour la soirée de fin d'année. Vous avez déniché un lieu qui vous semble parfait et vous écrivez à votre direction pour lui en présenter les caractéristiques (emplacement, prix, prestations, etc.) | Write to your company's management with details of a venue you found for a year-end party for 100 guests. | 1 source | 2025-03 | - |
 | 21 | Écrivez à un ami pour lui raconter comment s'est déroulé votre entretien d'embauche (entreprise, salaire, poste proposé). | Write to a friend describing your job interview (company, salary, position). | 1 source | 2025-04 | - |
 | 22 | Proposez à un(e) collègue un déjeuner pour parler de vos objectifs professionnels pour la nouvelle année. Précisez le lieu et l'heure. | Invite a colleague to lunch to discuss professional goals for the new year, giving place and time. | 1 source | 2026-01 | - |
+| 23 | Vous venez de passer un entretien d'embauche. Écrivez un message pour remercier la personne qui vous a reçu(e). Vous devez évoquer brièvement le contexte de l'entretien et exprimer votre intérêt pour le poste. | The candidate must write a thank-you message after a job interview, mentioning the context and expressing motivation for the position. | 1 source | 2026-02 | - |
 
 ---
 

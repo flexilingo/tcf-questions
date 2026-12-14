@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-243 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+245 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Family](#family) (10)
 - [Health](#health) (18)
 - [Immigration](#immigration) (17)
-- [Miscellaneous](#miscellaneous) (16)
+- [Miscellaneous](#miscellaneous) (18)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -254,6 +254,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 14 | Vous avez participé à un cours de cuisine avec des inconnus. Racontez comment s'est déroulée cette séance et ce que vous en retenez. | Recount a cooking class with strangers and what you took away from it. | 1 source | 2026-01 | - |
 | 15 | Vous avez appris le patin à glace en compagnie d'un proche. Racontez vos premiers essais et décrivez les moments les plus drôles. | Tell the story of learning to ice-skate with a close relative or friend and describe the funniest moments. | 1 source | 2026-02 | - |
 | 16 | Vous vous êtes mis à planifier vos repas pour toute la semaine. Expliquez comment vous vous y êtes pris et jugez les résultats obtenus. | Explain how you started planning your weekly meals and evaluate the results. | 1 source | 2026-02 | - |
+| 17 | Vous avez appris à réparer votre vélo vous-même. Racontez cette expérience et expliquez les raisons pour lesquelles vous voulez continuer dans cette voie. | Recount how you learned to fix your own bike and explain why you want to continue doing it. | 1 source | 2026-03 | - |
+| 18 | Vous avez décidé de vous lancer dans une nouvelle activité pour vos week-ends. Présentez ce choix et livrez vos toutes premières impressions. | Present a new activity you chose for your weekends and share your first impressions. | 1 source | 2026-03 | - |
 
 ## Technology
 

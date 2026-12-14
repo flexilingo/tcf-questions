@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-362 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+364 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,12 +12,12 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (26)
 - [Education](#education) (64)
 - [Environment](#environment) (7)
-- [Family](#family) (85)
+- [Family](#family) (86)
 - [Health](#health) (22)
 - [Immigration](#immigration) (9)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
-- [Work](#work) (58)
+- [Work](#work) (59)
 
 ## Culture
 
@@ -291,6 +291,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 83 | Je suis votre ami(e). Vous cherchez un logement à Toronto. Posez-moi des questions pour obtenir de bons conseils (budget, démarches à suivre, sites à consulter, etc.). | The candidate must ask a friend questions to get advice on finding housing in Toronto. | 4 sources | 2024-09 | - |
 | 84 | Vous discutez avec votre voisin(e). Je conduis régulièrement et je propose de partager mes trajets aller-retour en voiture. Intéressé(e), vous me posez des questions sur ce service (tarif, horaires, organisation, etc.). | The candidate must ask a neighbor questions about a carpooling arrangement. | 4 sources | 2024-10 | - |
 | 85 | Vous parlez avec un(e) ami(e). J'ai un colis à envoyer mais je ne peux pas m'en occuper, alors je vous sollicite. Posez-moi des questions afin de décider si vous acceptez de m'aider (délai, taille du colis, temps nécessaire, etc.). | The candidate must ask questions to decide whether to help a friend send a package. | 4 sources | 2024-10 | - |
+| 86 | Je suis votre voisin(e) et j'anime des ateliers de jardinage dans le quartier. Vous voulez y participer : posez-moi des questions (tarif, organisation, activités proposées, etc.). | The candidate must ask a neighbor questions about joining local gardening workshops (price, format, activities, etc.). | 4 sources | 2025-01 | - |
 
 ## Health
 
@@ -430,6 +431,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 56 | Nous sommes collègues de travail. Je propose de vendre un lot de vêtements d'occasion pour enfants. Vous êtes intéressé(e) par cet achat : posez-moi des questions sur ces vêtements (tailles, prix, quantité disponible, etc.). | The candidate must ask the examiner, a colleague selling used children's clothes, questions about sizes, price and quantity. | 4 sources | 2024-07 | - |
 | 57 | Je suis un(e) ami(e) canadien(ne). Vous avez prochainement un entretien d'embauche dans une société canadienne. Posez-moi des questions afin de bien vous y préparer (tenue vestimentaire, attitude à adopter, durée prévue, etc.). | The candidate must ask a friend questions to prepare for a job interview. | 4 sources | 2024-09 | - |
 | 58 | Vous venez d'intégrer une entreprise et je suis votre nouveau (nouvelle) collègue. Nous nous croisons pour la première fois. Posez-moi des questions afin de mieux me connaître (mon poste, ma famille, mes loisirs, etc.). | The candidate must ask the examiner, playing a new colleague, questions to get to know them (job, family, hobbies, etc.). | 4 sources | 2024-12 | - |
+| 59 | Vous vous adressez à un collègue (moi), qui fréquente régulièrement une salle de sport près du bureau. Le sujet vous intéresse : interrogez-moi sur cette salle (activités proposées, tarifs, horaires, etc.). | The candidate must ask a colleague questions about a nearby gym (activities, prices, hours, etc.). | 4 sources | 2025-01 | - |
 
 ---
 

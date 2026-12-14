@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-339 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+341 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Immigration](#immigration) (49)
 - [Miscellaneous](#miscellaneous) (55)
 - [Technology](#technology) (41)
-- [Work](#work) (49)
+- [Work](#work) (51)
 
 ## Culture
 
@@ -407,6 +407,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 47 | Pour bien fonctionner, une entreprise doit-elle accorder la priorité au bien-être de ses salariés ? Quel est votre avis ? | Give and defend your opinion on whether employee well-being should be a company's top priority. | 4 sources | 2024-05 | - |
 | 48 | Avoir vécu une expérience professionnelle ou universitaire à l'étranger est indispensable pour réussir sa carrière. Partagez-vous cette affirmation ? | Give and defend your opinion on whether international experience is necessary for career success. | 4 sources | 2024-07 | - |
 | 49 | Selon vous, quelles mesures les entreprises devraient-elles mettre en place pour faciliter l'intégration des nouvelles recrues ? | The candidate must give and defend an opinion on how companies should help new employees integrate. | 4 sources | 2024-09 | - |
+| 50 | Les entreprises innovent-elles sans cesse en lançant de nouveaux produits ? Quel est votre avis sur cette question ? | The candidate must give and defend an opinion on whether companies constantly create new products. | 4 sources | 2025-01 | - |
+| 51 | Pensez-vous qu'à l'avenir les nouvelles technologies puissent se substituer au travail des êtres humains ? | The candidate must give and defend an opinion on whether new technologies could replace human labor in the future. | 4 sources | 2025-01 | - |
 
 ---
 

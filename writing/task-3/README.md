@@ -4,12 +4,12 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-362 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+364 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (46)
-- [Economy](#economy) (44)
+- [Economy](#economy) (45)
 - [Education](#education) (50)
 - [Environment](#environment) (33)
 - [Family](#family) (38)
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (3)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (23)
-- [Work](#work) (73)
+- [Work](#work) (74)
 
 ## Culture
 
@@ -118,6 +118,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 42 | Rédigez un texte comparant deux avis sur les séjours tout compris, l'un vantant leur côté pratique et sans souci, l'autre dénonçant leur impact négatif sur l'environnement et l'économie locale, en 120 à 180 mots. | Compare two opposing views on whether all-inclusive vacations are convenient or harmful, in 120-180 words. | 1 source | 2024-04 | - |
 | 43 | Les vêtements d'occasion : un choix responsable ou une simple question d'économies ? Document 1 : acheter des vêtements de seconde main est un geste écologique qui limite la surconsommation, prolonge la vie des habits et permet de faire des économies. Document 2 : d'autres estiment que ces vêtements manquent de qualité et de style, et préfèrent le neuf pour des raisons d'hygiène et de mode. | Compare two texts debating whether buying second-hand clothes is an ethical choice or just a way to save money. | 1 source | 2024-06 | - |
 | 44 | Je voyage souvent avec des compagnies aériennes low cost. Leurs tarifs très abordables me reviennent moins cher que le train ou la voiture, et j'en profite car je ne pourrais pas voyager aussi fréquemment en payant le prix fort. Néanmoins, je ne trouve cela avantageux que pour des trajets courts, les prestations à bord étant réduites : ni boisson offerte, ni repas, ni divertissement. Juliette, 34 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
+| 45 | Mes garçons veulent uniquement des habits de marque. Vu le prix élevé, nous avons fixé une règle : un seul vêtement de marque autorisé par mois, ce qui limite nos dépenses. Selon moi, certaines marques connues offrent une meilleure qualité et durent plus longtemps que les vêtements bon marché. Personnellement, la marque ne compte pas pour moi, mais pour mes fils, si, car à leur âge, l'apparence joue un rôle central. Cela leur procure confiance en eux et sentiment d'appartenance. Mélanie, mère de deux adolescents de 13 et 17 ans | Second opposing text on brand clothing to compare and respond to. | 1 source | 2025-01 | - |
 
 ## Education
 
@@ -430,6 +431,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 71 | Les rémunérations très élevées des athlètes de haut niveau font débat. Chaque saison, ils empochent des sommes considérables grâce aux contrats de sponsoring. Ces revenus sont-ils compatibles avec les valeurs de partage propres au sport ? Pour beaucoup, cela paraît injustifiable, surtout dans un contexte de chômage important. | The candidate must compare two texts with opposing views on athletes' high salaries and write a synthesis of 120-180 words. | 1 source | 2024-11 | - |
 | 72 | Dans beaucoup de pays, les femmes ont moins facilement accès que les hommes au monde professionnel et à la vie politique. Pour combler cet écart et encourager la parité, certains gouvernements imposent des quotas hommes-femmes dans les administrations et la fonction publique, obligeant ces institutions à employer autant de femmes que d'hommes. Grâce à ces mesures, davantage de femmes accèdent à des postes de responsabilité, et les mentalités changent peu à peu face au fait d'être dirigé par une femme. | First text: gender quotas in public administration help achieve parity and change attitudes. | 1 source | 2025-01 | - |
 | 73 | En ville, le vélo gagne de plus en plus d'adeptes comme moyen de déplacement. Rouler à bicyclette plutôt qu'en voiture, c'est simple et sans frais. C'est également souvent plus rapide que la voiture ou le bus pour les trajets de moins de huit kilomètres ! Enfin, se rendre au travail à vélo permet de faire du sport pendant ses trajets. Vous serez étonné des bienfaits sur votre forme physique, votre concentration au bureau, et même votre humeur. Lancez-vous, vous ne serez pas déçu ! | First text: promoting cycling in the city as fast, free and healthy compared to cars. | 1 source | 2025-01 | - |
+| 74 | Même si des stéréotypes de genre subsistent et minimisent les compétences des femmes dans certains secteurs, nombre d'entre elles occupent et dirigent des structures majeures. Le fait que des métiers comme sage-femme restent très féminisés ne doit pas occulter la réussite de femmes à des postes de très haute responsabilité. Ces succès, obtenus malgré les préjugés sexistes, prouvent que les femmes peuvent exceller et diriger, contribuant ainsi à faire tomber les idées reçues sur les rôles liés au genre. Leur présence à la tête d'organisations importantes représente une avancée notable, même si le chemin vers une égalité complète reste encore à parcourir. | Present the viewpoint that women succeed in leadership despite lingering stereotypes. | 1 source | 2025-01 | - |
 
 ---
 
