@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-341 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+343 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,8 +14,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (23)
-- [Immigration](#immigration) (49)
-- [Miscellaneous](#miscellaneous) (55)
+- [Immigration](#immigration) (50)
+- [Miscellaneous](#miscellaneous) (56)
 - [Technology](#technology) (41)
 - [Work](#work) (51)
 
@@ -247,6 +247,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 47 | Avant de s'installer dans un nouveau pays, il faut absolument en maîtriser la langue. Partagez-vous ce point de vue ? | Give and defend your opinion on whether one must know the language before immigrating to a country. | 4 sources | 2023-11 | - |
 | 48 | Pensez-vous que les jeunes parviennent aisément à apprendre une langue étrangère ? Pourquoi ? | Give and defend your opinion on whether young people easily master foreign languages. | 4 sources | 2024-07 | - |
 | 49 | Quelles raisons peuvent pousser une personne à s'installer dans un autre pays ? | The candidate must explain and defend reasons why someone would move abroad. | 4 sources | 2024-12 | - |
+| 50 | S'installer dans un pays étranger est une chose simple. Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living abroad is easy. | 4 sources | 2025-01 | - |
 
 ## Miscellaneous
 
@@ -307,6 +308,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 53 | D'après vous, pour quelles raisons certaines personnes se désintéressent-elles de la politique ? | The candidate must give and defend an opinion on why some people are not interested in politics. | 4 sources | 2024-07 | - |
 | 54 | À quoi servent réellement les zoos ? Justifiez votre réponse. | The candidate must give and defend an opinion on the usefulness of zoos. | 4 sources | 2024-10 | - |
 | 55 | Pensez-vous que l'éducation des filles doit différer de celle des garçons ? Justifiez votre réponse. | The candidate must give and defend an opinion on whether girls and boys should be raised differently. | 4 sources | 2024-12 | - |
+| 56 | Pour quelles raisons certaines personnes préfèrent-elles travailler depuis leur domicile ? | The candidate must explain and defend reasons why some people prefer working from home. | 4 sources | 2025-01 | - |
 
 ## Technology
 

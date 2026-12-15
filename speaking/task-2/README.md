@@ -4,13 +4,13 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-364 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+366 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (66)
 - [Economy](#economy) (26)
-- [Education](#education) (64)
+- [Education](#education) (66)
 - [Environment](#environment) (7)
 - [Family](#family) (86)
 - [Health](#health) (22)
@@ -189,6 +189,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 62 | Je travaille dans un centre sportif. Vous souhaitez trouver une activité pour occuper vos loisirs. Posez-moi des questions sur les activités disponibles. | The candidate must ask questions to a sports center employee about available activities. | 4 sources | 2023-09 | - |
 | 63 | Je travaille comme réceptionniste d'hôtel et vous souhaitez connaître les services proposés. Posez-moi des questions (tarifs, prestations, etc.). | The candidate must ask a hotel receptionist questions about available services. | 4 sources | 2024-10 | - |
 | 64 | Je suis votre enseignant(e) de français. Vous souhaitez travailler au Canada cet été. Posez-moi des questions pour savoir comment trouver un emploi là-bas (régions, types d'emplois, salaires, etc.). | The candidate must ask the examiner, playing their French teacher, questions about finding a summer job in Canada (regions, jobs, pay, etc.). | 4 sources | 2025-01 | - |
+| 65 | Je suis un(e) ami(e) francophone. Vous voulez découvrir ma ville à pied. Demandez-moi des renseignements sur des lieux intéressants à visiter (endroits, activités, tarifs, etc.). | The candidate must ask a French-speaking friend questions about interesting places to visit in their city (places, activities, prices, etc.). | 4 sources | 2025-02 | - |
+| 66 | Je suis votre voisin(e) et je vous ai invité(e) à une soirée entre voisins lundi prochain. Vous venez d'emménager dans l'immeuble et voulez en savoir plus : posez-moi des questions (heure, plat à apporter, ambiance, etc.). | The candidate must ask a neighbor questions about a neighborhood party they've been invited to (time, dish to bring, atmosphere, etc.). | 4 sources | 2025-02 | - |
 
 ## Environment
 

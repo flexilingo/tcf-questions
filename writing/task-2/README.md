@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-245 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+247 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Family](#family) (10)
 - [Health](#health) (18)
 - [Immigration](#immigration) (17)
-- [Miscellaneous](#miscellaneous) (18)
+- [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -256,6 +256,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 16 | Vous vous êtes mis à planifier vos repas pour toute la semaine. Expliquez comment vous vous y êtes pris et jugez les résultats obtenus. | Explain how you started planning your weekly meals and evaluate the results. | 1 source | 2026-02 | - |
 | 17 | Vous avez appris à réparer votre vélo vous-même. Racontez cette expérience et expliquez les raisons pour lesquelles vous voulez continuer dans cette voie. | Recount how you learned to fix your own bike and explain why you want to continue doing it. | 1 source | 2026-03 | - |
 | 18 | Vous avez décidé de vous lancer dans une nouvelle activité pour vos week-ends. Présentez ce choix et livrez vos toutes premières impressions. | Present a new activity you chose for your weekends and share your first impressions. | 1 source | 2026-03 | - |
+| 19 | Vous avez découvert un jardin botanique au tout début du printemps. Racontez cette visite et précisez ce qui a retenu le plus votre attention. | Recount a visit to a botanical garden in early spring and what interested you most. | 1 source | 2026-03 | - |
+| 20 | Vous avez dû prendre la parole devant un large public pour la première fois. Racontez cet événement et expliquez comment vous vous y êtes préparé. | Recount your first time speaking in front of a large audience and how you prepared for it. | 1 source | 2026-03 | - |
 
 ## Technology
 

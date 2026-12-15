@@ -4,20 +4,20 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-364 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+366 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (46)
 - [Economy](#economy) (45)
-- [Education](#education) (50)
+- [Education](#education) (51)
 - [Environment](#environment) (33)
 - [Family](#family) (38)
 - [Health](#health) (39)
 - [Immigration](#immigration) (3)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (23)
-- [Work](#work) (74)
+- [Work](#work) (75)
 
 ## Culture
 
@@ -174,6 +174,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 48 | Rédigez un texte comparant deux avis sur les smartphones à l'école, l'un les présentant comme des outils éducatifs utiles, l'autre les jugeant sources de distraction et de harcèlement, en 120 à 180 mots. | Compare two opposing views on whether smartphones in school are useful or distracting, in 120-180 words. | 1 source | 2024-05 | - |
 | 49 | Rédigez un texte comparant deux points de vue sur l'école à la maison, l'un soulignant l'apprentissage personnalisé sans pression sociale, l'autre pointant le manque d'interactions sociales et de diversité, en 120 à 180 mots. | Compare two opposing views on whether homeschooling is beneficial or limiting for children, in 120-180 words. | 1 source | 2024-05 | - |
 | 50 | Je serais curieux/curieuse de lire les récits et avis d'étudiants ayant déjà vécu une expérience d'études à l'étranger. | Express a request to read testimonials from students who studied abroad. | 1 source | 2025-01 | - |
+| 51 | À mes yeux, s'habiller avec des vêtements de marque n'a pas grande importance. Pourtant, au lycée, cela aide à se faire accepter par les autres. On se moque fréquemment de ceux qui n'en portent pas, ce qui est injuste puisqu'un vêtement ne dit rien de la valeur d'une personne. Accorder trop d'importance à l'habillement peut engendrer jalousie et manque de tolérance chez les jeunes. En plus, ces vêtements sont souvent hors de prix. Marine, 17 ans | Compare two opposing texts about whether wearing brand-name clothes matters, then write your own view in 120-180 words. | 1 source | 2025-01 | - |
 
 ## Environment
 
@@ -432,6 +433,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 72 | Dans beaucoup de pays, les femmes ont moins facilement accès que les hommes au monde professionnel et à la vie politique. Pour combler cet écart et encourager la parité, certains gouvernements imposent des quotas hommes-femmes dans les administrations et la fonction publique, obligeant ces institutions à employer autant de femmes que d'hommes. Grâce à ces mesures, davantage de femmes accèdent à des postes de responsabilité, et les mentalités changent peu à peu face au fait d'être dirigé par une femme. | First text: gender quotas in public administration help achieve parity and change attitudes. | 1 source | 2025-01 | - |
 | 73 | En ville, le vélo gagne de plus en plus d'adeptes comme moyen de déplacement. Rouler à bicyclette plutôt qu'en voiture, c'est simple et sans frais. C'est également souvent plus rapide que la voiture ou le bus pour les trajets de moins de huit kilomètres ! Enfin, se rendre au travail à vélo permet de faire du sport pendant ses trajets. Vous serez étonné des bienfaits sur votre forme physique, votre concentration au bureau, et même votre humeur. Lancez-vous, vous ne serez pas déçu ! | First text: promoting cycling in the city as fast, free and healthy compared to cars. | 1 source | 2025-01 | - |
 | 74 | Même si des stéréotypes de genre subsistent et minimisent les compétences des femmes dans certains secteurs, nombre d'entre elles occupent et dirigent des structures majeures. Le fait que des métiers comme sage-femme restent très féminisés ne doit pas occulter la réussite de femmes à des postes de très haute responsabilité. Ces succès, obtenus malgré les préjugés sexistes, prouvent que les femmes peuvent exceller et diriger, contribuant ainsi à faire tomber les idées reçues sur les rôles liés au genre. Leur présence à la tête d'organisations importantes représente une avancée notable, même si le chemin vers une égalité complète reste encore à parcourir. | Present the viewpoint that women succeed in leadership despite lingering stereotypes. | 1 source | 2025-01 | - |
+| 75 | Sélectionner une personne en fonction de son sexe risque de dévaloriser les femmes nommées à des postes importants : à cause des quotas, elles ne peuvent pas vraiment démontrer leurs qualités et compétences. En réalité, ces quotas censés lutter contre une discrimination renforcent les stéréotypes de genre. Par ailleurs, une telle mesure peut écarter des hommes pourtant compétents. Lors d'un recrutement, ce sont les compétences, et non le genre, qui devraient primer. | Second text: gender quotas devalue achievement and reinforce stereotypes; competence should matter, not gender. | 1 source | 2025-01 | - |
 
 ---
 

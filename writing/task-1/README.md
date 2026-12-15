@@ -4,13 +4,13 @@
 
 A message to one or more people, 60 to 120 words.
 
-264 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+266 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (68)
+- [Culture](#culture) (69)
 - [Economy](#economy) (15)
-- [Education](#education) (43)
+- [Education](#education) (44)
 - [Environment](#environment) (4)
 - [Family](#family) (38)
 - [Health](#health) (23)
@@ -91,6 +91,7 @@ A message to one or more people, 60 to 120 words.
 | 66 | Informez votre entourage qu'une bourse d'échange de livres est organisée par la médiathèque de votre quartier. Communiquez les détails pratiques et encouragez-les à y participer. | Announce to your circle a book-swap event organized by the library, giving practical details and inviting them to join. | 1 source | 2026-01 | - |
 | 67 | Vous répondez à ce message publié sur le forum. Vous présentez votre pays et sa culture, en essayant de susciter chez les internautes l'envie de le visiter. | Write a forum reply describing your country and culture to make people want to visit it. | 1 source | 2026-01 | - |
 | 68 | Vous avez participé à un concours de cuisine. Pour le site internet de votre association, vous écrivez un article racontant le déroulement de la journée et expliquant ce qui vous a plu ou déplu dans cette expérience. | Write a short article about taking part in a cooking competition, recounting the day and saying what you liked or disliked. | 1 source | 2026-02 | - |
+| 69 | Vous écrivez à vos amis pour trouver un restaurant qui convienne à leurs différentes habitudes alimentaires. Proposez des idées et demandez leur opinion. | Write to your friends to pick a restaurant suiting everyone's dietary habits, giving suggestions and asking their opinion. | 1 source | 2026-02 | - |
 
 ## Economy
 
@@ -159,6 +160,7 @@ A message to one or more people, 60 to 120 words.
 | 41 | Coucou ! Comment ça va ? Je vais bientôt passer un week-end dans ta ville. Pourrais-tu m'indiquer les moyens de transport disponibles pour la découvrir ? Merci d'avance ! Anna. Répondez à Anna en présentant les différents moyens de transport de votre ville (métro, tramway, vélo, etc.). | Reply to a friend describing the transportation options in your city. | 1 source | 2026-01 | - |
 | 42 | L'intelligence artificielle prend une place grandissante dans notre vie de tous les jours. Vous avez testé une application d'IA pour apprendre une langue étrangère. Rédigez un court message (60-120 mots) à un groupe d'amis sur un réseau social pour raconter cette expérience et donner votre avis. | Writing: write a 60-120 word message to friends on social media about trying a language-learning AI app and your opinion of it. | 1 source | 2026-01 | - |
 | 43 | « Salut, j'espère que tout va bien pour toi. Dis-moi, comment trouves-tu ta nouvelle université ? L'ambiance avec les autres étudiants est-elle agréable ? Que penses-tu des enseignants ? À bientôt, Martin. » Répondez à Martin en lui décrivant votre université (les enseignants, les étudiants, les activités, etc.). | Write a reply to Martin describing your university, teachers, students and activities. | 1 source | 2026-01 | - |
+| 44 | Vous écrivez à votre correspondant francophone pour lui proposer un rendez-vous afin de pratiquer la langue ensemble. Indiquez un lieu, une date et quelques activités possibles. | Write to your francophone pen pal proposing a meeting to practice French, suggesting a place, date, and activities. | 1 source | 2026-02 | - |
 
 ## Environment
 
