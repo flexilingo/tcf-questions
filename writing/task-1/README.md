@@ -4,12 +4,12 @@
 
 A message to one or more people, 60 to 120 words.
 
-266 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+268 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (69)
-- [Economy](#economy) (15)
+- [Culture](#culture) (70)
+- [Economy](#economy) (16)
 - [Education](#education) (44)
 - [Environment](#environment) (4)
 - [Family](#family) (38)
@@ -92,6 +92,7 @@ A message to one or more people, 60 to 120 words.
 | 67 | Vous répondez à ce message publié sur le forum. Vous présentez votre pays et sa culture, en essayant de susciter chez les internautes l'envie de le visiter. | Write a forum reply describing your country and culture to make people want to visit it. | 1 source | 2026-01 | - |
 | 68 | Vous avez participé à un concours de cuisine. Pour le site internet de votre association, vous écrivez un article racontant le déroulement de la journée et expliquant ce qui vous a plu ou déplu dans cette expérience. | Write a short article about taking part in a cooking competition, recounting the day and saying what you liked or disliked. | 1 source | 2026-02 | - |
 | 69 | Vous écrivez à vos amis pour trouver un restaurant qui convienne à leurs différentes habitudes alimentaires. Proposez des idées et demandez leur opinion. | Write to your friends to pick a restaurant suiting everyone's dietary habits, giving suggestions and asking their opinion. | 1 source | 2026-02 | - |
+| 70 | Vous êtes parti(e) en voyage au Canada organisé par une agence de voyages. Rédigez un avis pour partager votre expérience et décrire ce que vous avez vécu durant ce séjour. | The candidate must write a review describing their travel experience in Canada booked through a travel agency. | 1 source | 2026-02 | - |
 
 ## Economy
 
@@ -112,6 +113,7 @@ A message to one or more people, 60 to 120 words.
 | 13 | Un couple a remporté le gros lot à la loterie, mais un incident inattendu s'est produit au moment de récupérer son prix. | Writing: describe a couple who won the lottery but faced an unexpected problem collecting their prize. | 1 source | 2025-07 | - |
 | 14 | Vous venez de repérer un appartement qui vous plaît et vous prévoyez d'y emménager. Écrivez à un(e) ami(e) pour lui communiquer les informations essentielles concernant ce logement (type d'habitation, emplacement et loyer). | The candidate must write to a friend giving key details about an apartment they found (type, location, price). | 1 source | 2025-08 | - |
 | 15 | Vous venez de lire un article évoquant la hausse des tarifs des abonnements de streaming musical. Écrivez un message à votre groupe d'amis passionnés de musique pour donner votre avis et connaître le leur. | Writing: message music-loving friends about rising music-streaming subscription prices, sharing your opinion and asking theirs. | 1 source | 2025-11 | - |
+| 16 | « Je recherche à acheter une bicyclette en bon état à un tarif raisonnable. Contactez-moi par courriel : kevin@gmail.com » | The candidate must write a short classified ad seeking to buy a bike in good condition at an affordable price, with an email contact. | 1 source | 2026-02 | - |
 
 ## Education
 

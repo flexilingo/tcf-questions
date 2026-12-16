@@ -4,11 +4,11 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-366 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+368 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (66)
+- [Culture](#culture) (68)
 - [Economy](#economy) (26)
 - [Education](#education) (66)
 - [Environment](#environment) (7)
@@ -89,6 +89,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 64 | Je suis votre ami(e) et je viens de voir un film au cinéma. Posez-moi des questions pour savoir si ce film mérite d'être vu (sujet, acteurs principaux, horaires des séances, etc.). | Ask the examiner (playing your friend) questions about a movie to decide if it's worth watching. | 4 sources | 2023-12 | - |
 | 65 | Je travaille dans une agence de location de vélos au Canada. Vous êtes en vacances et voulez visiter la ville à vélo. Posez-moi des questions sur la location (types de vélos, prix, conditions, etc.). | Ask a bike rental employee in Canada about renting a bike to visit the city (available bikes, prices, conditions, etc.). | 4 sources | 2024-01 | - |
 | 66 | Vous jouez le rôle d'un habitant du quartier de l'examinateur. Vous partez une semaine en vacances et cherchez quelqu'un pour s'occuper de votre chien pendant votre absence. L'examinateur est intéressé et vous pose des questions précises (dates, rémunération, tâches à accomplir, etc.). | Ask a neighbor questions about a dog-sitting job offer while they're on vacation. | 4 sources | 2024-05 | - |
+| 67 | Un(e) ami(e) revient de vacances au bord de la mer. Comme vous préparez un séjour similaire, vous lui demandez des renseignements (destination, activités, budget, etc.). | Ask a friend questions to get information about their seaside vacation to plan a similar trip. | 4 sources | 2025-02 | - |
+| 68 | Vous discutez avec un(e) employé(e) du centre culturel municipal (moi). Vous souhaitez vous inscrire à une activité artistique (musique, dessin, théâtre, danse, etc.). Posez-moi des questions (horaires, options, tarifs, etc.). | The candidate must ask a cultural center employee questions about enrolling in an artistic activity (hours, options, prices, etc.). | 4 sources | 2025-02 | - |
 
 ## Economy
 

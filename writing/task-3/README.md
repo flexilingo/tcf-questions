@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-366 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+368 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,12 +12,12 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Economy](#economy) (45)
 - [Education](#education) (51)
 - [Environment](#environment) (33)
-- [Family](#family) (38)
+- [Family](#family) (39)
 - [Health](#health) (39)
 - [Immigration](#immigration) (3)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (23)
-- [Work](#work) (75)
+- [Work](#work) (76)
 
 ## Culture
 
@@ -256,6 +256,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 36 | À cette étape de leur vie, les jeunes adultes ont besoin de gagner en autonomie, de prendre leurs propres décisions et d'apprendre par leurs propres erreurs. Une surveillance excessive risquerait de freiner ce processus d'indépendance et de responsabilisation. Cela pourrait nuire à leur confiance en eux et à leur capacité à affronter les difficultés de la vie. Il est important de leur laisser un espace personnel et de leur faire confiance pour qu'ils puissent s'épanouir. Une surveillance trop stricte peut aussi créer des tensions et fragiliser la confiance mutuelle entre parents et enfants. Mieux vaut être présent pour les conseiller et les guider avec respect plutôt que de les surveiller de près. | The candidate must write the text opposing parental supervision of adult children, as part of a two-document comparison task. | 1 source | 2024-04 | - |
 | 37 | La restauration rapide et les chaînes de fast-food ont incité beaucoup de gens à prendre de mauvaises habitudes alimentaires, faites de plats rapides, déséquilibrés et caloriques. Heureusement, certaines familles résistent encore et préfèrent cuisiner chez elles, tout en économisant. C'est le cas de Jeanne, 45 ans, mariée et mère de cinq enfants, qui préfère les repas faits maison. En cuisinant elle-même, elle contrôle ce qu'elle sert à sa famille tout en maîtrisant son budget. Caissière dans un supermarché, elle prépare elle-même ses recettes, autant par nécessité financière que par réel plaisir de cuisiner pour les siens. | Rewrite the story about a woman who prefers home cooking for budget and family reasons. | 1 source | 2024-08 | - |
 | 38 | Confier un animal de compagnie à un enfant s'avère généralement très bénéfique. Cela l'aide à devenir responsable et à se sentir utile. En prenant soin de son animal, il assimile mieux les règles qu'il doit suivre à l'école comme en famille, et gagne en confiance en soi. Le chat, le chien ou encore le cochon d'Inde figurent parmi les animaux les plus plébiscités, car ils créent un lien affectif fort et durable. Marc, 42 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 39 | Beaucoup de parents craignent de se montrer trop stricts avec leurs enfants, par peur de brider leur développement. Cependant, une éducation trop permissive peut également poser souci. Un enfant qui obtient facilement tout ce qu'il souhaite risque d'avoir du mal à accepter des limites et à s'ajuster aux attentes de la société. | First document: overly strict parenting worries some, but overly permissive parenting also causes problems. | 1 source | 2025-02 | - |
 
 ## Health
 
@@ -434,6 +435,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 73 | En ville, le vélo gagne de plus en plus d'adeptes comme moyen de déplacement. Rouler à bicyclette plutôt qu'en voiture, c'est simple et sans frais. C'est également souvent plus rapide que la voiture ou le bus pour les trajets de moins de huit kilomètres ! Enfin, se rendre au travail à vélo permet de faire du sport pendant ses trajets. Vous serez étonné des bienfaits sur votre forme physique, votre concentration au bureau, et même votre humeur. Lancez-vous, vous ne serez pas déçu ! | First text: promoting cycling in the city as fast, free and healthy compared to cars. | 1 source | 2025-01 | - |
 | 74 | Même si des stéréotypes de genre subsistent et minimisent les compétences des femmes dans certains secteurs, nombre d'entre elles occupent et dirigent des structures majeures. Le fait que des métiers comme sage-femme restent très féminisés ne doit pas occulter la réussite de femmes à des postes de très haute responsabilité. Ces succès, obtenus malgré les préjugés sexistes, prouvent que les femmes peuvent exceller et diriger, contribuant ainsi à faire tomber les idées reçues sur les rôles liés au genre. Leur présence à la tête d'organisations importantes représente une avancée notable, même si le chemin vers une égalité complète reste encore à parcourir. | Present the viewpoint that women succeed in leadership despite lingering stereotypes. | 1 source | 2025-01 | - |
 | 75 | Sélectionner une personne en fonction de son sexe risque de dévaloriser les femmes nommées à des postes importants : à cause des quotas, elles ne peuvent pas vraiment démontrer leurs qualités et compétences. En réalité, ces quotas censés lutter contre une discrimination renforcent les stéréotypes de genre. Par ailleurs, une telle mesure peut écarter des hommes pourtant compétents. Lors d'un recrutement, ce sont les compétences, et non le genre, qui devraient primer. | Second text: gender quotas devalue achievement and reinforce stereotypes; competence should matter, not gender. | 1 source | 2025-01 | - |
+| 76 | Christophe, lui, estime qu'ajouter une photo sur un CV reste indispensable pour certaines professions où le physique joue un rôle. Selon lui, la photo ne détermine pas le choix du candidat, mais elle guide le recruteur dans sa décision finale. Il cite l'exemple d'un poste de steward ou d'hôtesse de l'air : un candidat aurait tout intérêt à joindre une photo soignée à son CV afin de décrocher un entretien. | Summarize and compare two opposing viewpoints about including a photo on a résumé, in 120-180 words. | 1 source | 2025-02 | - |
 
 ---
 

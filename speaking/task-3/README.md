@@ -4,11 +4,11 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-343 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+345 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (35)
+- [Culture](#culture) (36)
 - [Economy](#economy) (10)
 - [Education](#education) (35)
 - [Environment](#environment) (17)
@@ -16,7 +16,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Health](#health) (23)
 - [Immigration](#immigration) (50)
 - [Miscellaneous](#miscellaneous) (56)
-- [Technology](#technology) (41)
+- [Technology](#technology) (42)
 - [Work](#work) (51)
 
 ## Culture
@@ -58,6 +58,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 33 | Les programmes scolaires devraient accorder une place plus importante aux activités artistiques (musique, théâtre, dessin, etc.). | Give and defend your opinion on whether schools should give more space to artistic activities. | 4 sources | 2024-03 | - |
 | 34 | Trouvez-vous que les jeunes générations sont moins polies qu'autrefois ? Donnez votre avis. | The candidate must give and defend an opinion on whether today's youth are less polite than before. | 4 sources | 2024-08 | - |
 | 35 | Faudrait-il accorder davantage de place aux activités artistiques (musique, théâtre, dessin, etc.) dans les programmes scolaires ? Donnez votre avis sur cette question. | The candidate must give and defend an opinion on whether schools should focus more on arts. | 4 sources | 2024-09 | - |
+| 36 | Selon vous, le tourisme est-il bénéfique pour votre pays ? Pourquoi ? | The candidate must give and defend an opinion on whether tourism benefits their country. | 4 sources | 2025-01 | - |
 
 ## Economy
 
@@ -355,6 +356,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 39 | Quel regard portez-vous sur l’impact de la télévision sur la jeunesse actuelle ? | The candidate must give and defend an opinion on TV's influence on young people. | 4 sources | 2023-07 | - |
 | 40 | Les liens d'amitié noués sur Internet ont-ils autant de force que les liens familiaux ? Expliquez pourquoi. | Give and defend your opinion on whether online friendships are as strong as family bonds. | 4 sources | 2024-07 | - |
 | 41 | Certaines personnes changent très souvent de téléphone portable. Que pensez-vous de cette habitude de consommation ? | The candidate must give and defend an opinion on the habit of frequently replacing one's mobile phone. | 4 sources | 2024-09 | - |
+| 42 | Selon vous, Internet contribue-t-il réellement au bonheur des gens ? | The candidate must give and defend an opinion on whether the internet has a positive impact on people's happiness. | 4 sources | 2025-01 | - |
 
 ## Work
 

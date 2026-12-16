@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-247 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+249 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (94)
+- [Culture](#culture) (96)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (9)
@@ -117,6 +117,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 92 | Plutôt que de sortir, vous avez organisé une fête toute simple chez vous. Racontez cette soirée et comparez-la à une sortie au restaurant. | Tell the story of hosting a simple party at home instead of going out, comparing it to a restaurant outing. | 1 source | 2026-02 | - |
 | 93 | Que vous viviez en ville ou à la campagne, racontez votre vécu sur votre blog en comparant les avantages et les inconvénients, et donnez votre opinion personnelle. | The candidate must write a blog post comparing the pros and cons of living in the city or the countryside, with a personal opinion. | 1 source | 2026-02 | - |
 | 94 | Après un voyage à l'étranger organisé par une agence, vous envoyez un courriel à celle-ci pour partager vos impressions et votre avis. | Writing: email a travel agency about your impressions of a trip they organized. | 1 source | 2026-03 | - |
+| 95 | Vous avez passé toute une journée sans toucher à votre smartphone. Décrivez les activités que vous avez faites à la place et donnez votre impression sur cette expérience. | Describe a full day spent without using your smartphone, the activities you did instead, and your final impression. | 1 source | 2026-03 | - |
+| 96 | Vous avez pris part au nettoyage d'un parc avec les habitants de votre quartier. Décrivez cette journée et l'atmosphère qui régnait dans le groupe. | Describe a park cleanup day with neighbors and the group atmosphere. | 1 source | 2026-03 | - |
 
 ## Economy
 
