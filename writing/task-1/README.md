@@ -4,13 +4,13 @@
 
 A message to one or more people, 60 to 120 words.
 
-268 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+270 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (70)
+- [Culture](#culture) (71)
 - [Economy](#economy) (16)
-- [Education](#education) (44)
+- [Education](#education) (45)
 - [Environment](#environment) (4)
 - [Family](#family) (38)
 - [Health](#health) (23)
@@ -93,6 +93,7 @@ A message to one or more people, 60 to 120 words.
 | 68 | Vous avez participé à un concours de cuisine. Pour le site internet de votre association, vous écrivez un article racontant le déroulement de la journée et expliquant ce qui vous a plu ou déplu dans cette expérience. | Write a short article about taking part in a cooking competition, recounting the day and saying what you liked or disliked. | 1 source | 2026-02 | - |
 | 69 | Vous écrivez à vos amis pour trouver un restaurant qui convienne à leurs différentes habitudes alimentaires. Proposez des idées et demandez leur opinion. | Write to your friends to pick a restaurant suiting everyone's dietary habits, giving suggestions and asking their opinion. | 1 source | 2026-02 | - |
 | 70 | Vous êtes parti(e) en voyage au Canada organisé par une agence de voyages. Rédigez un avis pour partager votre expérience et décrire ce que vous avez vécu durant ce séjour. | The candidate must write a review describing their travel experience in Canada booked through a travel agency. | 1 source | 2026-02 | - |
+| 71 | Rédigez un message aux résidents de votre immeuble pour organiser une journée de grand nettoyage de printemps. Répartissez les tâches entre les participants et demandez des volontaires. | Write to building residents to organize a spring cleaning day, assigning tasks and asking for volunteers. | 1 source | 2026-03 | - |
 
 ## Economy
 
@@ -163,6 +164,7 @@ A message to one or more people, 60 to 120 words.
 | 42 | L'intelligence artificielle prend une place grandissante dans notre vie de tous les jours. Vous avez testé une application d'IA pour apprendre une langue étrangère. Rédigez un court message (60-120 mots) à un groupe d'amis sur un réseau social pour raconter cette expérience et donner votre avis. | Writing: write a 60-120 word message to friends on social media about trying a language-learning AI app and your opinion of it. | 1 source | 2026-01 | - |
 | 43 | « Salut, j'espère que tout va bien pour toi. Dis-moi, comment trouves-tu ta nouvelle université ? L'ambiance avec les autres étudiants est-elle agréable ? Que penses-tu des enseignants ? À bientôt, Martin. » Répondez à Martin en lui décrivant votre université (les enseignants, les étudiants, les activités, etc.). | Write a reply to Martin describing your university, teachers, students and activities. | 1 source | 2026-01 | - |
 | 44 | Vous écrivez à votre correspondant francophone pour lui proposer un rendez-vous afin de pratiquer la langue ensemble. Indiquez un lieu, une date et quelques activités possibles. | Write to your francophone pen pal proposing a meeting to practice French, suggesting a place, date, and activities. | 1 source | 2026-02 | - |
+| 45 | Proposez à vos camarades de classe de former un groupe de révision avant un examen. Décrivez votre méthode de travail, le lieu ainsi que les horaires des rencontres. | Propose to classmates forming a study group before an exam, describing your method, location and session times. | 1 source | 2026-03 | - |
 
 ## Environment
 

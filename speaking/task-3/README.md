@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-345 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+347 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,8 +15,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Family](#family) (25)
 - [Health](#health) (23)
 - [Immigration](#immigration) (50)
-- [Miscellaneous](#miscellaneous) (56)
-- [Technology](#technology) (42)
+- [Miscellaneous](#miscellaneous) (57)
+- [Technology](#technology) (43)
 - [Work](#work) (51)
 
 ## Culture
@@ -310,6 +310,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 54 | À quoi servent réellement les zoos ? Justifiez votre réponse. | The candidate must give and defend an opinion on the usefulness of zoos. | 4 sources | 2024-10 | - |
 | 55 | Pensez-vous que l'éducation des filles doit différer de celle des garçons ? Justifiez votre réponse. | The candidate must give and defend an opinion on whether girls and boys should be raised differently. | 4 sources | 2024-12 | - |
 | 56 | Pour quelles raisons certaines personnes préfèrent-elles travailler depuis leur domicile ? | The candidate must explain and defend reasons why some people prefer working from home. | 4 sources | 2025-01 | - |
+| 57 | De nos jours, de nombreuses personnes se sentent seules. Selon vous, pour quelles raisons ? | The candidate must explain and defend reasons why many people feel lonely today. | 4 sources | 2025-02 | - |
 
 ## Technology
 
@@ -357,6 +358,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 40 | Les liens d'amitié noués sur Internet ont-ils autant de force que les liens familiaux ? Expliquez pourquoi. | Give and defend your opinion on whether online friendships are as strong as family bonds. | 4 sources | 2024-07 | - |
 | 41 | Certaines personnes changent très souvent de téléphone portable. Que pensez-vous de cette habitude de consommation ? | The candidate must give and defend an opinion on the habit of frequently replacing one's mobile phone. | 4 sources | 2024-09 | - |
 | 42 | Selon vous, Internet contribue-t-il réellement au bonheur des gens ? | The candidate must give and defend an opinion on whether the internet has a positive impact on people's happiness. | 4 sources | 2025-01 | - |
+| 43 | Les jeux vidéo favorisent-ils des comportements violents ? Donnez votre point de vue. | The candidate must give and defend an opinion on whether video games cause violent behavior. | 4 sources | 2025-02 | - |
 
 ## Work
 

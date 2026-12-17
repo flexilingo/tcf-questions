@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-368 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+370 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,9 +12,9 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (26)
 - [Education](#education) (66)
 - [Environment](#environment) (7)
-- [Family](#family) (86)
+- [Family](#family) (87)
 - [Health](#health) (22)
-- [Immigration](#immigration) (9)
+- [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
 - [Work](#work) (59)
@@ -296,6 +296,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 84 | Vous discutez avec votre voisin(e). Je conduis régulièrement et je propose de partager mes trajets aller-retour en voiture. Intéressé(e), vous me posez des questions sur ce service (tarif, horaires, organisation, etc.). | The candidate must ask a neighbor questions about a carpooling arrangement. | 4 sources | 2024-10 | - |
 | 85 | Vous parlez avec un(e) ami(e). J'ai un colis à envoyer mais je ne peux pas m'en occuper, alors je vous sollicite. Posez-moi des questions afin de décider si vous acceptez de m'aider (délai, taille du colis, temps nécessaire, etc.). | The candidate must ask questions to decide whether to help a friend send a package. | 4 sources | 2024-10 | - |
 | 86 | Je suis votre voisin(e) et j'anime des ateliers de jardinage dans le quartier. Vous voulez y participer : posez-moi des questions (tarif, organisation, activités proposées, etc.). | The candidate must ask a neighbor questions about joining local gardening workshops (price, format, activities, etc.). | 4 sources | 2025-01 | - |
+| 87 | Je suis votre ami(e) et j'apprécie énormément le Canada. Posez-moi des questions pour comprendre ce qui m'attire dans ce pays (cuisine, population, paysages, mode de vie, etc.). | The candidate must ask a friend questions to understand what they love about Canada (food, people, scenery, lifestyle, etc.). | 4 sources | 2025-03 | - |
 
 ## Health
 
@@ -337,6 +338,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 7 | Selon vous, quels moyens un État peut-il mettre en place pour favoriser l'intégration des étrangers ? | Give and defend an opinion on how a state can foster the integration of foreigners. | 5 sources | 2023-10 | - |
 | 8 | Je suis votre ami. Vous venez d'arriver au Canada. Posez-moi des questions concernant le système de santé. | Ask the examiner (your friend) questions about the healthcare system. | 4 sources | 2023-02 | - |
 | 9 | Vous venez d'arriver au Canada et vous êtes à la recherche d'un logement. Je propose une chambre en colocation. Posez-moi des questions pour en savoir plus. | Ask the examiner (a roommate seeker) questions to learn about a room for rent, as a newcomer to Canada. | 4 sources | 2023-03 | - |
+| 10 | Je suis votre ami(e). Vous prévoyez de partir en vacances au Canada. Demandez-moi des conseils pour organiser votre séjour (transport, logement, budget, activités, etc.). | The candidate must ask a friend for advice on planning a vacation trip to Canada (transport, accommodation, budget, activities, etc.). | 4 sources | 2025-03 | - |
 
 ## Miscellaneous
 

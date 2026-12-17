@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-249 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+251 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,9 +12,9 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (9)
-- [Family](#family) (10)
+- [Family](#family) (11)
 - [Health](#health) (18)
-- [Immigration](#immigration) (17)
+- [Immigration](#immigration) (18)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
@@ -190,6 +190,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 8 | Pour l'anniversaire de votre meilleur(e) ami(e), vous proposez aux membres du groupe d'amis de lui faire un cadeau commun que vous décrivez, et vous précisez la façon dont chacun peut contribuer. | The candidate must write suggesting a group gift for a best friend's birthday and explain how to contribute. | 1 source | 2024-04 | - |
 | 9 | Vous êtes bénévole dans une association qui visite des personnes âgées. Rédigez un article pour le journal municipal afin de raconter votre expérience et d'inciter d'autres personnes à s'engager dans cette association. | The candidate must write an article recounting a volunteer experience visiting elderly people and encouraging others to join the association. | 1 source | 2024-10 | - |
 | 10 | Vous avez vécu un moment fort en émotion (anniversaire, mariage, etc.). Rédigez un récit pour partager ce souvenir et mettre en valeur ce qui vous a le plus touché(e). | Write a narrative sharing a memorable personal event and what struck you most about it. | 1 source | 2025-03 | - |
+| 11 | De nos jours, les écrans amènent les enfants à bouger de moins en moins, ce qui préoccupe fortement les parents. Cela réduit les jeux inventifs, les vrais échanges entre enfants et l'activité physique. Et si vous incitiez vos enfants à lâcher leurs appareils pour tester des activités amusantes ? | Write a short piece encouraging parents to have children try fun activities instead of screens. | 1 source | 2026-04 | - |
 
 ## Health
 
@@ -235,6 +236,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 15 | Vous avez suivi des études à l'étranger pendant six mois. Sur un forum, écrivez un message à vos amis pour leur raconter cette expérience. | Write a forum post to your friends recounting your six-month study experience abroad. | 1 source | 2025-04 | - |
 | 16 | Le gouvernement fédéral vient d'annoncer de nouvelles mesures simplifiant l'accès à la citoyenneté canadienne. Vous travaillez pour une association d'aide aux immigrants. Rédigez un article pour le site Internet de l'association présentant cette annonce et votre opinion sur ces mesures. | Writing: write an article for an immigrant-support association's website reporting on new federal citizenship measures and giving your opinion. | 1 source | 2025-10 | - |
 | 17 | Un nouveau voisin vous a sollicité(e) pour l'aider dans son installation. Racontez ce que vous avez fait pour lui et décrivez la relation qui en est née. | Recount how you helped a new neighbor settle in and describe the relationship that developed. | 1 source | 2026-01 | - |
+| 18 | Je suis étudiante et j'envisage de partir étudier à l'étranger pendant une année, mais cela m'inquiète un peu. Quelqu'un a-t-il déjà vécu cette expérience ? Vous découvrez ce message sur un forum. Répondez à Justine en racontant un séjour d'études que vous avez effectué à l'étranger, et expliquez en quoi cette expérience a été bénéfique ou décevante pour vous. | Reply to a forum post, telling a personal story about a study-abroad experience and whether it was positive or negative. | 1 source | 2026-04 | - |
 
 ## Miscellaneous
 
