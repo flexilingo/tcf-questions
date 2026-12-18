@@ -4,12 +4,12 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-370 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+372 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (46)
-- [Economy](#economy) (45)
+- [Culture](#culture) (47)
+- [Economy](#economy) (46)
 - [Education](#education) (51)
 - [Environment](#environment) (33)
 - [Family](#family) (39)
@@ -69,6 +69,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 44 | Présentez le déroulement du séjour : les activités prévues, la destination, l'hébergement, etc. | The candidate must describe a trip's itinerary, including activities, destination and accommodation. | 1 source | 2024-11 | - |
 | 45 | Bien que des progrès notables aient été accomplis au Québec en matière d'égalité entre hommes et femmes, celles-ci se heurtent encore à des difficultés pour accéder à des postes à responsabilité et à des fonctions politiques. Certains secteurs comptent davantage de femmes dirigeantes, mais l'écart demeure, surtout dans les lieux de pouvoir. Les stéréotypes de genre et les inégalités structurelles qui persistent freinent l'accès des femmes aux postes de direction, limitant leur rôle dans la prise de décision et la vie politique. Ce manque de représentation féminine dans ces domaines clés montre qu'il faut poursuivre les efforts pour une véritable égalité des chances et lever les obstacles qui empêchent les femmes de réaliser pleinement leur potentiel. | Present the viewpoint that women still face obstacles reaching leadership and political positions. | 1 source | 2025-01 | - |
 | 46 | Je n'utilise plus les compagnies aériennes low cost ! Leurs appareils sont peu confortables, et les conditions de travail du personnel navigant me semblent difficiles, ce qui me dérange. De plus, la sécurité est-elle vraiment équivalente à celle des compagnies traditionnelles ? Selon moi, pour partir en vacances sans se ruiner, mieux vaut opter pour le train ou la voiture. Certes, on ne peut pas aller aussi loin qu'en avion, mais il existe tant de merveilles à découvrir à proximité ! Roméo, 28 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
+| 47 | L'art suscite la curiosité des habitants de la ville et fait de l'espace urbain un lieu de rencontre entre créateurs et passants. Fresques et performances de rue installent une ambiance immersive, mettant l'art à la portée de tous. De nos jours, la ville n'est plus un simple lieu où l'on vit ; elle se transforme, s'ajuste à sa pluralité, ajoute des espaces de verdure et se pare grâce au street art, ce qui favorise un cadre de vie meilleur tout en respectant la nature. | First document: street art enriches cities, makes art accessible, and improves urban quality of life. | 1 source | 2025-02 | - |
 
 ## Economy
 
@@ -119,6 +120,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 43 | Les vêtements d'occasion : un choix responsable ou une simple question d'économies ? Document 1 : acheter des vêtements de seconde main est un geste écologique qui limite la surconsommation, prolonge la vie des habits et permet de faire des économies. Document 2 : d'autres estiment que ces vêtements manquent de qualité et de style, et préfèrent le neuf pour des raisons d'hygiène et de mode. | Compare two texts debating whether buying second-hand clothes is an ethical choice or just a way to save money. | 1 source | 2024-06 | - |
 | 44 | Je voyage souvent avec des compagnies aériennes low cost. Leurs tarifs très abordables me reviennent moins cher que le train ou la voiture, et j'en profite car je ne pourrais pas voyager aussi fréquemment en payant le prix fort. Néanmoins, je ne trouve cela avantageux que pour des trajets courts, les prestations à bord étant réduites : ni boisson offerte, ni repas, ni divertissement. Juliette, 34 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
 | 45 | Mes garçons veulent uniquement des habits de marque. Vu le prix élevé, nous avons fixé une règle : un seul vêtement de marque autorisé par mois, ce qui limite nos dépenses. Selon moi, certaines marques connues offrent une meilleure qualité et durent plus longtemps que les vêtements bon marché. Personnellement, la marque ne compte pas pour moi, mais pour mes fils, si, car à leur âge, l'apparence joue un rôle central. Cela leur procure confiance en eux et sentiment d'appartenance. Mélanie, mère de deux adolescents de 13 et 17 ans | Second opposing text on brand clothing to compare and respond to. | 1 source | 2025-01 | - |
+| 46 | Jean, qui vit à la campagne, préfère se procurer sa nourriture directement chez le producteur pour la qualité, quitte à payer un peu plus. | Describe why Jean prefers buying food directly from farms despite the higher cost. | 1 source | 2025-02 | - |
 
 ## Education
 

@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-347 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+349 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Family](#family) (25)
 - [Health](#health) (23)
 - [Immigration](#immigration) (50)
-- [Miscellaneous](#miscellaneous) (57)
+- [Miscellaneous](#miscellaneous) (59)
 - [Technology](#technology) (43)
 - [Work](#work) (51)
 
@@ -311,6 +311,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 55 | Pensez-vous que l'éducation des filles doit différer de celle des garçons ? Justifiez votre réponse. | The candidate must give and defend an opinion on whether girls and boys should be raised differently. | 4 sources | 2024-12 | - |
 | 56 | Pour quelles raisons certaines personnes préfèrent-elles travailler depuis leur domicile ? | The candidate must explain and defend reasons why some people prefer working from home. | 4 sources | 2025-01 | - |
 | 57 | De nos jours, de nombreuses personnes se sentent seules. Selon vous, pour quelles raisons ? | The candidate must explain and defend reasons why many people feel lonely today. | 4 sources | 2025-02 | - |
+| 58 | Préféreriez-vous avoir un homme ou une femme comme supérieur hiérarchique ? Justifiez votre réponse. | The candidate must state and justify a preference for having a male or female boss. | 4 sources | 2025-02 | - |
+| 59 | Préférez-vous travailler avec des équipes composées de femmes ou d'hommes ? Pourquoi ? | The candidate must give and defend an opinion on preferring to work in all-female or all-male teams. | 4 sources | 2025-02 | - |
 
 ## Technology
 

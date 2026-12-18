@@ -4,15 +4,15 @@
 
 A message to one or more people, 60 to 120 words.
 
-270 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+272 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (71)
 - [Economy](#economy) (16)
-- [Education](#education) (45)
+- [Education](#education) (46)
 - [Environment](#environment) (4)
-- [Family](#family) (38)
+- [Family](#family) (39)
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (36)
@@ -165,6 +165,7 @@ A message to one or more people, 60 to 120 words.
 | 43 | « Salut, j'espère que tout va bien pour toi. Dis-moi, comment trouves-tu ta nouvelle université ? L'ambiance avec les autres étudiants est-elle agréable ? Que penses-tu des enseignants ? À bientôt, Martin. » Répondez à Martin en lui décrivant votre université (les enseignants, les étudiants, les activités, etc.). | Write a reply to Martin describing your university, teachers, students and activities. | 1 source | 2026-01 | - |
 | 44 | Vous écrivez à votre correspondant francophone pour lui proposer un rendez-vous afin de pratiquer la langue ensemble. Indiquez un lieu, une date et quelques activités possibles. | Write to your francophone pen pal proposing a meeting to practice French, suggesting a place, date, and activities. | 1 source | 2026-02 | - |
 | 45 | Proposez à vos camarades de classe de former un groupe de révision avant un examen. Décrivez votre méthode de travail, le lieu ainsi que les horaires des rencontres. | Propose to classmates forming a study group before an exam, describing your method, location and session times. | 1 source | 2026-03 | - |
+| 46 | Rédigez un message à votre famille pour organiser une sortie au musée voir une exposition. Indiquez la date, le prix et les renseignements pratiques utiles. | Write to your family to organize a museum exhibition visit, giving date, price, and practical details. | 1 source | 2026-03 | - |
 
 ## Environment
 
@@ -217,6 +218,7 @@ A message to one or more people, 60 to 120 words.
 | 36 | Sollicitez un ami ou une amie pour qu'il/elle vienne avec vous faire du bénévolat un matin dans une banque alimentaire. Précisez comment cela se déroulera et où vous vous retrouverez. | Ask a friend to join you for a morning of volunteering at a food bank, explaining the organization and meeting point. | 1 source | 2026-01 | - |
 | 37 | Écrivez à vos voisins pour organiser une réunion sur le déblaiement de la neige et l'entretien des espaces communs. | Write to neighbors to organize a meeting about snow removal and maintenance of shared spaces. | 1 source | 2026-01 | - |
 | 38 | Vous invitez un ami ou une amie à passer un moment dans un café-jeux de société. Précisez le lieu, la date, les jeux ou activités proposés et le budget prévu. | Write a message inviting a friend to a board-game café, giving the place, date, activities, and budget. | 1 source | 2026-02 | - |
+| 39 | Rédigez un message pour inviter vos voisins à une journée de plantation dans votre rue. Précisez l'endroit, les horaires ainsi que le matériel à prévoir. | Write a message inviting neighbors to a street planting day, giving the location, times, and equipment needed. | 1 source | 2026-03 | - |
 
 ## Health
 

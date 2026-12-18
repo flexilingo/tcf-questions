@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-251 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+253 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (96)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
-- [Environment](#environment) (9)
+- [Environment](#environment) (10)
 - [Family](#family) (11)
 - [Health](#health) (18)
 - [Immigration](#immigration) (18)
-- [Miscellaneous](#miscellaneous) (20)
+- [Miscellaneous](#miscellaneous) (21)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -175,6 +175,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 7 | Votre ville a instauré un système de tri des déchets plus rigoureux afin d'améliorer le recyclage. Membre d'une association locale de protection de l'environnement, rédigez un article (120-150 mots) pour son bulletin décrivant ce nouveau système, votre expérience, et invitant les autres membres à s'impliquer. | Writing: write a 120-150 word article for a local environmental association's newsletter about a new waste-sorting system, sharing your experience and encouraging participation. | 1 source | 2026-01 | - |
 | 8 | Vous avez fait du bénévolat pendant une journée dans un refuge pour animaux. Décrivez cette expérience et ce qu'elle vous a appris. | Describe a day spent volunteering at an animal shelter and what you learned from it. | 1 source | 2026-02 | - |
 | 9 | Suite à l'annonce d'investissements massifs du Canada dans les énergies renouvelables et l'électrification des transports, vous avez visité une usine de batteries pour véhicules électriques financée par ce programme. Rédigez un billet de blog pour un site d'actualités local relatant votre visite, évaluant les retombées économiques et environnementales possibles, et donnant votre point de vue sur cette transition énergétique. | Write a blog post about visiting an EV battery factory and evaluating the impact of government green energy investment. | 1 source | 2026-03 | - |
+| 10 | UNE SOIRÉE POUR LA PLANÈTE ! Venez en nombre samedi à la soirée organisée par les étudiants de l'université Paul Valéry en faveur de l'environnement. AU PROGRAMME : CONFÉRENCES D'EXPERTS DE L'ENVIRONNEMENT, DÉBATS ET CONCERTS. ENTRÉE GRATUITE. Vous avez participé à cet événement. Écrivez un message à vos amis pour leur raconter la soirée et leur expliquer ce qui vous a paru intéressant. | Write a message to friends recounting an eco-awareness evening you attended and explaining why it was interesting. | 1 source | 2026-04 | - |
 
 ## Family
 
@@ -262,6 +263,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 18 | Vous avez décidé de vous lancer dans une nouvelle activité pour vos week-ends. Présentez ce choix et livrez vos toutes premières impressions. | Present a new activity you chose for your weekends and share your first impressions. | 1 source | 2026-03 | - |
 | 19 | Vous avez découvert un jardin botanique au tout début du printemps. Racontez cette visite et précisez ce qui a retenu le plus votre attention. | Recount a visit to a botanical garden in early spring and what interested you most. | 1 source | 2026-03 | - |
 | 20 | Vous avez dû prendre la parole devant un large public pour la première fois. Racontez cet événement et expliquez comment vous vous y êtes préparé. | Recount your first time speaking in front of a large audience and how you prepared for it. | 1 source | 2026-03 | - |
+| 21 | Un ami est resté loger chez vous plusieurs jours. Racontez ce séjour et décrivez les activités que vous aviez prévues. | Write a 120-150 word account of hosting a friend for several days and the activities organized. | 1 source | 2026-04 | - |
 
 ## Technology
 

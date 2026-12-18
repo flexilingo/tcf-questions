@@ -4,14 +4,14 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-370 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+372 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (68)
+- [Culture](#culture) (69)
 - [Economy](#economy) (26)
 - [Education](#education) (66)
-- [Environment](#environment) (7)
+- [Environment](#environment) (8)
 - [Family](#family) (87)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
@@ -91,6 +91,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 66 | Vous jouez le rôle d'un habitant du quartier de l'examinateur. Vous partez une semaine en vacances et cherchez quelqu'un pour s'occuper de votre chien pendant votre absence. L'examinateur est intéressé et vous pose des questions précises (dates, rémunération, tâches à accomplir, etc.). | Ask a neighbor questions about a dog-sitting job offer while they're on vacation. | 4 sources | 2024-05 | - |
 | 67 | Un(e) ami(e) revient de vacances au bord de la mer. Comme vous préparez un séjour similaire, vous lui demandez des renseignements (destination, activités, budget, etc.). | Ask a friend questions to get information about their seaside vacation to plan a similar trip. | 4 sources | 2025-02 | - |
 | 68 | Vous discutez avec un(e) employé(e) du centre culturel municipal (moi). Vous souhaitez vous inscrire à une activité artistique (musique, dessin, théâtre, danse, etc.). Posez-moi des questions (horaires, options, tarifs, etc.). | The candidate must ask a cultural center employee questions about enrolling in an artistic activity (hours, options, prices, etc.). | 4 sources | 2025-02 | - |
+| 69 | Je suis votre voisin(e) et je pars au Canada la semaine prochaine. Posez-moi des questions sur ce voyage (durée, destinations, programme, type de séjour, etc.). | The candidate must ask a neighbor questions about their upcoming trip to Canada (duration, destinations, itinerary, type of trip, etc.). | 4 sources | 2025-03 | - |
 
 ## Economy
 
@@ -205,6 +206,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 5 | Un voisin ou une voisine vous confie son animal pendant une semaine ; posez-lui des questions à ce sujet. | Ask a neighbour questions about looking after their pet for a week. | 5 sources | 2022-12 | - |
 | 6 | Vous échangez avec votre voisin(e). Je suis bénévole dans une association de protection de l'environnement. Intéressé(e), vous souhaitez y participer. Posez-moi des questions pour en savoir plus (types d'activités, horaires, autres bénévoles, etc.). | The candidate must ask a neighbor questions to learn about joining an environmental volunteer association. | 5 sources | 2024-10 | - |
 | 7 | Je suis votre voisin. Je pars bientôt en séjour et je cherche quelqu'un pour garder mon animal ; cela semble vous intéresser. Posez-moi des questions. | Ask the examiner (your neighbour) questions about looking after their pet while they are away. | 4 sources | 2022-11 | - |
+| 8 | Je suis votre colocataire et je voudrais adopter un animal de compagnie. Posez-moi des questions pour mieux cerner ce projet (type d'animal, coûts, entretien, garde pendant les vacances, etc.). | The candidate must ask their roommate questions about adopting a pet (type of animal, costs, care, vacation arrangements, etc.). | 4 sources | 2025-03 | - |
 
 ## Family
 
