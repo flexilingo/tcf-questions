@@ -4,16 +4,16 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-372 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+374 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (47)
+- [Culture](#culture) (48)
 - [Economy](#economy) (46)
 - [Education](#education) (51)
 - [Environment](#environment) (33)
 - [Family](#family) (39)
-- [Health](#health) (39)
+- [Health](#health) (40)
 - [Immigration](#immigration) (4)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (24)
@@ -70,6 +70,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 45 | Bien que des progrès notables aient été accomplis au Québec en matière d'égalité entre hommes et femmes, celles-ci se heurtent encore à des difficultés pour accéder à des postes à responsabilité et à des fonctions politiques. Certains secteurs comptent davantage de femmes dirigeantes, mais l'écart demeure, surtout dans les lieux de pouvoir. Les stéréotypes de genre et les inégalités structurelles qui persistent freinent l'accès des femmes aux postes de direction, limitant leur rôle dans la prise de décision et la vie politique. Ce manque de représentation féminine dans ces domaines clés montre qu'il faut poursuivre les efforts pour une véritable égalité des chances et lever les obstacles qui empêchent les femmes de réaliser pleinement leur potentiel. | Present the viewpoint that women still face obstacles reaching leadership and political positions. | 1 source | 2025-01 | - |
 | 46 | Je n'utilise plus les compagnies aériennes low cost ! Leurs appareils sont peu confortables, et les conditions de travail du personnel navigant me semblent difficiles, ce qui me dérange. De plus, la sécurité est-elle vraiment équivalente à celle des compagnies traditionnelles ? Selon moi, pour partir en vacances sans se ruiner, mieux vaut opter pour le train ou la voiture. Certes, on ne peut pas aller aussi loin qu'en avion, mais il existe tant de merveilles à découvrir à proximité ! Roméo, 28 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
 | 47 | L'art suscite la curiosité des habitants de la ville et fait de l'espace urbain un lieu de rencontre entre créateurs et passants. Fresques et performances de rue installent une ambiance immersive, mettant l'art à la portée de tous. De nos jours, la ville n'est plus un simple lieu où l'on vit ; elle se transforme, s'ajuste à sa pluralité, ajoute des espaces de verdure et se pare grâce au street art, ce qui favorise un cadre de vie meilleur tout en respectant la nature. | First document: street art enriches cities, makes art accessible, and improves urban quality of life. | 1 source | 2025-02 | - |
+| 48 | Les restaurants rapides proposent des repas équilibrés et variés, tout en respectant les règles d'hygiène et en offrant un large choix de produits de qualité. En outre, c'est le client lui-même qui compose son menu, ce qui le rend responsable de ses choix. | First document: fast-food restaurants offer balanced, varied, hygienic meals with customer choice. | 1 source | 2025-02 | - |
 
 ## Economy
 
@@ -303,6 +304,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 37 | Toutefois, certaines habitudes alimentaires peuvent nuire à la santé. Ainsi, un excès de sucre, de sel ou de graisses saturées favorise des problèmes tels que l'obésité, les maladies cardiovasculaires et le diabète. De même, des horaires de repas irréguliers peuvent dérégler le métabolisme. Enfin, des habitudes comme manger devant l'écran encouragent à trop manger. Adopter une alimentation saine et équilibrée reste donc essentiel. | Rewrite the document about harmful eating habits and their health risks. | 1 source | 2024-07 | - |
 | 38 | Adrian : Les consultations médicales à distance constituent une solution pratique et efficace pour prendre soin de sa santé. Grâce à elles, on évite les longues attentes et le stress liés aux visites en établissement de santé. Le temps ainsi gagné peut être consacré à d'autres priorités : travail, famille, loisirs. La téléconsultation rend aussi les soins accessibles aux personnes ayant des difficultés à se déplacer. Cette avancée médicale facilite la prise en charge et améliore la qualité de vie, en permettant à chacun de mieux gérer son emploi du temps. | Present Adrian's viewpoint favoring remote medical appointments. | 1 source | 2025-01 | - |
 | 39 | Depuis quelques années, les municipalités encouragent l'usage du vélo en ville, présenté comme plus écologique et silencieux que l'automobile. Mais rouler à vélo en ville n'est-il pas risqué ? Parmi les cyclistes français, 88 % admettent ne pas toujours respecter le code de la route. Résultat : les accidents impliquant des cyclistes se multiplient. Autant privilégier la voiture ! | Second text: cycling in cities is dangerous because cyclists often break traffic rules, leading to more accidents. | 1 source | 2025-01 | - |
+| 40 | La restauration rapide nuit à la santé, car elle entraîne des conséquences irréversibles, telles que l'obésité. | Second document: fast food harms health, causing irreversible issues like obesity. | 1 source | 2025-02 | - |
 
 ## Immigration
 

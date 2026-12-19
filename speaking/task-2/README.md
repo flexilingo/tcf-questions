@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-372 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+374 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,12 +12,12 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (26)
 - [Education](#education) (66)
 - [Environment](#environment) (8)
-- [Family](#family) (87)
+- [Family](#family) (88)
 - [Health](#health) (22)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
-- [Work](#work) (59)
+- [Work](#work) (60)
 
 ## Culture
 
@@ -299,6 +299,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 85 | Vous parlez avec un(e) ami(e). J'ai un colis à envoyer mais je ne peux pas m'en occuper, alors je vous sollicite. Posez-moi des questions afin de décider si vous acceptez de m'aider (délai, taille du colis, temps nécessaire, etc.). | The candidate must ask questions to decide whether to help a friend send a package. | 4 sources | 2024-10 | - |
 | 86 | Je suis votre voisin(e) et j'anime des ateliers de jardinage dans le quartier. Vous voulez y participer : posez-moi des questions (tarif, organisation, activités proposées, etc.). | The candidate must ask a neighbor questions about joining local gardening workshops (price, format, activities, etc.). | 4 sources | 2025-01 | - |
 | 87 | Je suis votre ami(e) et j'apprécie énormément le Canada. Posez-moi des questions pour comprendre ce qui m'attire dans ce pays (cuisine, population, paysages, mode de vie, etc.). | The candidate must ask a friend questions to understand what they love about Canada (food, people, scenery, lifestyle, etc.). | 4 sources | 2025-03 | - |
+| 88 | Je suis votre voisin(e). Vous voulez organiser un pique-nique et vous me demandez des conseils (lieu, repas, activités, matériel à prévoir, etc.). | The candidate must ask a neighbor for advice on organizing a picnic (place, food, activities, equipment needed, etc.). | 4 sources | 2025-03 | - |
 
 ## Health
 
@@ -440,6 +441,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 57 | Je suis un(e) ami(e) canadien(ne). Vous avez prochainement un entretien d'embauche dans une société canadienne. Posez-moi des questions afin de bien vous y préparer (tenue vestimentaire, attitude à adopter, durée prévue, etc.). | The candidate must ask a friend questions to prepare for a job interview. | 4 sources | 2024-09 | - |
 | 58 | Vous venez d'intégrer une entreprise et je suis votre nouveau (nouvelle) collègue. Nous nous croisons pour la première fois. Posez-moi des questions afin de mieux me connaître (mon poste, ma famille, mes loisirs, etc.). | The candidate must ask the examiner, playing a new colleague, questions to get to know them (job, family, hobbies, etc.). | 4 sources | 2024-12 | - |
 | 59 | Vous vous adressez à un collègue (moi), qui fréquente régulièrement une salle de sport près du bureau. Le sujet vous intéresse : interrogez-moi sur cette salle (activités proposées, tarifs, horaires, etc.). | The candidate must ask a colleague questions about a nearby gym (activities, prices, hours, etc.). | 4 sources | 2025-01 | - |
+| 60 | Vous discutez avec un(e) collègue qui organise des sorties de course à pied en groupe. Intéressé(e), vous lui posez des questions pour obtenir plus de détails (lieux, horaires, matériel nécessaire, etc.). | Ask the colleague questions to get details about their group running sessions. | 4 sources | 2025-04 | - |
 
 ---
 

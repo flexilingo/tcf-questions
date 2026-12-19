@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-349 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+351 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,7 +14,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (23)
-- [Immigration](#immigration) (50)
+- [Immigration](#immigration) (52)
 - [Miscellaneous](#miscellaneous) (59)
 - [Technology](#technology) (43)
 - [Work](#work) (51)
@@ -249,6 +249,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 48 | Pensez-vous que les jeunes parviennent aisément à apprendre une langue étrangère ? Pourquoi ? | Give and defend your opinion on whether young people easily master foreign languages. | 4 sources | 2024-07 | - |
 | 49 | Quelles raisons peuvent pousser une personne à s'installer dans un autre pays ? | The candidate must explain and defend reasons why someone would move abroad. | 4 sources | 2024-12 | - |
 | 50 | S'installer dans un pays étranger est une chose simple. Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living abroad is easy. | 4 sources | 2025-01 | - |
+| 51 | Selon vous, que retirent les immigrés de leur vie dans un pays étranger ? | The candidate must give and defend an opinion on what immigrants gain from living abroad. | 4 sources | 2025-02 | - |
+| 52 | D'après vous, quelles sont les meilleures manières de s'intégrer et de se faire accepter dans un environnement nouveau (pays, travail, école, etc.) ? | Give and defend your opinion on how to integrate and be accepted in a new environment. | 4 sources | 2025-03 | - |
 
 ## Miscellaneous
 

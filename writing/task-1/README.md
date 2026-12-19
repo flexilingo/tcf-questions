@@ -4,13 +4,13 @@
 
 A message to one or more people, 60 to 120 words.
 
-272 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+274 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (71)
+- [Culture](#culture) (72)
 - [Economy](#economy) (16)
-- [Education](#education) (46)
+- [Education](#education) (47)
 - [Environment](#environment) (4)
 - [Family](#family) (39)
 - [Health](#health) (23)
@@ -94,6 +94,7 @@ A message to one or more people, 60 to 120 words.
 | 69 | Vous écrivez à vos amis pour trouver un restaurant qui convienne à leurs différentes habitudes alimentaires. Proposez des idées et demandez leur opinion. | Write to your friends to pick a restaurant suiting everyone's dietary habits, giving suggestions and asking their opinion. | 1 source | 2026-02 | - |
 | 70 | Vous êtes parti(e) en voyage au Canada organisé par une agence de voyages. Rédigez un avis pour partager votre expérience et décrire ce que vous avez vécu durant ce séjour. | The candidate must write a review describing their travel experience in Canada booked through a travel agency. | 1 source | 2026-02 | - |
 | 71 | Rédigez un message aux résidents de votre immeuble pour organiser une journée de grand nettoyage de printemps. Répartissez les tâches entre les participants et demandez des volontaires. | Write to building residents to organize a spring cleaning day, assigning tasks and asking for volunteers. | 1 source | 2026-03 | - |
+| 72 | Vous organisez une fête pour votre anniversaire. Rédigez un message à vos amis pour les inviter, en détaillant le déroulement de la soirée et en leur demandant un coup de main pour l'organisation (entre 60 et 120 mots). | Write a message inviting friends to your birthday party, describing the evening's program and asking for help organizing it (60-120 words). | 1 source | 2026-03 | - |
 
 ## Economy
 
@@ -166,6 +167,7 @@ A message to one or more people, 60 to 120 words.
 | 44 | Vous écrivez à votre correspondant francophone pour lui proposer un rendez-vous afin de pratiquer la langue ensemble. Indiquez un lieu, une date et quelques activités possibles. | Write to your francophone pen pal proposing a meeting to practice French, suggesting a place, date, and activities. | 1 source | 2026-02 | - |
 | 45 | Proposez à vos camarades de classe de former un groupe de révision avant un examen. Décrivez votre méthode de travail, le lieu ainsi que les horaires des rencontres. | Propose to classmates forming a study group before an exam, describing your method, location and session times. | 1 source | 2026-03 | - |
 | 46 | Rédigez un message à votre famille pour organiser une sortie au musée voir une exposition. Indiquez la date, le prix et les renseignements pratiques utiles. | Write to your family to organize a museum exhibition visit, giving date, price, and practical details. | 1 source | 2026-03 | - |
+| 47 | Une étude récente de l'Organisation Internationale pour les Migrations révèle que le nombre de personnes déplacées à l'intérieur de leur propre pays à cause de catastrophes climatiques a atteint un niveau record en 2023. Inquiet(e), écrivez un courriel à un(e) ami(e) vivant ailleurs pour évoquer cette situation et ses conséquences possibles. | Writing: write an email to a friend expressing concern about a record number of climate-related internal displacements in 2023 and discussing possible consequences. | 1 source | 2026-03 | - |
 
 ## Environment
 

@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-253 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+255 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (96)
+- [Culture](#culture) (97)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (10)
 - [Family](#family) (11)
 - [Health](#health) (18)
 - [Immigration](#immigration) (18)
-- [Miscellaneous](#miscellaneous) (21)
+- [Miscellaneous](#miscellaneous) (22)
 - [Technology](#technology) (26)
 - [Work](#work) (21)
 
@@ -119,6 +119,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 94 | Après un voyage à l'étranger organisé par une agence, vous envoyez un courriel à celle-ci pour partager vos impressions et votre avis. | Writing: email a travel agency about your impressions of a trip they organized. | 1 source | 2026-03 | - |
 | 95 | Vous avez passé toute une journée sans toucher à votre smartphone. Décrivez les activités que vous avez faites à la place et donnez votre impression sur cette expérience. | Describe a full day spent without using your smartphone, the activities you did instead, and your final impression. | 1 source | 2026-03 | - |
 | 96 | Vous avez pris part au nettoyage d'un parc avec les habitants de votre quartier. Décrivez cette journée et l'atmosphère qui régnait dans le groupe. | Describe a park cleanup day with neighbors and the group atmosphere. | 1 source | 2026-03 | - |
+| 97 | Vous avez couru dans une course solidaire alors qu'il pleuvait fort. Racontez votre journée et expliquez ce qui vous a poussé à ne pas abandonner. | Write a 120-150 word account of running a charity race despite heavy rain and explain why you finished it. | 1 source | 2026-04 | - |
 
 ## Economy
 
@@ -264,6 +265,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 19 | Vous avez découvert un jardin botanique au tout début du printemps. Racontez cette visite et précisez ce qui a retenu le plus votre attention. | Recount a visit to a botanical garden in early spring and what interested you most. | 1 source | 2026-03 | - |
 | 20 | Vous avez dû prendre la parole devant un large public pour la première fois. Racontez cet événement et expliquez comment vous vous y êtes préparé. | Recount your first time speaking in front of a large audience and how you prepared for it. | 1 source | 2026-03 | - |
 | 21 | Un ami est resté loger chez vous plusieurs jours. Racontez ce séjour et décrivez les activités que vous aviez prévues. | Write a 120-150 word account of hosting a friend for several days and the activities organized. | 1 source | 2026-04 | - |
+| 22 | Vous avez commencé à cuisiner davantage avec des produits de votre région. Décrivez votre première semaine et les changements dans vos habitudes. | Write a 120-150 word account of your first week cooking more with local products and how your habits changed. | 1 source | 2026-04 | - |
 
 ## Technology
 
