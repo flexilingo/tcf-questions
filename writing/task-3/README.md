@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-374 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+376 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (4)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (24)
-- [Work](#work) (76)
+- [Work](#work) (78)
 
 ## Culture
 
@@ -442,6 +442,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 74 | Même si des stéréotypes de genre subsistent et minimisent les compétences des femmes dans certains secteurs, nombre d'entre elles occupent et dirigent des structures majeures. Le fait que des métiers comme sage-femme restent très féminisés ne doit pas occulter la réussite de femmes à des postes de très haute responsabilité. Ces succès, obtenus malgré les préjugés sexistes, prouvent que les femmes peuvent exceller et diriger, contribuant ainsi à faire tomber les idées reçues sur les rôles liés au genre. Leur présence à la tête d'organisations importantes représente une avancée notable, même si le chemin vers une égalité complète reste encore à parcourir. | Present the viewpoint that women succeed in leadership despite lingering stereotypes. | 1 source | 2025-01 | - |
 | 75 | Sélectionner une personne en fonction de son sexe risque de dévaloriser les femmes nommées à des postes importants : à cause des quotas, elles ne peuvent pas vraiment démontrer leurs qualités et compétences. En réalité, ces quotas censés lutter contre une discrimination renforcent les stéréotypes de genre. Par ailleurs, une telle mesure peut écarter des hommes pourtant compétents. Lors d'un recrutement, ce sont les compétences, et non le genre, qui devraient primer. | Second text: gender quotas devalue achievement and reinforce stereotypes; competence should matter, not gender. | 1 source | 2025-01 | - |
 | 76 | Christophe, lui, estime qu'ajouter une photo sur un CV reste indispensable pour certaines professions où le physique joue un rôle. Selon lui, la photo ne détermine pas le choix du candidat, mais elle guide le recruteur dans sa décision finale. Il cite l'exemple d'un poste de steward ou d'hôtesse de l'air : un candidat aurait tout intérêt à joindre une photo soignée à son CV afin de décrocher un entretien. | Summarize and compare two opposing viewpoints about including a photo on a résumé, in 120-180 words. | 1 source | 2025-02 | - |
+| 77 | Pierre, 65 ans : Plutôt que de verser de l'argent aux personnes démunies, mieux vaudrait repenser notre façon de vivre. C'est la raison pour laquelle je préfère m'investir régulièrement dans une association de mon quartier, où j'agis comme bénévole. Les personnes sans domicile ont besoin d'un logement et d'un emploi, pas seulement d'argent. Il faut les accompagner vers l'autonomie, ce qui est justement la mission de certains organismes aidant les gens de la rue à retrouver du travail. Donner de l'argent ne sert, selon moi, qu'à soulager notre propre conscience, sans réel effet utile. | Summarize and compare two opposing texts about giving money to homeless people versus supporting them through associations, in 120-180 words. | 1 source | 2025-02 | - |
+| 78 | Point de vue 1 : Au Québec, toutes les professions sont désormais accessibles aux femmes. Autrefois, certains métiers, notamment les postes à responsabilité, étaient plutôt réservés aux hommes. La situation a bien changé : les femmes accèdent aujourd'hui à tous les postes, et l'égalité entre les sexes est devenue une priorité. On compte de plus en plus de femmes à des postes de direction, en ingénierie et dans de nombreux autres secteurs. L'égalité des chances constitue une valeur fondamentale de la société québécoise. | Summarize and compare two opposing texts about gender equality in the workplace in Quebec, in 120-180 words. | 1 source | 2025-02 | - |
 
 ---
 

@@ -4,13 +4,13 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-351 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+353 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (36)
+- [Culture](#culture) (37)
 - [Economy](#economy) (10)
-- [Education](#education) (35)
+- [Education](#education) (36)
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (23)
@@ -59,6 +59,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 34 | Trouvez-vous que les jeunes générations sont moins polies qu'autrefois ? Donnez votre avis. | The candidate must give and defend an opinion on whether today's youth are less polite than before. | 4 sources | 2024-08 | - |
 | 35 | Faudrait-il accorder davantage de place aux activités artistiques (musique, théâtre, dessin, etc.) dans les programmes scolaires ? Donnez votre avis sur cette question. | The candidate must give and defend an opinion on whether schools should focus more on arts. | 4 sources | 2024-09 | - |
 | 36 | Selon vous, le tourisme est-il bénéfique pour votre pays ? Pourquoi ? | The candidate must give and defend an opinion on whether tourism benefits their country. | 4 sources | 2025-01 | - |
+| 37 | Pensez-vous que partager un logement à plusieurs soit une bonne idée ? Pourquoi ? | The candidate must give and defend an opinion on whether sharing an apartment with others is a good idea. | 4 sources | 2025-03 | - |
 
 ## Economy
 
@@ -114,6 +115,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 33 | Chaque été, les magazines proposent des conseils pour maigrir. Selon vous, ces conseils sont-ils fiables et vraiment utiles ? Expliquez pourquoi. | Give and defend an opinion on whether summer weight-loss advice in magazines is reliable and effective. | 4 sources | 2023-10 | - |
 | 34 | Entre le diplôme et l'expérience, lequel est le plus important selon vous ? | Give and defend your opinion on which is more important: a degree or experience. | 4 sources | 2023-11 | - |
 | 35 | À votre avis, les jeunes apprennent-ils plus facilement une langue étrangère que les personnes plus âgées ? | The candidate must give and defend an opinion on whether young people learn foreign languages more easily than older people. | 4 sources | 2024-07 | - |
+| 36 | Que pensez-vous des informations diffusées sur Internet par les médias ? Les jugez-vous intéressantes ou peu fiables ? Pourquoi ? | The candidate must give and defend an opinion on whether online media news is interesting or unreliable. | 4 sources | 2025-03 | - |
 
 ## Environment
 

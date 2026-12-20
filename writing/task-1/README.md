@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-274 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+276 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,7 +12,7 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (16)
 - [Education](#education) (47)
 - [Environment](#environment) (4)
-- [Family](#family) (39)
+- [Family](#family) (41)
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (36)
@@ -221,6 +221,8 @@ A message to one or more people, 60 to 120 words.
 | 37 | Écrivez à vos voisins pour organiser une réunion sur le déblaiement de la neige et l'entretien des espaces communs. | Write to neighbors to organize a meeting about snow removal and maintenance of shared spaces. | 1 source | 2026-01 | - |
 | 38 | Vous invitez un ami ou une amie à passer un moment dans un café-jeux de société. Précisez le lieu, la date, les jeux ou activités proposés et le budget prévu. | Write a message inviting a friend to a board-game café, giving the place, date, activities, and budget. | 1 source | 2026-02 | - |
 | 39 | Rédigez un message pour inviter vos voisins à une journée de plantation dans votre rue. Précisez l'endroit, les horaires ainsi que le matériel à prévoir. | Write a message inviting neighbors to a street planting day, giving the location, times, and equipment needed. | 1 source | 2026-03 | - |
+| 40 | Vous partez en vacances et vous écrivez un message à l'ami qui s'occupera de votre logement pour lui expliquer les consignes à suivre. | Writing: leave instructions for a friend house-sitting while you're on vacation. | 1 source | 2026-03 | - |
+| 41 | Écrivez à un(e) ami(e) pour lui annoncer l'inauguration d'une nouvelle piste cyclable et lui proposer de l'essayer ensemble. | Write to a friend announcing a new bike path and suggesting exploring it together. | 1 source | 2026-03 | - |
 
 ## Health
 

@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-255 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+257 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (97)
+- [Culture](#culture) (98)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (10)
@@ -17,7 +17,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Immigration](#immigration) (18)
 - [Miscellaneous](#miscellaneous) (22)
 - [Technology](#technology) (26)
-- [Work](#work) (21)
+- [Work](#work) (22)
 
 ## Culture
 
@@ -120,6 +120,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 95 | Vous avez passé toute une journée sans toucher à votre smartphone. Décrivez les activités que vous avez faites à la place et donnez votre impression sur cette expérience. | Describe a full day spent without using your smartphone, the activities you did instead, and your final impression. | 1 source | 2026-03 | - |
 | 96 | Vous avez pris part au nettoyage d'un parc avec les habitants de votre quartier. Décrivez cette journée et l'atmosphère qui régnait dans le groupe. | Describe a park cleanup day with neighbors and the group atmosphere. | 1 source | 2026-03 | - |
 | 97 | Vous avez couru dans une course solidaire alors qu'il pleuvait fort. Racontez votre journée et expliquez ce qui vous a poussé à ne pas abandonner. | Write a 120-150 word account of running a charity race despite heavy rain and explain why you finished it. | 1 source | 2026-04 | - |
+| 98 | Vous avez découvert une compagnie de théâtre de votre quartier. Racontez le spectacle et expliquez ce qui vous a donné envie d'y retourner. | Write a 120-150 word account of discovering a local theater troupe and what made you want to return. | 1 source | 2026-04 | - |
 
 ## Economy
 
@@ -323,6 +324,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 19 | Suite à une journée de formation suivie dans votre entreprise, publiez un message sur le forum interne pour raconter cette expérience à vos collègues. | Write a forum post sharing your experience of a company training day with colleagues. | 1 source | 2025-04 | - |
 | 20 | Écrivez un article destiné au journal interne de l'entreprise à propos d'un pique-nique organisé entre collègues. | Write an article for the company newsletter about a picnic organized among colleagues. | 1 source | 2025-04 | - |
 | 21 | Vous avez suivi une journée de formation professionnelle dans le cadre de votre emploi. Votre entreprise vous demande de rédiger un article destiné à vos collègues pour raconter cette expérience. Présentez le déroulement de la journée et donnez votre appréciation (entre 120 et 150 mots). | Write a 120-150 word article for colleagues describing a professional training day and your impressions. | 1 source | 2025-10 | - |
+| 22 | Vous avez suivi un webinaire intitulé « L'intelligence artificielle générative : danger ou chance pour l'emploi ? ». Rédigez, à destination des membres d'un forum consacré aux technologies et au monde du travail, un résumé présentant les points essentiels de cette intervention, puis exposez votre point de vue personnel et argumenté sur ce sujet. | Write a 120-150 word summary for members of a tech-and-employment discussion group about a webinar on AI's impact on jobs, including the key points and your own reasoned opinion. | 1 source | 2026-04 | - |
 
 ---
 
