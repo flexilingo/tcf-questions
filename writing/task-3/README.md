@@ -4,13 +4,13 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-376 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+378 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (48)
+- [Culture](#culture) (49)
 - [Economy](#economy) (46)
-- [Education](#education) (51)
+- [Education](#education) (52)
 - [Environment](#environment) (33)
 - [Family](#family) (39)
 - [Health](#health) (40)
@@ -71,6 +71,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 46 | Je n'utilise plus les compagnies aériennes low cost ! Leurs appareils sont peu confortables, et les conditions de travail du personnel navigant me semblent difficiles, ce qui me dérange. De plus, la sécurité est-elle vraiment équivalente à celle des compagnies traditionnelles ? Selon moi, pour partir en vacances sans se ruiner, mieux vaut opter pour le train ou la voiture. Certes, on ne peut pas aller aussi loin qu'en avion, mais il existe tant de merveilles à découvrir à proximité ! Roméo, 28 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
 | 47 | L'art suscite la curiosité des habitants de la ville et fait de l'espace urbain un lieu de rencontre entre créateurs et passants. Fresques et performances de rue installent une ambiance immersive, mettant l'art à la portée de tous. De nos jours, la ville n'est plus un simple lieu où l'on vit ; elle se transforme, s'ajuste à sa pluralité, ajoute des espaces de verdure et se pare grâce au street art, ce qui favorise un cadre de vie meilleur tout en respectant la nature. | First document: street art enriches cities, makes art accessible, and improves urban quality of life. | 1 source | 2025-02 | - |
 | 48 | Les restaurants rapides proposent des repas équilibrés et variés, tout en respectant les règles d'hygiène et en offrant un large choix de produits de qualité. En outre, c'est le client lui-même qui compose son menu, ce qui le rend responsable de ses choix. | First document: fast-food restaurants offer balanced, varied, hygienic meals with customer choice. | 1 source | 2025-02 | - |
+| 49 | Point de vue 1 : De plus en plus de personnes choisissent de louer et de partager de petits logements, parfois limités à une seule chambre, avec d'autres locataires. Cette solution leur permet avant tout de réaliser des économies et de créer de nouveaux liens. Fondé sur la confiance mutuelle, ce mode de vie offre des logements bien moins onéreux que les hôtels, tout en étant pratique et agréable. En outre, lorsqu'une cuisine est disponible, les colocataires peuvent préparer eux-mêmes leurs repas et limiter ainsi les sorties au restaurant. | Summarize and compare two opposing texts about the pros and cons of shared small rental housing, in 120-180 words. | 1 source | 2025-02 | - |
 
 ## Economy
 
@@ -178,6 +179,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 49 | Rédigez un texte comparant deux points de vue sur l'école à la maison, l'un soulignant l'apprentissage personnalisé sans pression sociale, l'autre pointant le manque d'interactions sociales et de diversité, en 120 à 180 mots. | Compare two opposing views on whether homeschooling is beneficial or limiting for children, in 120-180 words. | 1 source | 2024-05 | - |
 | 50 | Je serais curieux/curieuse de lire les récits et avis d'étudiants ayant déjà vécu une expérience d'études à l'étranger. | Express a request to read testimonials from students who studied abroad. | 1 source | 2025-01 | - |
 | 51 | À mes yeux, s'habiller avec des vêtements de marque n'a pas grande importance. Pourtant, au lycée, cela aide à se faire accepter par les autres. On se moque fréquemment de ceux qui n'en portent pas, ce qui est injuste puisqu'un vêtement ne dit rien de la valeur d'une personne. Accorder trop d'importance à l'habillement peut engendrer jalousie et manque de tolérance chez les jeunes. En plus, ces vêtements sont souvent hors de prix. Marine, 17 ans | Compare two opposing texts about whether wearing brand-name clothes matters, then write your own view in 120-180 words. | 1 source | 2025-01 | - |
+| 52 | Point de vue 1 : De nombreux étudiants suivent des études universitaires pour acquérir un métier. Pourtant, une fois diplômés, ils peinent souvent à décrocher un emploi. Les employeurs exigent fréquemment de l'expérience, alors que les jeunes diplômés n'en possèdent pas encore. Un cercle vicieux se crée : impossible de travailler sans expérience, impossible d'acquérir de l'expérience sans travailler. Pour remédier à cela, certaines universités mettent en place des stages ou des formations en entreprise, afin de mieux préparer les étudiants au marché du travail. | Summarize and compare two opposing texts about the difficulty graduates face finding jobs without experience, in 120-180 words. | 1 source | 2025-02 | - |
 
 ## Environment
 

@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-353 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+355 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,10 +14,10 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Environment](#environment) (17)
 - [Family](#family) (25)
 - [Health](#health) (23)
-- [Immigration](#immigration) (52)
+- [Immigration](#immigration) (53)
 - [Miscellaneous](#miscellaneous) (59)
 - [Technology](#technology) (43)
-- [Work](#work) (51)
+- [Work](#work) (52)
 
 ## Culture
 
@@ -253,6 +253,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 50 | S'installer dans un pays étranger est une chose simple. Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living abroad is easy. | 4 sources | 2025-01 | - |
 | 51 | Selon vous, que retirent les immigrés de leur vie dans un pays étranger ? | The candidate must give and defend an opinion on what immigrants gain from living abroad. | 4 sources | 2025-02 | - |
 | 52 | D'après vous, quelles sont les meilleures manières de s'intégrer et de se faire accepter dans un environnement nouveau (pays, travail, école, etc.) ? | Give and defend your opinion on how to integrate and be accepted in a new environment. | 4 sources | 2025-03 | - |
+| 53 | Tous les jeunes devraient-ils partir vivre à l'étranger pendant six mois minimum afin d'apprendre à se débrouiller seuls ? Qu'en pensez-vous ? | Give and defend your opinion on whether all young people should live abroad for at least six months. | 4 sources | 2025-04 | - |
 
 ## Miscellaneous
 
@@ -421,6 +422,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 49 | Selon vous, quelles mesures les entreprises devraient-elles mettre en place pour faciliter l'intégration des nouvelles recrues ? | The candidate must give and defend an opinion on how companies should help new employees integrate. | 4 sources | 2024-09 | - |
 | 50 | Les entreprises innovent-elles sans cesse en lançant de nouveaux produits ? Quel est votre avis sur cette question ? | The candidate must give and defend an opinion on whether companies constantly create new products. | 4 sources | 2025-01 | - |
 | 51 | Pensez-vous qu'à l'avenir les nouvelles technologies puissent se substituer au travail des êtres humains ? | The candidate must give and defend an opinion on whether new technologies could replace human labor in the future. | 4 sources | 2025-01 | - |
+| 52 | Le télétravail devrait-il être imposé à toutes les personnes dont le métier le permet ? Justifiez votre réponse. | Give and defend your opinion on whether remote work should be mandatory for eligible jobs. | 4 sources | 2025-04 | - |
 
 ---
 

@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-376 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+378 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,7 +13,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Education](#education) (66)
 - [Environment](#environment) (8)
 - [Family](#family) (89)
-- [Health](#health) (22)
+- [Health](#health) (24)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
@@ -329,6 +329,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 20 | Je suis votre voisin(e) et j'ai perdu mon animal de compagnie. Posez-moi des questions pour m'aider à le retrouver (apparence, lieu, méthode de recherche, etc.). | Ask the examiner (your neighbour) questions to help find their lost pet. | 4 sources | 2023-03 | - |
 | 21 | Je suis votre voisin(e) et j'anime des activités sportives dans un centre communautaire. Cette activité vous intéresse. Posez-moi des questions sur son organisation (types de séances, horaires, participants, etc.). | Ask your neighbor questions about the sports activities they run at a community center. | 4 sources | 2024-01 | - |
 | 22 | Vous discutez avec un(e) ami(e). Vous venez d'emménager dans sa ville et vous lui demandez des conseils pour organiser une sortie économique (endroits à visiter, options disponibles, moyens de transport, etc.). | The candidate must ask a friend for advice on a cheap outing (places, options, transport). | 4 sources | 2024-09 | - |
+| 23 | Je travaille à l'office du tourisme. Vous souhaitez organiser un week-end avec un budget limité. Posez-moi vos questions pour obtenir des conseils (activités, destinations, moyens de transport, etc.). | Ask the examiner questions to plan a low-budget weekend (activities, destinations, transport). | 4 sources | 2025-09 | - |
+| 24 | Vous discutez avec un(e) ami(e) français(e) qui rentre tout juste d'un séjour sportif. Cette expérience vous intéresse et vous souhaiteriez la vivre aussi, alors vous lui posez des questions à ce sujet (destination, possibilités offertes, tarif, etc.). | Ask the friend questions about their sports trip in order to consider doing the same. | 4 sources | 2025-09 | - |
 
 ## Immigration
 
