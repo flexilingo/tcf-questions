@@ -4,11 +4,11 @@
 
 A message to one or more people, 60 to 120 words.
 
-278 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+280 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (72)
+- [Culture](#culture) (73)
 - [Economy](#economy) (16)
 - [Education](#education) (47)
 - [Environment](#environment) (4)
@@ -16,7 +16,7 @@ A message to one or more people, 60 to 120 words.
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (37)
-- [Technology](#technology) (4)
+- [Technology](#technology) (5)
 - [Work](#work) (23)
 
 ## Culture
@@ -95,6 +95,7 @@ A message to one or more people, 60 to 120 words.
 | 70 | Vous êtes parti(e) en voyage au Canada organisé par une agence de voyages. Rédigez un avis pour partager votre expérience et décrire ce que vous avez vécu durant ce séjour. | The candidate must write a review describing their travel experience in Canada booked through a travel agency. | 1 source | 2026-02 | - |
 | 71 | Rédigez un message aux résidents de votre immeuble pour organiser une journée de grand nettoyage de printemps. Répartissez les tâches entre les participants et demandez des volontaires. | Write to building residents to organize a spring cleaning day, assigning tasks and asking for volunteers. | 1 source | 2026-03 | - |
 | 72 | Vous organisez une fête pour votre anniversaire. Rédigez un message à vos amis pour les inviter, en détaillant le déroulement de la soirée et en leur demandant un coup de main pour l'organisation (entre 60 et 120 mots). | Write a message inviting friends to your birthday party, describing the evening's program and asking for help organizing it (60-120 words). | 1 source | 2026-03 | - |
+| 73 | Donnez votre avis sur le site voyage.internaute.fr en illustrant vos propos par des exemples issus de votre propre vécu. | Give your opinion on a travel website using examples from your own experience. | 1 source | 2026-04 | - |
 
 ## Economy
 
@@ -318,6 +319,7 @@ A message to one or more people, 60 to 120 words.
 | 2 | France Télévision réalise un reportage sur le sport pratiqué en amateur. Et vous, quel genre de sportif êtes-vous ? Partagez votre témoignage sur francetelevision.fr. | Write a message to France Télévisions describing your experience as an amateur athlete. | 3 sources | 2024-01 | - |
 | 3 | Vous avez passé commande d'un article sur internet, mais celui-ci arrive abîmé. Écrivez un courriel au service client pour signaler l'incident, décrire les dégâts constatés sur le produit et préciser ce que vous souhaitez comme solution. | Write an email to customer service reporting a damaged online order and requesting a resolution. | 2 sources | 2025-02 | - |
 | 4 | L'intelligence artificielle générative occupe une place croissante dans notre quotidien. Vous venez d'essayer un nouvel outil d'IA permettant de créer des images. Rédigez un message destiné à un groupe d'amis pour raconter cette expérience et donner votre opinion. | Writing: write a message to friends describing your experience testing a generative-AI image tool and giving your opinion. | 1 source | 2025-10 | - |
+| 5 | Expliquez à un(e) ami(e) comment prendre rendez-vous chez le médecin en ligne et proposez-lui votre aide si besoin. | Write a message explaining to a friend how to book a medical appointment online and offer to help if needed. | 1 source | 2026-04 | - |
 
 ## Work
 

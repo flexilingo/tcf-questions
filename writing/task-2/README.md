@@ -4,16 +4,16 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-259 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+261 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (99)
+- [Culture](#culture) (100)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (10)
 - [Family](#family) (11)
-- [Health](#health) (18)
+- [Health](#health) (19)
 - [Immigration](#immigration) (18)
 - [Miscellaneous](#miscellaneous) (23)
 - [Technology](#technology) (26)
@@ -122,6 +122,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 97 | Vous avez couru dans une course solidaire alors qu'il pleuvait fort. Racontez votre journée et expliquez ce qui vous a poussé à ne pas abandonner. | Write a 120-150 word account of running a charity race despite heavy rain and explain why you finished it. | 1 source | 2026-04 | - |
 | 98 | Vous avez découvert une compagnie de théâtre de votre quartier. Racontez le spectacle et expliquez ce qui vous a donné envie d'y retourner. | Write a 120-150 word account of discovering a local theater troupe and what made you want to return. | 1 source | 2026-04 | - |
 | 99 | Vous avez visité un musée équipé d'aménagements pour les personnes handicapées. Racontez votre visite et donnez votre avis. | Write a 120-150 word account of visiting a museum with accessibility features and give your opinion. | 1 source | 2026-04 | - |
+| 100 | Vous prenez part à ce concours. Dans votre texte, racontez le déroulement de cette fête (anniversaire, fête culturelle, etc.) et indiquez ce que vous en gardez comme souvenir. | Describe how a celebration went and what you took away from it, for a contest entry. | 1 source | 2026-04 | - |
 
 ## Economy
 
@@ -218,6 +219,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 16 | Vous avez visité une salle de sport récemment et vous laissez votre avis sur son site internet. | Writing: leave your opinion on a gym's website after a recent visit. | 1 source | 2025-09 | - |
 | 17 | Pendant une semaine entière, vous avez utilisé exclusivement les transports en commun. Racontez cette expérience en la comparant à vos habitudes antérieures. | Recount a week using only public transport, comparing it to your previous habits. | 1 source | 2026-01 | - |
 | 18 | Un inconnu vous a rendu un grand service dans les transports en commun. Racontez cette rencontre et expliquez en quoi elle vous a marqué. | Tell the story of a stranger who helped you a lot on public transport and explain why it left a mark on you. | 1 source | 2026-02 | - |
+| 19 | Un incident de transport a bouleversé un voyage important pour vous. Racontez les faits et expliquez comment vous avez résolu la situation. | Recount a transport problem that disrupted an important trip and how you solved it. | 1 source | 2026-05 | - |
 
 ## Immigration
 

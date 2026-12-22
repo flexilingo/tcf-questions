@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-355 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+357 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Family](#family) (25)
 - [Health](#health) (23)
 - [Immigration](#immigration) (53)
-- [Miscellaneous](#miscellaneous) (59)
+- [Miscellaneous](#miscellaneous) (61)
 - [Technology](#technology) (43)
 - [Work](#work) (52)
 
@@ -318,6 +318,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 57 | De nos jours, de nombreuses personnes se sentent seules. Selon vous, pour quelles raisons ? | The candidate must explain and defend reasons why many people feel lonely today. | 4 sources | 2025-02 | - |
 | 58 | Préféreriez-vous avoir un homme ou une femme comme supérieur hiérarchique ? Justifiez votre réponse. | The candidate must state and justify a preference for having a male or female boss. | 4 sources | 2025-02 | - |
 | 59 | Préférez-vous travailler avec des équipes composées de femmes ou d'hommes ? Pourquoi ? | The candidate must give and defend an opinion on preferring to work in all-female or all-male teams. | 4 sources | 2025-02 | - |
+| 60 | Beaucoup de personnes donnent de leur temps libre pour faire du bénévolat. Quel est votre avis à ce sujet ? | Give and defend your opinion on people dedicating free time to volunteering. | 4 sources | 2025-06 | - |
+| 61 | Deux personnes très différentes l'une de l'autre peuvent-elles rester amies toute leur vie ? Quel est votre avis ? | Give and defend your opinion on whether two very different people can stay friends for life. | 4 sources | 2025-06 | - |
 
 ## Technology
 

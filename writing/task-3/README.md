@@ -4,13 +4,13 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-378 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+380 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (49)
 - [Economy](#economy) (46)
-- [Education](#education) (52)
+- [Education](#education) (54)
 - [Environment](#environment) (33)
 - [Family](#family) (39)
 - [Health](#health) (40)
@@ -180,6 +180,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 50 | Je serais curieux/curieuse de lire les récits et avis d'étudiants ayant déjà vécu une expérience d'études à l'étranger. | Express a request to read testimonials from students who studied abroad. | 1 source | 2025-01 | - |
 | 51 | À mes yeux, s'habiller avec des vêtements de marque n'a pas grande importance. Pourtant, au lycée, cela aide à se faire accepter par les autres. On se moque fréquemment de ceux qui n'en portent pas, ce qui est injuste puisqu'un vêtement ne dit rien de la valeur d'une personne. Accorder trop d'importance à l'habillement peut engendrer jalousie et manque de tolérance chez les jeunes. En plus, ces vêtements sont souvent hors de prix. Marine, 17 ans | Compare two opposing texts about whether wearing brand-name clothes matters, then write your own view in 120-180 words. | 1 source | 2025-01 | - |
 | 52 | Point de vue 1 : De nombreux étudiants suivent des études universitaires pour acquérir un métier. Pourtant, une fois diplômés, ils peinent souvent à décrocher un emploi. Les employeurs exigent fréquemment de l'expérience, alors que les jeunes diplômés n'en possèdent pas encore. Un cercle vicieux se crée : impossible de travailler sans expérience, impossible d'acquérir de l'expérience sans travailler. Pour remédier à cela, certaines universités mettent en place des stages ou des formations en entreprise, afin de mieux préparer les étudiants au marché du travail. | Summarize and compare two opposing texts about the difficulty graduates face finding jobs without experience, in 120-180 words. | 1 source | 2025-02 | - |
+| 53 | Point de vue 1 : Les distributeurs automatiques installés dans les établissements scolaires favoriseraient l'obésité, car ils poussent trop souvent les élèves à consommer en excès des boissons sucrées, du chocolat et diverses friandises. | Summarize and compare two opposing texts about vending machines in schools contributing to obesity, in 120-180 words. | 1 source | 2025-02 | - |
+| 54 | Point de vue 2 : Ces distributeurs automatiques offrent aux élèves un accès pratique à la nourriture, tout en leur permettant de rester au chaud et en sécurité au sein même de l'établissement scolaire. | Summarize and compare two opposing texts, this one arguing vending machines in schools are convenient and safe, in 120-180 words. | 1 source | 2025-02 | - |
 
 ## Environment
 

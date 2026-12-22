@@ -4,20 +4,20 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-378 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+380 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (70)
 - [Economy](#economy) (26)
-- [Education](#education) (66)
+- [Education](#education) (67)
 - [Environment](#environment) (8)
 - [Family](#family) (89)
 - [Health](#health) (24)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
-- [Work](#work) (60)
+- [Work](#work) (61)
 
 ## Culture
 
@@ -195,6 +195,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 64 | Je suis votre enseignant(e) de français. Vous souhaitez travailler au Canada cet été. Posez-moi des questions pour savoir comment trouver un emploi là-bas (régions, types d'emplois, salaires, etc.). | The candidate must ask the examiner, playing their French teacher, questions about finding a summer job in Canada (regions, jobs, pay, etc.). | 4 sources | 2025-01 | - |
 | 65 | Je suis un(e) ami(e) francophone. Vous voulez découvrir ma ville à pied. Demandez-moi des renseignements sur des lieux intéressants à visiter (endroits, activités, tarifs, etc.). | The candidate must ask a French-speaking friend questions about interesting places to visit in their city (places, activities, prices, etc.). | 4 sources | 2025-02 | - |
 | 66 | Je suis votre voisin(e) et je vous ai invité(e) à une soirée entre voisins lundi prochain. Vous venez d'emménager dans l'immeuble et voulez en savoir plus : posez-moi des questions (heure, plat à apporter, ambiance, etc.). | The candidate must ask a neighbor questions about a neighborhood party they've been invited to (time, dish to bring, atmosphere, etc.). | 4 sources | 2025-02 | - |
+| 67 | Vous vous adressez à l'accueil d'une école de langues. Vous voulez suivre des cours de français et posez des questions afin de choisir la formation la mieux adaptée (type de cours, durée, tarif, etc.). | Ask the language school staff questions to choose the best suited French course. | 4 sources | 2025-09 | - |
 
 ## Environment
 
@@ -446,6 +447,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 58 | Vous venez d'intégrer une entreprise et je suis votre nouveau (nouvelle) collègue. Nous nous croisons pour la première fois. Posez-moi des questions afin de mieux me connaître (mon poste, ma famille, mes loisirs, etc.). | The candidate must ask the examiner, playing a new colleague, questions to get to know them (job, family, hobbies, etc.). | 4 sources | 2024-12 | - |
 | 59 | Vous vous adressez à un collègue (moi), qui fréquente régulièrement une salle de sport près du bureau. Le sujet vous intéresse : interrogez-moi sur cette salle (activités proposées, tarifs, horaires, etc.). | The candidate must ask a colleague questions about a nearby gym (activities, prices, hours, etc.). | 4 sources | 2025-01 | - |
 | 60 | Vous discutez avec un(e) collègue qui organise des sorties de course à pied en groupe. Intéressé(e), vous lui posez des questions pour obtenir plus de détails (lieux, horaires, matériel nécessaire, etc.). | Ask the colleague questions to get details about their group running sessions. | 4 sources | 2025-04 | - |
+| 61 | Vous parlez avec un(e) ami(e) qui travaille dans une entreprise canadienne. Vous aimeriez travailler au Canada et lui posez des questions sur son expérience professionnelle (parcours, missions, relations au travail, conditions d'emploi, etc.). | Ask the friend questions about their work experience in a Canadian company. | 4 sources | 2025-09 | - |
 
 ---
 
