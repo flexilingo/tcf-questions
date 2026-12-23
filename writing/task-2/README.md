@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-261 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+263 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Family](#family) (11)
 - [Health](#health) (19)
 - [Immigration](#immigration) (18)
-- [Miscellaneous](#miscellaneous) (23)
+- [Miscellaneous](#miscellaneous) (25)
 - [Technology](#technology) (26)
 - [Work](#work) (22)
 
@@ -271,6 +271,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 21 | Un ami est resté loger chez vous plusieurs jours. Racontez ce séjour et décrivez les activités que vous aviez prévues. | Write a 120-150 word account of hosting a friend for several days and the activities organized. | 1 source | 2026-04 | - |
 | 22 | Vous avez commencé à cuisiner davantage avec des produits de votre région. Décrivez votre première semaine et les changements dans vos habitudes. | Write a 120-150 word account of your first week cooking more with local products and how your habits changed. | 1 source | 2026-04 | - |
 | 23 | Vous avez tenté de réparer vous-même un meuble, sans succès. Racontez cet épisode et ce que vous en avez retiré. | Write a 120-150 word account of trying to repair furniture alone, with an unexpected result, and what you learned. | 1 source | 2026-04 | - |
+| 24 | Vous avez appris à nager dans une nouvelle piscine. Racontez vos progrès et décrivez les obstacles que vous avez rencontrés. | Recount learning to swim in a new pool, describing progress and difficulties. | 1 source | 2026-05 | - |
+| 25 | Vous avez fait un premier camping entre amis. Racontez cette expérience et précisez ce que vous avez apprécié ou moins apprécié. | Recount a first camping trip with friends, noting what you liked and disliked. | 1 source | 2026-05 | - |
 
 ## Technology
 

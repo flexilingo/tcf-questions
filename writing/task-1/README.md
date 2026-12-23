@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-280 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+282 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,10 +12,10 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (16)
 - [Education](#education) (47)
 - [Environment](#environment) (4)
-- [Family](#family) (42)
+- [Family](#family) (43)
 - [Health](#health) (23)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (37)
+- [Miscellaneous](#miscellaneous) (38)
 - [Technology](#technology) (5)
 - [Work](#work) (23)
 
@@ -225,6 +225,7 @@ A message to one or more people, 60 to 120 words.
 | 40 | Vous partez en vacances et vous écrivez un message à l'ami qui s'occupera de votre logement pour lui expliquer les consignes à suivre. | Writing: leave instructions for a friend house-sitting while you're on vacation. | 1 source | 2026-03 | - |
 | 41 | Écrivez à un(e) ami(e) pour lui annoncer l'inauguration d'une nouvelle piste cyclable et lui proposer de l'essayer ensemble. | Write to a friend announcing a new bike path and suggesting exploring it together. | 1 source | 2026-03 | - |
 | 42 | Demandez à un(e) voisin(e) de vous aider à créer un petit jardin sur le toit de votre immeuble. Décrivez le projet et suggérez un planning. | Write a message asking a neighbor to help set up a small rooftop garden, describing the project and suggesting a timeline. | 1 source | 2026-04 | - |
+| 43 | Proposez à vos voisins d'organiser une journée d'échange d'objets et de vêtements. Précisez les règles à suivre et l'endroit où déposer les articles. | Write a message proposing to neighbors a day for swapping items and clothes, explaining the rules and drop-off location. | 1 source | 2026-04 | - |
 
 ## Health
 
@@ -310,6 +311,7 @@ A message to one or more people, 60 to 120 words.
 | 35 | Vous laissez un message à votre colocataire pour lui indiquer comment s'occuper de vos plantes pendant votre absence, en précisant les précautions à respecter. | Write a message to your roommate explaining how to water your plants while you're away and what precautions to take. | 1 source | 2026-02 | - |
 | 36 | Vous parlez à votre cousin ou cousine d'un festival hivernal organisé dans votre ville et vous l'invitez à venir avec vous. | Write to your cousin about a winter festival in your city and invite them to join you. | 1 source | 2026-02 | - |
 | 37 | Écrivez à un(e) ami(e) pour lui parler du marché de producteurs qui vient d'ouvrir près de chez vous et l'inviter à s'y rendre avec vous. | Write to a friend about a newly opened farmers' market and invite them to go together. | 1 source | 2026-03 | - |
+| 38 | Invitez votre entourage à un pique-nique dès que le temps le permettra. Précisez le lieu, une date envisageable et ce que chacun doit apporter. | Write a message inviting relatives to a picnic once the weather allows, mentioning the place, a possible date, and what each person should bring. | 1 source | 2026-04 | - |
 
 ## Technology
 

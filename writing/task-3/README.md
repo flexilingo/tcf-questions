@@ -4,13 +4,13 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-380 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+382 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (49)
 - [Economy](#economy) (46)
-- [Education](#education) (54)
+- [Education](#education) (56)
 - [Environment](#environment) (33)
 - [Family](#family) (39)
 - [Health](#health) (40)
@@ -182,6 +182,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 52 | Point de vue 1 : De nombreux étudiants suivent des études universitaires pour acquérir un métier. Pourtant, une fois diplômés, ils peinent souvent à décrocher un emploi. Les employeurs exigent fréquemment de l'expérience, alors que les jeunes diplômés n'en possèdent pas encore. Un cercle vicieux se crée : impossible de travailler sans expérience, impossible d'acquérir de l'expérience sans travailler. Pour remédier à cela, certaines universités mettent en place des stages ou des formations en entreprise, afin de mieux préparer les étudiants au marché du travail. | Summarize and compare two opposing texts about the difficulty graduates face finding jobs without experience, in 120-180 words. | 1 source | 2025-02 | - |
 | 53 | Point de vue 1 : Les distributeurs automatiques installés dans les établissements scolaires favoriseraient l'obésité, car ils poussent trop souvent les élèves à consommer en excès des boissons sucrées, du chocolat et diverses friandises. | Summarize and compare two opposing texts about vending machines in schools contributing to obesity, in 120-180 words. | 1 source | 2025-02 | - |
 | 54 | Point de vue 2 : Ces distributeurs automatiques offrent aux élèves un accès pratique à la nourriture, tout en leur permettant de rester au chaud et en sécurité au sein même de l'établissement scolaire. | Summarize and compare two opposing texts, this one arguing vending machines in schools are convenient and safe, in 120-180 words. | 1 source | 2025-02 | - |
+| 55 | Point de vue 2 : Selon certains, faire des études universitaires n'apporte pas vraiment d'avantages, et beaucoup jugent même que c'est une perte de temps. On peut acquérir des connaissances essentielles sans passer par l'université. De plus, posséder un diplôme ne garantit pas de devenir un bon dirigeant : un leader efficace doit surtout faire preuve de créativité, d'écoute et d'expérience, des qualités qui s'acquièrent en dehors des amphithéâtres. D'ailleurs, certaines personnes réussissent mieux sans diplôme, en apprenant directement sur le terrain. | Summarize and compare two opposing texts about whether university studies are truly useful, in 120-180 words. | 1 source | 2025-02 | - |
+| 56 | Rouler à vélo en ville présente des dangers réels, comme le montrent les accidents recensés chaque année. La forte densité de véhicules, le non-respect du code de la route et le manque de pistes cyclables rendent la circulation dangereuse pour les cyclistes. À cela s'ajoute une exposition constante à la pollution de l'air, notamment au monoxyde de carbone, dont la nocivité est prouvée. Le vélo en ville pose donc un double problème : sécurité et santé. | Document discussing safety and health risks of urban cycling. | 1 source | 2025-02 | - |
 
 ## Environment
 

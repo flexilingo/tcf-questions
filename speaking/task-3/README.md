@@ -4,14 +4,14 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-357 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+359 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (37)
+- [Culture](#culture) (38)
 - [Economy](#economy) (10)
 - [Education](#education) (36)
-- [Environment](#environment) (17)
+- [Environment](#environment) (18)
 - [Family](#family) (25)
 - [Health](#health) (23)
 - [Immigration](#immigration) (53)
@@ -60,6 +60,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 35 | Faudrait-il accorder davantage de place aux activités artistiques (musique, théâtre, dessin, etc.) dans les programmes scolaires ? Donnez votre avis sur cette question. | The candidate must give and defend an opinion on whether schools should focus more on arts. | 4 sources | 2024-09 | - |
 | 36 | Selon vous, le tourisme est-il bénéfique pour votre pays ? Pourquoi ? | The candidate must give and defend an opinion on whether tourism benefits their country. | 4 sources | 2025-01 | - |
 | 37 | Pensez-vous que partager un logement à plusieurs soit une bonne idée ? Pourquoi ? | The candidate must give and defend an opinion on whether sharing an apartment with others is a good idea. | 4 sources | 2025-03 | - |
+| 38 | Entre aller au théâtre et aller au cinéma, que préférez-vous ? Expliquez votre choix. | Give and defend your preference between theatre and cinema. | 4 sources | 2025-06 | - |
 
 ## Economy
 
@@ -138,6 +139,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 15 | Pour préserver l'environnement, est-il essentiel d'acheter des produits locaux et de saison ? Justifiez votre point de vue. | Explain and defend your position on whether buying local, seasonal products is essential to protect the environment. | 5 sources | 2025-01 | - |
 | 16 | Toutes les espèces menacées devraient-elles être protégées ? Partagez-vous ce point de vue ? Expliquez pourquoi. | Give and defend your opinion on whether all endangered animals should be protected. | 5 sources | 2025-10 | - |
 | 17 | Que pensez-vous du fait d'avoir un animal de compagnie à la maison ? | The candidate must give their opinion on keeping a pet at home. | 5 sources | 2026-03 | - |
+| 18 | Pensez-vous que les petits gestes accomplis au quotidien puissent réellement contribuer à protéger la planète ? Donnez votre avis. | Give and defend your opinion on whether daily small actions can really help protect the planet. | 4 sources | 2025-06 | - |
 
 ## Family
 

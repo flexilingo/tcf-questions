@@ -4,12 +4,12 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-380 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+382 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (70)
-- [Economy](#economy) (26)
+- [Culture](#culture) (71)
+- [Economy](#economy) (27)
 - [Education](#education) (67)
 - [Environment](#environment) (8)
 - [Family](#family) (89)
@@ -93,6 +93,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 68 | Vous discutez avec un(e) employé(e) du centre culturel municipal (moi). Vous souhaitez vous inscrire à une activité artistique (musique, dessin, théâtre, danse, etc.). Posez-moi des questions (horaires, options, tarifs, etc.). | The candidate must ask a cultural center employee questions about enrolling in an artistic activity (hours, options, prices, etc.). | 4 sources | 2025-02 | - |
 | 69 | Je suis votre voisin(e) et je pars au Canada la semaine prochaine. Posez-moi des questions sur ce voyage (durée, destinations, programme, type de séjour, etc.). | The candidate must ask a neighbor questions about their upcoming trip to Canada (duration, destinations, itinerary, type of trip, etc.). | 4 sources | 2025-03 | - |
 | 70 | Je travaille dans une agence immobilière. Vous venez d'arriver au Québec et vous cherchez un logement. Vous me posez des questions sur les démarches à suivre pour trouver un appartement (procédure, quartiers, types de logements, etc.). | Ask the real estate agent questions about finding an apartment in Quebec. | 4 sources | 2025-06 | - |
+| 71 | Vous vous présentez au guichet d'une billetterie de spectacles. En vacances au Canada, vous voulez assister à un spectacle et posez des questions pour faire votre choix (genres proposés, horaires, tarifs, etc.). | Ask the ticket office staff questions to choose a show to attend. | 4 sources | 2025-09 | - |
 
 ## Economy
 
@@ -124,6 +125,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 24 | Je suis employé(e) de la mairie. Vous souhaitez louer la salle des fêtes. Posez-moi des questions sur l'organisation d'un événement (prestations, tarifs, sécurité, etc.). | The candidate must ask the town hall employee questions about renting an event hall. | 5 sources | 2023-03 | - |
 | 25 | Vous vous rendez dans une agence de voyages qui propose des excursions d'une journée. Intéressé(e), posez-moi des questions sur ces sorties (destinations, tarifs, déroulement, etc.). | The candidate must ask a travel agent questions about day-trip excursions. | 5 sources | 2024-10 | - |
 | 26 | Vous appelez un magasin d'alimentation. En tant que client(e), vous souhaitez faire livrer vos courses à domicile. Vous me questionnez sur les conditions proposées : délais, coût, mode de livraison, etc. | The candidate calls a grocery store to ask about home delivery conditions (timing, cost, method). | 5 sources | 2025-02 | - |
+| 27 | Je travaille à la ludothèque municipale. Vous voulez vous y inscrire et me posez des questions sur son fonctionnement (jeux disponibles, horaires, tarifs, etc.). | Ask the toy library staff questions about how it operates. | 4 sources | 2025-10 | - |
 
 ## Education
 
