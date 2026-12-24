@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-263 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+265 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,12 +12,12 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (10)
-- [Family](#family) (11)
+- [Family](#family) (12)
 - [Health](#health) (19)
 - [Immigration](#immigration) (18)
 - [Miscellaneous](#miscellaneous) (25)
 - [Technology](#technology) (26)
-- [Work](#work) (22)
+- [Work](#work) (23)
 
 ## Culture
 
@@ -196,6 +196,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 9 | Vous êtes bénévole dans une association qui visite des personnes âgées. Rédigez un article pour le journal municipal afin de raconter votre expérience et d'inciter d'autres personnes à s'engager dans cette association. | The candidate must write an article recounting a volunteer experience visiting elderly people and encouraging others to join the association. | 1 source | 2024-10 | - |
 | 10 | Vous avez vécu un moment fort en émotion (anniversaire, mariage, etc.). Rédigez un récit pour partager ce souvenir et mettre en valeur ce qui vous a le plus touché(e). | Write a narrative sharing a memorable personal event and what struck you most about it. | 1 source | 2025-03 | - |
 | 11 | De nos jours, les écrans amènent les enfants à bouger de moins en moins, ce qui préoccupe fortement les parents. Cela réduit les jeux inventifs, les vrais échanges entre enfants et l'activité physique. Et si vous incitiez vos enfants à lâcher leurs appareils pour tester des activités amusantes ? | Write a short piece encouraging parents to have children try fun activities instead of screens. | 1 source | 2026-04 | - |
+| 12 | Vous avez organisé une fête surprise pour un anniversaire. Décrivez les préparatifs et racontez le moment où la personne a découvert la surprise. | Recount organizing a surprise birthday party, from preparations to the reveal moment. | 1 source | 2026-05 | - |
 
 ## Health
 
@@ -331,6 +332,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 20 | Écrivez un article destiné au journal interne de l'entreprise à propos d'un pique-nique organisé entre collègues. | Write an article for the company newsletter about a picnic organized among colleagues. | 1 source | 2025-04 | - |
 | 21 | Vous avez suivi une journée de formation professionnelle dans le cadre de votre emploi. Votre entreprise vous demande de rédiger un article destiné à vos collègues pour raconter cette expérience. Présentez le déroulement de la journée et donnez votre appréciation (entre 120 et 150 mots). | Write a 120-150 word article for colleagues describing a professional training day and your impressions. | 1 source | 2025-10 | - |
 | 22 | Vous avez suivi un webinaire intitulé « L'intelligence artificielle générative : danger ou chance pour l'emploi ? ». Rédigez, à destination des membres d'un forum consacré aux technologies et au monde du travail, un résumé présentant les points essentiels de cette intervention, puis exposez votre point de vue personnel et argumenté sur ce sujet. | Write a 120-150 word summary for members of a tech-and-employment discussion group about a webinar on AI's impact on jobs, including the key points and your own reasoned opinion. | 1 source | 2026-04 | - |
+| 23 | Vous avez passé une journée à assister un vendeur sur un marché. Racontez cette expérience et dites ce que vous avez appris sur ce métier. | Recount a day helping a market vendor and what you learned about that trade. | 1 source | 2026-05 | - |
 
 ---
 

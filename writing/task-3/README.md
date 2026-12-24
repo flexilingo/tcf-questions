@@ -4,11 +4,11 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-382 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+384 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (49)
+- [Culture](#culture) (51)
 - [Economy](#economy) (46)
 - [Education](#education) (56)
 - [Environment](#environment) (33)
@@ -72,6 +72,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 47 | L'art suscite la curiosité des habitants de la ville et fait de l'espace urbain un lieu de rencontre entre créateurs et passants. Fresques et performances de rue installent une ambiance immersive, mettant l'art à la portée de tous. De nos jours, la ville n'est plus un simple lieu où l'on vit ; elle se transforme, s'ajuste à sa pluralité, ajoute des espaces de verdure et se pare grâce au street art, ce qui favorise un cadre de vie meilleur tout en respectant la nature. | First document: street art enriches cities, makes art accessible, and improves urban quality of life. | 1 source | 2025-02 | - |
 | 48 | Les restaurants rapides proposent des repas équilibrés et variés, tout en respectant les règles d'hygiène et en offrant un large choix de produits de qualité. En outre, c'est le client lui-même qui compose son menu, ce qui le rend responsable de ses choix. | First document: fast-food restaurants offer balanced, varied, hygienic meals with customer choice. | 1 source | 2025-02 | - |
 | 49 | Point de vue 1 : De plus en plus de personnes choisissent de louer et de partager de petits logements, parfois limités à une seule chambre, avec d'autres locataires. Cette solution leur permet avant tout de réaliser des économies et de créer de nouveaux liens. Fondé sur la confiance mutuelle, ce mode de vie offre des logements bien moins onéreux que les hôtels, tout en étant pratique et agréable. En outre, lorsqu'une cuisine est disponible, les colocataires peuvent préparer eux-mêmes leurs repas et limiter ainsi les sorties au restaurant. | Summarize and compare two opposing texts about the pros and cons of shared small rental housing, in 120-180 words. | 1 source | 2025-02 | - |
+| 50 | Rédigez un article de blog dans lequel vous exprimez votre admiration pour une personne, célèbre ou non, en mettant en valeur ses actions et en expliquant en quoi elle vous inspire. | Write a blog post expressing admiration for a person and explaining why they inspire you. | 1 source | 2025-02 | - |
+| 51 | Rédigez une lettre de plainte pour faire part de votre mécontentement envers les prestations d'une agence de voyages, suite à un séjour mal organisé. | Write a complaint letter about poor service from a travel agency during a trip. | 1 source | 2025-02 | - |
 
 ## Economy
 

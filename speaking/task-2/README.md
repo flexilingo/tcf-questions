@@ -4,16 +4,16 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-382 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+384 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (71)
 - [Economy](#economy) (27)
-- [Education](#education) (67)
+- [Education](#education) (68)
 - [Environment](#environment) (8)
 - [Family](#family) (89)
-- [Health](#health) (24)
+- [Health](#health) (25)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
@@ -198,6 +198,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 65 | Je suis un(e) ami(e) francophone. Vous voulez découvrir ma ville à pied. Demandez-moi des renseignements sur des lieux intéressants à visiter (endroits, activités, tarifs, etc.). | The candidate must ask a French-speaking friend questions about interesting places to visit in their city (places, activities, prices, etc.). | 4 sources | 2025-02 | - |
 | 66 | Je suis votre voisin(e) et je vous ai invité(e) à une soirée entre voisins lundi prochain. Vous venez d'emménager dans l'immeuble et voulez en savoir plus : posez-moi des questions (heure, plat à apporter, ambiance, etc.). | The candidate must ask a neighbor questions about a neighborhood party they've been invited to (time, dish to bring, atmosphere, etc.). | 4 sources | 2025-02 | - |
 | 67 | Vous vous adressez à l'accueil d'une école de langues. Vous voulez suivre des cours de français et posez des questions afin de choisir la formation la mieux adaptée (type de cours, durée, tarif, etc.). | Ask the language school staff questions to choose the best suited French course. | 4 sources | 2025-09 | - |
+| 68 | Vous incarnez un ami ou une amie qui revient tout juste d'un séjour de deux semaines au Canada. Le candidat, qui s'apprête à partir prochainement, vous interroge pour obtenir des informations utiles (coûts, population, gastronomie, météo, moyens de transport, etc.). | Ask the examiner, who just returned from a two-week trip to Canada, practical questions before your own upcoming trip. | 4 sources | 2025-10 | - |
 
 ## Environment
 
@@ -334,6 +335,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 22 | Vous discutez avec un(e) ami(e). Vous venez d'emménager dans sa ville et vous lui demandez des conseils pour organiser une sortie économique (endroits à visiter, options disponibles, moyens de transport, etc.). | The candidate must ask a friend for advice on a cheap outing (places, options, transport). | 4 sources | 2024-09 | - |
 | 23 | Je travaille à l'office du tourisme. Vous souhaitez organiser un week-end avec un budget limité. Posez-moi vos questions pour obtenir des conseils (activités, destinations, moyens de transport, etc.). | Ask the examiner questions to plan a low-budget weekend (activities, destinations, transport). | 4 sources | 2025-09 | - |
 | 24 | Vous discutez avec un(e) ami(e) français(e) qui rentre tout juste d'un séjour sportif. Cette expérience vous intéresse et vous souhaiteriez la vivre aussi, alors vous lui posez des questions à ce sujet (destination, possibilités offertes, tarif, etc.). | Ask the friend questions about their sports trip in order to consider doing the same. | 4 sources | 2025-09 | - |
+| 25 | Vous souhaitez vous inscrire dans le club sportif où je travaille et choisir un cours. Posez-moi des questions pour comparer les activités proposées, les créneaux horaires et les prix. | Ask the sports club staff questions to compare activities, schedules and prices. | 4 sources | 2025-10 | - |
 
 ## Immigration
 

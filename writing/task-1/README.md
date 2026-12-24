@@ -4,13 +4,13 @@
 
 A message to one or more people, 60 to 120 words.
 
-282 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+284 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (73)
 - [Economy](#economy) (16)
-- [Education](#education) (47)
+- [Education](#education) (49)
 - [Environment](#environment) (4)
 - [Family](#family) (43)
 - [Health](#health) (23)
@@ -169,6 +169,8 @@ A message to one or more people, 60 to 120 words.
 | 45 | Proposez à vos camarades de classe de former un groupe de révision avant un examen. Décrivez votre méthode de travail, le lieu ainsi que les horaires des rencontres. | Propose to classmates forming a study group before an exam, describing your method, location and session times. | 1 source | 2026-03 | - |
 | 46 | Rédigez un message à votre famille pour organiser une sortie au musée voir une exposition. Indiquez la date, le prix et les renseignements pratiques utiles. | Write to your family to organize a museum exhibition visit, giving date, price, and practical details. | 1 source | 2026-03 | - |
 | 47 | Une étude récente de l'Organisation Internationale pour les Migrations révèle que le nombre de personnes déplacées à l'intérieur de leur propre pays à cause de catastrophes climatiques a atteint un niveau record en 2023. Inquiet(e), écrivez un courriel à un(e) ami(e) vivant ailleurs pour évoquer cette situation et ses conséquences possibles. | Writing: write an email to a friend expressing concern about a record number of climate-related internal displacements in 2023 and discussing possible consequences. | 1 source | 2026-03 | - |
+| 48 | Prévenez votre ami(e) que les inscriptions sont ouvertes pour une formation qui vous intéresse et conseillez-lui de s'y inscrire. | Write a message telling a friend that registration is open for a course you're interested in and recommending it to them. | 1 source | 2026-04 | - |
+| 49 | Répondez à Laura en lui présentant une salle de sport que vous fréquentez, en indiquant les informations pratiques utiles (adresse, cours proposés, tarifs, etc.). | Reply to Laura describing a gym you know, with practical details like location, classes and prices. | 1 source | 2026-04 | - |
 
 ## Environment
 

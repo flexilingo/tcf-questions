@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-359 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+361 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,9 +12,9 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Economy](#economy) (10)
 - [Education](#education) (36)
 - [Environment](#environment) (18)
-- [Family](#family) (25)
+- [Family](#family) (26)
 - [Health](#health) (23)
-- [Immigration](#immigration) (53)
+- [Immigration](#immigration) (54)
 - [Miscellaneous](#miscellaneous) (61)
 - [Technology](#technology) (43)
 - [Work](#work) (52)
@@ -170,6 +170,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 23 | Vous êtes mon voisin ou ma voisine. Vous venez tout juste d'arriver au Canada et vous devez trouver un établissement scolaire pour vos enfants. Posez-moi des questions à ce sujet (genres d'écoles, démarches d'inscription, activités proposées, etc.). | The candidate must ask the examiner (playing a neighbor) questions to find a school for their children in Canada. | 5 sources | 2023-05 | - |
 | 24 | Peut-on être heureux en vivant seul ? Quelle est votre position sur cette question ? | Give and defend your opinion on whether one can be happy living alone. | 5 sources | 2025-10 | - |
 | 25 | Certains parents choisissent d'instruire eux-mêmes leurs enfants à domicile. Quel est votre avis sur cette pratique ? | The candidate must give and defend an opinion on homeschooling. | 4 sources | 2023-04 | - |
+| 26 | Est-ce une bonne idée de travailler avec des amis ou des membres de sa famille ? Quel est votre avis sur cette question ? | Give and defend your opinion on working with friends or family members. | 4 sources | 2025-07 | - |
 
 ## Health
 
@@ -256,6 +257,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 51 | Selon vous, que retirent les immigrés de leur vie dans un pays étranger ? | The candidate must give and defend an opinion on what immigrants gain from living abroad. | 4 sources | 2025-02 | - |
 | 52 | D'après vous, quelles sont les meilleures manières de s'intégrer et de se faire accepter dans un environnement nouveau (pays, travail, école, etc.) ? | Give and defend your opinion on how to integrate and be accepted in a new environment. | 4 sources | 2025-03 | - |
 | 53 | Tous les jeunes devraient-ils partir vivre à l'étranger pendant six mois minimum afin d'apprendre à se débrouiller seuls ? Qu'en pensez-vous ? | Give and defend your opinion on whether all young people should live abroad for at least six months. | 4 sources | 2025-04 | - |
+| 54 | Selon vous, quel âge est le plus propice pour aller vivre à l'étranger ? Justifiez votre réponse. | Give and defend your opinion on the best age to move abroad. | 4 sources | 2025-06 | - |
 
 ## Miscellaneous
 
