@@ -4,11 +4,11 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-384 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+386 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (51)
+- [Culture](#culture) (52)
 - [Economy](#economy) (46)
 - [Education](#education) (56)
 - [Environment](#environment) (33)
@@ -17,7 +17,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Immigration](#immigration) (4)
 - [Miscellaneous](#miscellaneous) (13)
 - [Technology](#technology) (24)
-- [Work](#work) (78)
+- [Work](#work) (79)
 
 ## Culture
 
@@ -74,6 +74,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 49 | Point de vue 1 : De plus en plus de personnes choisissent de louer et de partager de petits logements, parfois limités à une seule chambre, avec d'autres locataires. Cette solution leur permet avant tout de réaliser des économies et de créer de nouveaux liens. Fondé sur la confiance mutuelle, ce mode de vie offre des logements bien moins onéreux que les hôtels, tout en étant pratique et agréable. En outre, lorsqu'une cuisine est disponible, les colocataires peuvent préparer eux-mêmes leurs repas et limiter ainsi les sorties au restaurant. | Summarize and compare two opposing texts about the pros and cons of shared small rental housing, in 120-180 words. | 1 source | 2025-02 | - |
 | 50 | Rédigez un article de blog dans lequel vous exprimez votre admiration pour une personne, célèbre ou non, en mettant en valeur ses actions et en expliquant en quoi elle vous inspire. | Write a blog post expressing admiration for a person and explaining why they inspire you. | 1 source | 2025-02 | - |
 | 51 | Rédigez une lettre de plainte pour faire part de votre mécontentement envers les prestations d'une agence de voyages, suite à un séjour mal organisé. | Write a complaint letter about poor service from a travel agency during a trip. | 1 source | 2025-02 | - |
+| 52 | Témoignage d'Aïcha : Je m'appelle Aïcha et j'aime par-dessus tout partager des moments conviviaux. À vrai dire, cuisiner ne m'attire pas vraiment, mais manger dehors, si ! Partager un repas, pour moi, c'est avant tout discuter et créer du lien avec les autres. Voilà pourquoi je préfère retrouver mes proches autour d'un verre ou d'un déjeuner au restaurant ou au café. Ainsi, je n'ai pas à cuisiner et je profite d'une ambiance chaleureuse. En plus, sortir manger me permet de goûter de nouvelles saveurs et d'échanger mes préférences avec les autres. | Rewrite testimony 1 (Aicha) presenting the view that eating out is preferable for socializing and discovering flavors. | 1 source | 2025-02 | - |
 
 ## Economy
 
@@ -452,6 +453,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 76 | Christophe, lui, estime qu'ajouter une photo sur un CV reste indispensable pour certaines professions où le physique joue un rôle. Selon lui, la photo ne détermine pas le choix du candidat, mais elle guide le recruteur dans sa décision finale. Il cite l'exemple d'un poste de steward ou d'hôtesse de l'air : un candidat aurait tout intérêt à joindre une photo soignée à son CV afin de décrocher un entretien. | Summarize and compare two opposing viewpoints about including a photo on a résumé, in 120-180 words. | 1 source | 2025-02 | - |
 | 77 | Pierre, 65 ans : Plutôt que de verser de l'argent aux personnes démunies, mieux vaudrait repenser notre façon de vivre. C'est la raison pour laquelle je préfère m'investir régulièrement dans une association de mon quartier, où j'agis comme bénévole. Les personnes sans domicile ont besoin d'un logement et d'un emploi, pas seulement d'argent. Il faut les accompagner vers l'autonomie, ce qui est justement la mission de certains organismes aidant les gens de la rue à retrouver du travail. Donner de l'argent ne sert, selon moi, qu'à soulager notre propre conscience, sans réel effet utile. | Summarize and compare two opposing texts about giving money to homeless people versus supporting them through associations, in 120-180 words. | 1 source | 2025-02 | - |
 | 78 | Point de vue 1 : Au Québec, toutes les professions sont désormais accessibles aux femmes. Autrefois, certains métiers, notamment les postes à responsabilité, étaient plutôt réservés aux hommes. La situation a bien changé : les femmes accèdent aujourd'hui à tous les postes, et l'égalité entre les sexes est devenue une priorité. On compte de plus en plus de femmes à des postes de direction, en ingénierie et dans de nombreux autres secteurs. L'égalité des chances constitue une valeur fondamentale de la société québécoise. | Summarize and compare two opposing texts about gender equality in the workplace in Quebec, in 120-180 words. | 1 source | 2025-02 | - |
+| 79 | Se faire livrer ses plats directement au travail permet aux salariés de gagner un temps précieux. Ils n'ont plus besoin de quitter les lieux et peuvent déjeuner juste après une réunion sans se déplacer. Ce service convient parfaitement aux entreprises où la continuité de l'activité compte, tout en dynamisant la productivité. | First document: meal delivery at the office saves time and boosts productivity. | 1 source | 2025-02 | - |
 
 ---
 

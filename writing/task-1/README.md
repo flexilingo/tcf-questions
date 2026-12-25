@@ -4,11 +4,11 @@
 
 A message to one or more people, 60 to 120 words.
 
-284 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+286 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (73)
+- [Culture](#culture) (74)
 - [Economy](#economy) (16)
 - [Education](#education) (49)
 - [Environment](#environment) (4)
@@ -17,7 +17,7 @@ A message to one or more people, 60 to 120 words.
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (38)
 - [Technology](#technology) (5)
-- [Work](#work) (23)
+- [Work](#work) (24)
 
 ## Culture
 
@@ -96,6 +96,7 @@ A message to one or more people, 60 to 120 words.
 | 71 | Rédigez un message aux résidents de votre immeuble pour organiser une journée de grand nettoyage de printemps. Répartissez les tâches entre les participants et demandez des volontaires. | Write to building residents to organize a spring cleaning day, assigning tasks and asking for volunteers. | 1 source | 2026-03 | - |
 | 72 | Vous organisez une fête pour votre anniversaire. Rédigez un message à vos amis pour les inviter, en détaillant le déroulement de la soirée et en leur demandant un coup de main pour l'organisation (entre 60 et 120 mots). | Write a message inviting friends to your birthday party, describing the evening's program and asking for help organizing it (60-120 words). | 1 source | 2026-03 | - |
 | 73 | Donnez votre avis sur le site voyage.internaute.fr en illustrant vos propos par des exemples issus de votre propre vécu. | Give your opinion on a travel website using examples from your own experience. | 1 source | 2026-04 | - |
+| 74 | Vous organisez une soirée culturelle en famille. Présentez le déroulement, les plats prévus et la façon dont chaque personne peut contribuer. | Write a message organizing a cultural evening with family, presenting the program, the planned dishes, and how everyone can take part. | 1 source | 2026-04 | - |
 
 ## Economy
 
@@ -352,6 +353,7 @@ A message to one or more people, 60 to 120 words.
 | 21 | Écrivez à un ami pour lui raconter comment s'est déroulé votre entretien d'embauche (entreprise, salaire, poste proposé). | Write to a friend describing your job interview (company, salary, position). | 1 source | 2025-04 | - |
 | 22 | Proposez à un(e) collègue un déjeuner pour parler de vos objectifs professionnels pour la nouvelle année. Précisez le lieu et l'heure. | Invite a colleague to lunch to discuss professional goals for the new year, giving place and time. | 1 source | 2026-01 | - |
 | 23 | Vous venez de passer un entretien d'embauche. Écrivez un message pour remercier la personne qui vous a reçu(e). Vous devez évoquer brièvement le contexte de l'entretien et exprimer votre intérêt pour le poste. | The candidate must write a thank-you message after a job interview, mentioning the context and expressing motivation for the position. | 1 source | 2026-02 | - |
+| 24 | Vous avez lu un article sur l'influence grandissante de l'IA générative sur certains métiers, en particulier dans la création. Vous écrivez à un ami proche pour lui en parler, recueillir son avis et lui livrer vos premières impressions. | Write a message to a close friend sharing initial thoughts on generative AI's impact on creative jobs and asking their opinion. | 1 source | 2026-04 | - |
 
 ---
 

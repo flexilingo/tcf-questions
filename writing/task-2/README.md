@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-265 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+267 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (100)
+- [Culture](#culture) (101)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (10)
@@ -17,7 +17,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Immigration](#immigration) (18)
 - [Miscellaneous](#miscellaneous) (25)
 - [Technology](#technology) (26)
-- [Work](#work) (23)
+- [Work](#work) (24)
 
 ## Culture
 
@@ -123,6 +123,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 98 | Vous avez découvert une compagnie de théâtre de votre quartier. Racontez le spectacle et expliquez ce qui vous a donné envie d'y retourner. | Write a 120-150 word account of discovering a local theater troupe and what made you want to return. | 1 source | 2026-04 | - |
 | 99 | Vous avez visité un musée équipé d'aménagements pour les personnes handicapées. Racontez votre visite et donnez votre avis. | Write a 120-150 word account of visiting a museum with accessibility features and give your opinion. | 1 source | 2026-04 | - |
 | 100 | Vous prenez part à ce concours. Dans votre texte, racontez le déroulement de cette fête (anniversaire, fête culturelle, etc.) et indiquez ce que vous en gardez comme souvenir. | Describe how a celebration went and what you took away from it, for a contest entry. | 1 source | 2026-04 | - |
+| 101 | Vous venez d'intégrer un club de lecture. Décrivez votre première séance et expliquez pourquoi vous avez envie de continuer. | Describe your first book club session and why you want to continue. | 1 source | 2026-05 | - |
 
 ## Economy
 
@@ -333,6 +334,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 21 | Vous avez suivi une journée de formation professionnelle dans le cadre de votre emploi. Votre entreprise vous demande de rédiger un article destiné à vos collègues pour raconter cette expérience. Présentez le déroulement de la journée et donnez votre appréciation (entre 120 et 150 mots). | Write a 120-150 word article for colleagues describing a professional training day and your impressions. | 1 source | 2025-10 | - |
 | 22 | Vous avez suivi un webinaire intitulé « L'intelligence artificielle générative : danger ou chance pour l'emploi ? ». Rédigez, à destination des membres d'un forum consacré aux technologies et au monde du travail, un résumé présentant les points essentiels de cette intervention, puis exposez votre point de vue personnel et argumenté sur ce sujet. | Write a 120-150 word summary for members of a tech-and-employment discussion group about a webinar on AI's impact on jobs, including the key points and your own reasoned opinion. | 1 source | 2026-04 | - |
 | 23 | Vous avez passé une journée à assister un vendeur sur un marché. Racontez cette expérience et dites ce que vous avez appris sur ce métier. | Recount a day helping a market vendor and what you learned about that trade. | 1 source | 2026-05 | - |
+| 24 | Vous avez suivi un webinaire nommé « L'impact de l'intelligence artificielle sur l'emploi au Canada », proposé par une organisation professionnelle. Écrivez un billet destiné au blog de cette organisation, dans lequel vous relaterez votre participation à cette rencontre, vos réflexions personnelles sur le thème traité, ainsi que votre avis sur ce que sera l'avenir de l'emploi au Canada face à l'IA (120 à 150 mots). | Write a 120-150 word blog post for a professional association describing your experience attending a webinar on AI's impact on Canadian jobs and giving your opinion on the future of employment. | 1 source | 2026-05 | - |
 
 ---
 

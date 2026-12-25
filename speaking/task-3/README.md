@@ -4,18 +4,18 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-361 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+363 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (38)
 - [Economy](#economy) (10)
-- [Education](#education) (36)
+- [Education](#education) (37)
 - [Environment](#environment) (18)
 - [Family](#family) (26)
 - [Health](#health) (23)
 - [Immigration](#immigration) (54)
-- [Miscellaneous](#miscellaneous) (61)
+- [Miscellaneous](#miscellaneous) (62)
 - [Technology](#technology) (43)
 - [Work](#work) (52)
 
@@ -117,6 +117,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 34 | Entre le diplôme et l'expérience, lequel est le plus important selon vous ? | Give and defend your opinion on which is more important: a degree or experience. | 4 sources | 2023-11 | - |
 | 35 | À votre avis, les jeunes apprennent-ils plus facilement une langue étrangère que les personnes plus âgées ? | The candidate must give and defend an opinion on whether young people learn foreign languages more easily than older people. | 4 sources | 2024-07 | - |
 | 36 | Que pensez-vous des informations diffusées sur Internet par les médias ? Les jugez-vous intéressantes ou peu fiables ? Pourquoi ? | The candidate must give and defend an opinion on whether online media news is interesting or unreliable. | 4 sources | 2025-03 | - |
+| 37 | Le rôle premier de l'école est-il uniquement de transmettre des connaissances scolaires ? Que pensez-vous de cette affirmation ? Pourquoi ? | Give and defend your opinion on whether school's main role is only to teach academic subjects. | 4 sources | 2025-07 | - |
 
 ## Environment
 
@@ -324,6 +325,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 59 | Préférez-vous travailler avec des équipes composées de femmes ou d'hommes ? Pourquoi ? | The candidate must give and defend an opinion on preferring to work in all-female or all-male teams. | 4 sources | 2025-02 | - |
 | 60 | Beaucoup de personnes donnent de leur temps libre pour faire du bénévolat. Quel est votre avis à ce sujet ? | Give and defend your opinion on people dedicating free time to volunteering. | 4 sources | 2025-06 | - |
 | 61 | Deux personnes très différentes l'une de l'autre peuvent-elles rester amies toute leur vie ? Quel est votre avis ? | Give and defend your opinion on whether two very different people can stay friends for life. | 4 sources | 2025-06 | - |
+| 62 | Quitter son pays pour s'installer ailleurs résulte-t-il, la plupart du temps, d'une contrainte plutôt que d'un choix ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether leaving one's country is usually forced rather than chosen. | 4 sources | 2025-07 | - |
 
 ## Technology
 

@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-384 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+386 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,10 +14,10 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Environment](#environment) (8)
 - [Family](#family) (89)
 - [Health](#health) (25)
-- [Immigration](#immigration) (10)
+- [Immigration](#immigration) (11)
 - [Miscellaneous](#miscellaneous) (20)
 - [Technology](#technology) (5)
-- [Work](#work) (61)
+- [Work](#work) (62)
 
 ## Culture
 
@@ -351,6 +351,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 8 | Je suis votre ami. Vous venez d'arriver au Canada. Posez-moi des questions concernant le système de santé. | Ask the examiner (your friend) questions about the healthcare system. | 4 sources | 2023-02 | - |
 | 9 | Vous venez d'arriver au Canada et vous êtes à la recherche d'un logement. Je propose une chambre en colocation. Posez-moi des questions pour en savoir plus. | Ask the examiner (a roommate seeker) questions to learn about a room for rent, as a newcomer to Canada. | 4 sources | 2023-03 | - |
 | 10 | Je suis votre ami(e). Vous prévoyez de partir en vacances au Canada. Demandez-moi des conseils pour organiser votre séjour (transport, logement, budget, activités, etc.). | The candidate must ask a friend for advice on planning a vacation trip to Canada (transport, accommodation, budget, activities, etc.). | 4 sources | 2025-03 | - |
+| 11 | Vous venez d'arriver au Canada et cherchez un logement. Vous posez des questions à votre interlocuteur pour obtenir des renseignements (type de logement, démarches à suivre, quartiers, etc.). | Ask the examiner questions to get information about finding an apartment after arriving in Canada. | 4 sources | 2025-10 | - |
 
 ## Miscellaneous
 
@@ -452,6 +453,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 59 | Vous vous adressez à un collègue (moi), qui fréquente régulièrement une salle de sport près du bureau. Le sujet vous intéresse : interrogez-moi sur cette salle (activités proposées, tarifs, horaires, etc.). | The candidate must ask a colleague questions about a nearby gym (activities, prices, hours, etc.). | 4 sources | 2025-01 | - |
 | 60 | Vous discutez avec un(e) collègue qui organise des sorties de course à pied en groupe. Intéressé(e), vous lui posez des questions pour obtenir plus de détails (lieux, horaires, matériel nécessaire, etc.). | Ask the colleague questions to get details about their group running sessions. | 4 sources | 2025-04 | - |
 | 61 | Vous parlez avec un(e) ami(e) qui travaille dans une entreprise canadienne. Vous aimeriez travailler au Canada et lui posez des questions sur son expérience professionnelle (parcours, missions, relations au travail, conditions d'emploi, etc.). | Ask the friend questions about their work experience in a Canadian company. | 4 sources | 2025-09 | - |
+| 62 | Vous jouez le rôle d'un collègue membre d'un club de randonnée. Le candidat, intéressé, vous pose des questions pour se renseigner (lieux de sortie, horaires, matériel nécessaire, etc.). | Ask the examiner, a colleague in a walking club, questions to get information about joining it. | 4 sources | 2025-11 | - |
 
 ---
 
