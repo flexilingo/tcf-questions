@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-386 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+388 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,9 +13,9 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Education](#education) (56)
 - [Environment](#environment) (33)
 - [Family](#family) (39)
-- [Health](#health) (40)
+- [Health](#health) (41)
 - [Immigration](#immigration) (4)
-- [Miscellaneous](#miscellaneous) (13)
+- [Miscellaneous](#miscellaneous) (14)
 - [Technology](#technology) (24)
 - [Work](#work) (79)
 
@@ -314,6 +314,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 38 | Adrian : Les consultations médicales à distance constituent une solution pratique et efficace pour prendre soin de sa santé. Grâce à elles, on évite les longues attentes et le stress liés aux visites en établissement de santé. Le temps ainsi gagné peut être consacré à d'autres priorités : travail, famille, loisirs. La téléconsultation rend aussi les soins accessibles aux personnes ayant des difficultés à se déplacer. Cette avancée médicale facilite la prise en charge et améliore la qualité de vie, en permettant à chacun de mieux gérer son emploi du temps. | Present Adrian's viewpoint favoring remote medical appointments. | 1 source | 2025-01 | - |
 | 39 | Depuis quelques années, les municipalités encouragent l'usage du vélo en ville, présenté comme plus écologique et silencieux que l'automobile. Mais rouler à vélo en ville n'est-il pas risqué ? Parmi les cyclistes français, 88 % admettent ne pas toujours respecter le code de la route. Résultat : les accidents impliquant des cyclistes se multiplient. Autant privilégier la voiture ! | Second text: cycling in cities is dangerous because cyclists often break traffic rules, leading to more accidents. | 1 source | 2025-01 | - |
 | 40 | La restauration rapide nuit à la santé, car elle entraîne des conséquences irréversibles, telles que l'obésité. | Second document: fast food harms health, causing irreversible issues like obesity. | 1 source | 2025-02 | - |
+| 41 | Témoignage de Laura : Je m'appelle Laura et j'ai pris goût à cuisiner chez moi. Sur le plan financier, j'ai compris qu'il est bien plus avantageux de préparer mes plats que de sortir manger. Cela m'aide à mieux gérer mon budget et à éviter les dépenses imprévues des restaurants. En outre, cuisiner à la maison me laisse le choix d'ingrédients frais et de bonne qualité, essentiels pour ma santé. Je peux ainsi adapter mes recettes à mes envies et mes besoins, en privilégiant des plats sains et équilibrés. J'aime aussi le plaisir de créer en cuisine, expérimenter des saveurs et partager de bons plats avec mes proches. Cuisiner, c'est donc pour moi une façon de veiller sur ma santé tout en profitant de bons moments à la maison. | Rewrite testimony 2 (Laura) presenting the view that cooking at home is preferable for budget and health reasons. | 1 source | 2025-02 | - |
 
 ## Immigration
 
@@ -341,6 +342,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 11 | Point de vue 1 : Pierre, conseiller d'orientation, s'exprime ainsi : | State the first viewpoint, given by Pierre, a career counselor. | 1 source | 2024-05 | - |
 | 12 | Point de vue 2 : Sophie, psychologue spécialisée dans l'adolescence, répond ainsi : | State the second viewpoint, given by Sophie, a psychologist for teenagers. | 1 source | 2024-05 | - |
 | 13 | La colocation peut s'avérer compliquée certains soirs où l'on aspire simplement à la tranquillité et à la solitude. Il faut aussi accepter d'accueillir des amis qui ne sont pas les vôtres, et veiller au respect des tâches ménagères partagées, plutôt que de tout assumer soi-même (ou de laisser l'autre tout faire). En somme, il faut savoir faire preuve de diplomatie sur bien des aspects. À moins de tomber sur le colocataire idéal. D'après ngjfr.com | The candidate must compare two texts with opposing views on shared housing and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
+| 14 | Vous rédigez un texte confrontant deux points de vue sur la vidéosurveillance. Document 1 : Installer des caméras sur le lieu de travail dissuade le vol et améliore la sécurité des salariés, malgré certaines réticences liées à la surveillance. Document 2 : L'efficacité réelle de la vidéosurveillance reste discutable et son usage porte atteinte à la vie privée des employés sans réduire véritablement les incidents. | Write 120-180 words comparing two opposing views on the use of video surveillance at work. | 1 source | 2025-02 | - |
 
 ## Technology
 

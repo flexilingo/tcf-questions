@@ -4,20 +4,20 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-363 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+365 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (38)
 - [Economy](#economy) (10)
 - [Education](#education) (37)
-- [Environment](#environment) (18)
+- [Environment](#environment) (19)
 - [Family](#family) (26)
 - [Health](#health) (23)
 - [Immigration](#immigration) (54)
 - [Miscellaneous](#miscellaneous) (62)
 - [Technology](#technology) (43)
-- [Work](#work) (52)
+- [Work](#work) (53)
 
 ## Culture
 
@@ -141,6 +141,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 16 | Toutes les espèces menacées devraient-elles être protégées ? Partagez-vous ce point de vue ? Expliquez pourquoi. | Give and defend your opinion on whether all endangered animals should be protected. | 5 sources | 2025-10 | - |
 | 17 | Que pensez-vous du fait d'avoir un animal de compagnie à la maison ? | The candidate must give their opinion on keeping a pet at home. | 5 sources | 2026-03 | - |
 | 18 | Pensez-vous que les petits gestes accomplis au quotidien puissent réellement contribuer à protéger la planète ? Donnez votre avis. | Give and defend your opinion on whether daily small actions can really help protect the planet. | 4 sources | 2025-06 | - |
+| 19 | Quel bilan tirez-vous des actions menées pour lutter contre la pollution dans votre ville ? | Give and defend your assessment of the measures taken to reduce pollution in your city. | 4 sources | 2025-09 | - |
 
 ## Family
 
@@ -431,6 +432,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 50 | Les entreprises innovent-elles sans cesse en lançant de nouveaux produits ? Quel est votre avis sur cette question ? | The candidate must give and defend an opinion on whether companies constantly create new products. | 4 sources | 2025-01 | - |
 | 51 | Pensez-vous qu'à l'avenir les nouvelles technologies puissent se substituer au travail des êtres humains ? | The candidate must give and defend an opinion on whether new technologies could replace human labor in the future. | 4 sources | 2025-01 | - |
 | 52 | Le télétravail devrait-il être imposé à toutes les personnes dont le métier le permet ? Justifiez votre réponse. | Give and defend your opinion on whether remote work should be mandatory for eligible jobs. | 4 sources | 2025-04 | - |
+| 53 | Travailler à l'étranger est-il vraiment simple ? Développez vos arguments. | Present your arguments on whether working in a foreign country is really easy. | 4 sources | 2025-07 | - |
 
 ---
 

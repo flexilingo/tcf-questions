@@ -4,16 +4,16 @@
 
 A message to one or more people, 60 to 120 words.
 
-286 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+288 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (74)
 - [Economy](#economy) (16)
-- [Education](#education) (49)
+- [Education](#education) (50)
 - [Environment](#environment) (4)
 - [Family](#family) (43)
-- [Health](#health) (23)
+- [Health](#health) (24)
 - [Immigration](#immigration) (10)
 - [Miscellaneous](#miscellaneous) (38)
 - [Technology](#technology) (5)
@@ -172,6 +172,7 @@ A message to one or more people, 60 to 120 words.
 | 47 | Une étude récente de l'Organisation Internationale pour les Migrations révèle que le nombre de personnes déplacées à l'intérieur de leur propre pays à cause de catastrophes climatiques a atteint un niveau record en 2023. Inquiet(e), écrivez un courriel à un(e) ami(e) vivant ailleurs pour évoquer cette situation et ses conséquences possibles. | Writing: write an email to a friend expressing concern about a record number of climate-related internal displacements in 2023 and discussing possible consequences. | 1 source | 2026-03 | - |
 | 48 | Prévenez votre ami(e) que les inscriptions sont ouvertes pour une formation qui vous intéresse et conseillez-lui de s'y inscrire. | Write a message telling a friend that registration is open for a course you're interested in and recommending it to them. | 1 source | 2026-04 | - |
 | 49 | Répondez à Laura en lui présentant une salle de sport que vous fréquentez, en indiquant les informations pratiques utiles (adresse, cours proposés, tarifs, etc.). | Reply to Laura describing a gym you know, with practical details like location, classes and prices. | 1 source | 2026-04 | - |
+| 50 | Vous êtes tombé(e) sur un échange en ligne portant sur les formations à distance. Écrivez un message pour raconter votre propre expérience (cours de langue, formation professionnelle, etc.) et dire ce que vous avez apprécié ou moins aimé. | Write a message sharing your personal experience with online courses, mentioning what you liked and disliked. | 1 source | 2026-04 | - |
 
 ## Environment
 
@@ -257,6 +258,7 @@ A message to one or more people, 60 to 120 words.
 | 21 | Vous venez de débuter une nouvelle activité de loisir (danse, sport, peinture, etc.). Écrivez un message à vos amis pour partager cette expérience et donner votre opinion sur cette activité. | The candidate must write a message to friends describing a new hobby and giving their opinion on it. | 1 source | 2025-11 | - |
 | 22 | « Coucou ! Je me réjouis de passer la journée avec toi demain ! Le parc d'attractions où tu veux aller, il est comment ? À plus, Léna. » Répondez à votre amie Léna en décrivant le parc (prix d'entrée, attractions, etc.) et en précisant l'organisation de la sortie (heure de rendez-vous, moyen de transport, etc.). | Reply to a friend describing a leisure park (prices, activities) and organizing the outing (time, transport). | 1 source | 2025-11 | - |
 | 23 | Suite à une hausse récente des tarifs des transports en commun dans votre ville, écrivez un courriel à un responsable de la société de transport pour exprimer votre mécontentement et proposer une solution. | Writing: write an email to a transit company representative expressing dissatisfaction over a fare increase and suggesting a solution. | 1 source | 2026-02 | - |
+| 24 | « Salut, on m'a parlé d'une salle de sport sympa où tu t'es inscrit(e). Tu peux m'en dire plus ? » Répondez-lui en présentant cette salle de sport (atmosphère, équipements, tarifs, etc.). | Reply describing a gym you joined, covering atmosphere, equipment and prices. | 1 source | 2026-04 | - |
 
 ## Immigration
 

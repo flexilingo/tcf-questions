@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-267 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+269 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,9 +15,9 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Family](#family) (12)
 - [Health](#health) (19)
 - [Immigration](#immigration) (18)
-- [Miscellaneous](#miscellaneous) (25)
+- [Miscellaneous](#miscellaneous) (26)
 - [Technology](#technology) (26)
-- [Work](#work) (24)
+- [Work](#work) (25)
 
 ## Culture
 
@@ -275,6 +275,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 23 | Vous avez tenté de réparer vous-même un meuble, sans succès. Racontez cet épisode et ce que vous en avez retiré. | Write a 120-150 word account of trying to repair furniture alone, with an unexpected result, and what you learned. | 1 source | 2026-04 | - |
 | 24 | Vous avez appris à nager dans une nouvelle piscine. Racontez vos progrès et décrivez les obstacles que vous avez rencontrés. | Recount learning to swim in a new pool, describing progress and difficulties. | 1 source | 2026-05 | - |
 | 25 | Vous avez fait un premier camping entre amis. Racontez cette expérience et précisez ce que vous avez apprécié ou moins apprécié. | Recount a first camping trip with friends, noting what you liked and disliked. | 1 source | 2026-05 | - |
+| 26 | Vous avez apporté votre aide à une association pour créer un espace frais en pleine canicule. Décrivez votre contribution et donnez votre avis sur ce projet. | The candidate must describe helping set up a cool space during a heatwave and give an opinion on the initiative. | 1 source | 2026-06 | - |
 
 ## Technology
 
@@ -335,6 +336,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 22 | Vous avez suivi un webinaire intitulé « L'intelligence artificielle générative : danger ou chance pour l'emploi ? ». Rédigez, à destination des membres d'un forum consacré aux technologies et au monde du travail, un résumé présentant les points essentiels de cette intervention, puis exposez votre point de vue personnel et argumenté sur ce sujet. | Write a 120-150 word summary for members of a tech-and-employment discussion group about a webinar on AI's impact on jobs, including the key points and your own reasoned opinion. | 1 source | 2026-04 | - |
 | 23 | Vous avez passé une journée à assister un vendeur sur un marché. Racontez cette expérience et dites ce que vous avez appris sur ce métier. | Recount a day helping a market vendor and what you learned about that trade. | 1 source | 2026-05 | - |
 | 24 | Vous avez suivi un webinaire nommé « L'impact de l'intelligence artificielle sur l'emploi au Canada », proposé par une organisation professionnelle. Écrivez un billet destiné au blog de cette organisation, dans lequel vous relaterez votre participation à cette rencontre, vos réflexions personnelles sur le thème traité, ainsi que votre avis sur ce que sera l'avenir de l'emploi au Canada face à l'IA (120 à 150 mots). | Write a 120-150 word blog post for a professional association describing your experience attending a webinar on AI's impact on Canadian jobs and giving your opinion on the future of employment. | 1 source | 2026-05 | - |
+| 25 | Vous venez de commencer un nouvel emploi. Vous envoyez un courriel à vos amis pour raconter le déroulement de votre première semaine et donner votre avis sur ce nouveau poste (minimum 120 mots / maximum 150 mots). | Email friends recounting your first week at a new job and your opinion of the position, within 120-150 words. | 1 source | 2026-05 | - |
 
 ---
 

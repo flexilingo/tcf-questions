@@ -4,13 +4,13 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-386 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+388 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (71)
-- [Economy](#economy) (27)
-- [Education](#education) (68)
+- [Economy](#economy) (28)
+- [Education](#education) (69)
 - [Environment](#environment) (8)
 - [Family](#family) (89)
 - [Health](#health) (25)
@@ -126,6 +126,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 25 | Vous vous rendez dans une agence de voyages qui propose des excursions d'une journée. Intéressé(e), posez-moi des questions sur ces sorties (destinations, tarifs, déroulement, etc.). | The candidate must ask a travel agent questions about day-trip excursions. | 5 sources | 2024-10 | - |
 | 26 | Vous appelez un magasin d'alimentation. En tant que client(e), vous souhaitez faire livrer vos courses à domicile. Vous me questionnez sur les conditions proposées : délais, coût, mode de livraison, etc. | The candidate calls a grocery store to ask about home delivery conditions (timing, cost, method). | 5 sources | 2025-02 | - |
 | 27 | Je travaille à la ludothèque municipale. Vous voulez vous y inscrire et me posez des questions sur son fonctionnement (jeux disponibles, horaires, tarifs, etc.). | Ask the toy library staff questions about how it operates. | 4 sources | 2025-10 | - |
+| 28 | Vous travaillez à la réception d'un camping. Le candidat veut réserver un emplacement et vous pose des questions afin d'organiser son installation (tarifs, types d'emplacements, services proposés, etc.). | Ask the examiner, a campsite receptionist, questions to arrange renting a camping pitch. | 4 sources | 2025-11 | - |
 
 ## Education
 
@@ -199,6 +200,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 66 | Je suis votre voisin(e) et je vous ai invité(e) à une soirée entre voisins lundi prochain. Vous venez d'emménager dans l'immeuble et voulez en savoir plus : posez-moi des questions (heure, plat à apporter, ambiance, etc.). | The candidate must ask a neighbor questions about a neighborhood party they've been invited to (time, dish to bring, atmosphere, etc.). | 4 sources | 2025-02 | - |
 | 67 | Vous vous adressez à l'accueil d'une école de langues. Vous voulez suivre des cours de français et posez des questions afin de choisir la formation la mieux adaptée (type de cours, durée, tarif, etc.). | Ask the language school staff questions to choose the best suited French course. | 4 sources | 2025-09 | - |
 | 68 | Vous incarnez un ami ou une amie qui revient tout juste d'un séjour de deux semaines au Canada. Le candidat, qui s'apprête à partir prochainement, vous interroge pour obtenir des informations utiles (coûts, population, gastronomie, météo, moyens de transport, etc.). | Ask the examiner, who just returned from a two-week trip to Canada, practical questions before your own upcoming trip. | 4 sources | 2025-10 | - |
+| 69 | Vous travaillez à l'accueil d'un centre culturel. Le candidat souhaite se renseigner sur les activités proposées et vous pose des questions (nature des activités, horaires, public visé, etc.). | Ask the examiner, a cultural center receptionist, questions about the activities offered. | 4 sources | 2025-11 | - |
 
 ## Environment
 
