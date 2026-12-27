@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-269 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+271 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (101)
+- [Culture](#culture) (102)
 - [Economy](#economy) (3)
 - [Education](#education) (29)
 - [Environment](#environment) (10)
 - [Family](#family) (12)
 - [Health](#health) (19)
 - [Immigration](#immigration) (18)
-- [Miscellaneous](#miscellaneous) (26)
+- [Miscellaneous](#miscellaneous) (27)
 - [Technology](#technology) (26)
 - [Work](#work) (25)
 
@@ -124,6 +124,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 99 | Vous avez visité un musée équipé d'aménagements pour les personnes handicapées. Racontez votre visite et donnez votre avis. | Write a 120-150 word account of visiting a museum with accessibility features and give your opinion. | 1 source | 2026-04 | - |
 | 100 | Vous prenez part à ce concours. Dans votre texte, racontez le déroulement de cette fête (anniversaire, fête culturelle, etc.) et indiquez ce que vous en gardez comme souvenir. | Describe how a celebration went and what you took away from it, for a contest entry. | 1 source | 2026-04 | - |
 | 101 | Vous venez d'intégrer un club de lecture. Décrivez votre première séance et expliquez pourquoi vous avez envie de continuer. | Describe your first book club session and why you want to continue. | 1 source | 2026-05 | - |
+| 102 | Vous avez assisté à une projection de cinéma en plein air. Décrivez l'atmosphère et dites pourquoi vous conseilleriez cette sortie à d'autres. | The candidate must describe an outdoor cinema screening and explain why they'd recommend it. | 1 source | 2026-06 | - |
 
 ## Economy
 
@@ -276,6 +277,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 24 | Vous avez appris à nager dans une nouvelle piscine. Racontez vos progrès et décrivez les obstacles que vous avez rencontrés. | Recount learning to swim in a new pool, describing progress and difficulties. | 1 source | 2026-05 | - |
 | 25 | Vous avez fait un premier camping entre amis. Racontez cette expérience et précisez ce que vous avez apprécié ou moins apprécié. | Recount a first camping trip with friends, noting what you liked and disliked. | 1 source | 2026-05 | - |
 | 26 | Vous avez apporté votre aide à une association pour créer un espace frais en pleine canicule. Décrivez votre contribution et donnez votre avis sur ce projet. | The candidate must describe helping set up a cool space during a heatwave and give an opinion on the initiative. | 1 source | 2026-06 | - |
+| 27 | Vous avez fait un grand parcours à vélo en groupe. Décrivez l'itinéraire suivi et racontez les moments marquants de cette sortie. | The candidate must describe a long group bike route and narrate the key moments. | 1 source | 2026-06 | - |
 
 ## Technology
 

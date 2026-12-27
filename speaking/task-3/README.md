@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-365 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+367 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,11 +13,11 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Education](#education) (37)
 - [Environment](#environment) (19)
 - [Family](#family) (26)
-- [Health](#health) (23)
+- [Health](#health) (24)
 - [Immigration](#immigration) (54)
 - [Miscellaneous](#miscellaneous) (62)
 - [Technology](#technology) (43)
-- [Work](#work) (53)
+- [Work](#work) (54)
 
 ## Culture
 
@@ -201,6 +201,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 21 | Selon vous, habiter en ville engendre-t-il forcément du stress ? Partagez-vous cet avis ? | The candidate must give and defend an opinion on whether living in a city always causes stress. | 4 sources | 2024-07 | - |
 | 22 | À votre avis, vivre en ville génère-t-il davantage de stress que vivre à la campagne ? Donnez votre opinion. | Say whether city life is more stressful than country life and justify your opinion. | 4 sources | 2024-07 | - |
 | 23 | Pour préserver sa santé, faut-il obligatoirement manger uniquement bio ? Êtes-vous d'accord avec cette idée ? | The candidate must give and defend an opinion on whether everyone should eat organic food. | 4 sources | 2024-10 | - |
+| 24 | Pour préserver sa santé, bien s'alimenter est-il le facteur le plus important ? Quel est votre point de vue sur cette question ? | Give and defend your opinion on whether eating well is the most essential factor for good health. | 4 sources | 2025-10 | - |
 
 ## Immigration
 
@@ -433,6 +434,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 51 | Pensez-vous qu'à l'avenir les nouvelles technologies puissent se substituer au travail des êtres humains ? | The candidate must give and defend an opinion on whether new technologies could replace human labor in the future. | 4 sources | 2025-01 | - |
 | 52 | Le télétravail devrait-il être imposé à toutes les personnes dont le métier le permet ? Justifiez votre réponse. | Give and defend your opinion on whether remote work should be mandatory for eligible jobs. | 4 sources | 2025-04 | - |
 | 53 | Travailler à l'étranger est-il vraiment simple ? Développez vos arguments. | Present your arguments on whether working in a foreign country is really easy. | 4 sources | 2025-07 | - |
+| 54 | Selon vous, faut-il systématiquement obéir aux consignes données par sa hiérarchie au travail ? Justifiez votre point de vue. | Give and defend your opinion on whether one must always follow a supervisor's instructions at work. | 4 sources | 2025-11 | - |
 
 ---
 

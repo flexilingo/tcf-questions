@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-288 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+290 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,9 +15,9 @@ A message to one or more people, 60 to 120 words.
 - [Family](#family) (43)
 - [Health](#health) (24)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (38)
+- [Miscellaneous](#miscellaneous) (39)
 - [Technology](#technology) (5)
-- [Work](#work) (24)
+- [Work](#work) (25)
 
 ## Culture
 
@@ -317,6 +317,7 @@ A message to one or more people, 60 to 120 words.
 | 36 | Vous parlez à votre cousin ou cousine d'un festival hivernal organisé dans votre ville et vous l'invitez à venir avec vous. | Write to your cousin about a winter festival in your city and invite them to join you. | 1 source | 2026-02 | - |
 | 37 | Écrivez à un(e) ami(e) pour lui parler du marché de producteurs qui vient d'ouvrir près de chez vous et l'inviter à s'y rendre avec vous. | Write to a friend about a newly opened farmers' market and invite them to go together. | 1 source | 2026-03 | - |
 | 38 | Invitez votre entourage à un pique-nique dès que le temps le permettra. Précisez le lieu, une date envisageable et ce que chacun doit apporter. | Write a message inviting relatives to a picnic once the weather allows, mentioning the place, a possible date, and what each person should bring. | 1 source | 2026-04 | - |
+| 39 | Conseillez à vos camarades un café tranquille pour réviser ensemble. Justifiez ce choix et fixez un premier créneau de rencontre. | Suggest a quiet café to classmates for studying together, explain why and set a first meeting time. | 1 source | 2026-05 | - |
 
 ## Technology
 
@@ -356,6 +357,7 @@ A message to one or more people, 60 to 120 words.
 | 22 | Proposez à un(e) collègue un déjeuner pour parler de vos objectifs professionnels pour la nouvelle année. Précisez le lieu et l'heure. | Invite a colleague to lunch to discuss professional goals for the new year, giving place and time. | 1 source | 2026-01 | - |
 | 23 | Vous venez de passer un entretien d'embauche. Écrivez un message pour remercier la personne qui vous a reçu(e). Vous devez évoquer brièvement le contexte de l'entretien et exprimer votre intérêt pour le poste. | The candidate must write a thank-you message after a job interview, mentioning the context and expressing motivation for the position. | 1 source | 2026-02 | - |
 | 24 | Vous avez lu un article sur l'influence grandissante de l'IA générative sur certains métiers, en particulier dans la création. Vous écrivez à un ami proche pour lui en parler, recueillir son avis et lui livrer vos premières impressions. | Write a message to a close friend sharing initial thoughts on generative AI's impact on creative jobs and asking their opinion. | 1 source | 2026-04 | - |
+| 25 | Informez un proche que vous débutez un stage, en décrivant l'entreprise, vos horaires et les tâches qui vous seront confiées. | Tell a close relation about starting an internship, describing the company, hours and duties. | 1 source | 2026-05 | - |
 
 ---
 

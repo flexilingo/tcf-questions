@@ -4,14 +4,14 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-388 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+390 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (52)
 - [Economy](#economy) (46)
-- [Education](#education) (56)
-- [Environment](#environment) (33)
+- [Education](#education) (57)
+- [Environment](#environment) (34)
 - [Family](#family) (39)
 - [Health](#health) (41)
 - [Immigration](#immigration) (4)
@@ -187,6 +187,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 54 | Point de vue 2 : Ces distributeurs automatiques offrent aux élèves un accès pratique à la nourriture, tout en leur permettant de rester au chaud et en sécurité au sein même de l'établissement scolaire. | Summarize and compare two opposing texts, this one arguing vending machines in schools are convenient and safe, in 120-180 words. | 1 source | 2025-02 | - |
 | 55 | Point de vue 2 : Selon certains, faire des études universitaires n'apporte pas vraiment d'avantages, et beaucoup jugent même que c'est une perte de temps. On peut acquérir des connaissances essentielles sans passer par l'université. De plus, posséder un diplôme ne garantit pas de devenir un bon dirigeant : un leader efficace doit surtout faire preuve de créativité, d'écoute et d'expérience, des qualités qui s'acquièrent en dehors des amphithéâtres. D'ailleurs, certaines personnes réussissent mieux sans diplôme, en apprenant directement sur le terrain. | Summarize and compare two opposing texts about whether university studies are truly useful, in 120-180 words. | 1 source | 2025-02 | - |
 | 56 | Rouler à vélo en ville présente des dangers réels, comme le montrent les accidents recensés chaque année. La forte densité de véhicules, le non-respect du code de la route et le manque de pistes cyclables rendent la circulation dangereuse pour les cyclistes. À cela s'ajoute une exposition constante à la pollution de l'air, notamment au monoxyde de carbone, dont la nocivité est prouvée. Le vélo en ville pose donc un double problème : sécurité et santé. | Document discussing safety and health risks of urban cycling. | 1 source | 2025-02 | - |
+| 57 | D'après de nombreux parents, les devoirs à la maison présentent des avantages : ils apprennent aux enfants à structurer leur travail et créent un lien entre la famille et l'école. Même si les enfants sont fatigués après leur journée, ce moment permet aux parents de manifester leur intérêt pour la scolarité de leurs enfants, ce qui est très encourageant pour eux. | Present the viewpoint that homework is beneficial because it teaches organization and strengthens family-school bonds. | 1 source | 2025-03 | - |
 
 ## Environment
 
@@ -225,6 +226,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 31 | La chasse, autrement dit l'action de tuer des animaux sauvages, servait autrefois à assurer la survie de l'homme. Aujourd'hui, elle est devenue une simple activité de loisir et a perdu son caractère vital. Chaque année, des millions d'animaux sauvages meurent sous les balles des chasseurs, qui portent une lourde responsabilité dans la disparition de certaines espèces. Il conviendrait donc d'interdire la chasse et de confier la gestion des milieux naturels à des spécialistes qualifiés. Ainsi, les hommes et la faune sauvage pourraient cohabiter en harmonie dans ces espaces. | The candidate must compare two texts with opposing views on hunting and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 32 | Mon garçon rêvait depuis toujours d'avoir des poissons. Pour ses cinq ans, nous lui avons offert des poissons japonais installés dans un grand aquarium équipé de tout le nécessaire : algues, nourriture, décorations, filtre... Il était aux anges pendant deux semaines environ, puis il s'en est totalement désintéressé. C'est désormais son père qui s'occupe de tout. Depuis cette expérience, je pense qu'il ne faut pas offrir d'animal à un enfant : ce n'est pas un jouet ! Pour lui, l'animal n'est guère plus qu'une peluche, et son envie n'est souvent qu'un caprice passager. Emmanuelle, 35 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 33 | La diminution du nombre de voitures en ville est essentielle pour améliorer le cadre de vie urbain. Elle limite la pollution atmosphérique, réduit les nuisances sonores et encourage des déplacements plus durables comme la marche, le vélo ou les transports en commun. Une circulation automobile réduite rend également les rues plus attrayantes pour le commerce local, ce qui dynamise l'économie de proximité. Selon certaines études, les zones piétonnes peuvent stimuler les ventes des commerces de quartier (source : Centre de recherche en économie urbaine, 2021). Par ailleurs, cette démarche participe à la lutte contre le réchauffement climatique en favorisant un mode de vie plus écologique. En somme, limiter la place de la voiture en ville représente un enjeu majeur pour l'avenir des villes. Centre de recherche en économie urbaine, 2021 | The candidate must compare two texts with opposing views on reducing cars in cities and write a synthesis of 120-180 words. | 1 source | 2024-12 | - |
+| 34 | À une échelle plus large, les graffitis suscitent des avis partagés. Vus par certains comme une forme de dégradation qui abîme l'espace public, ils sont liés à une fracture sociale et à une nuisance visuelle. Ce débat, qui met face à face artistes, décideurs et habitants, demeure animé. | Second document: graffiti is seen by others as vandalism causing social and visual harm. | 1 source | 2025-02 | - |
 
 ## Family
 

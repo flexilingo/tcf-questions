@@ -4,18 +4,18 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-388 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+390 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (71)
+- [Culture](#culture) (72)
 - [Economy](#economy) (28)
 - [Education](#education) (69)
 - [Environment](#environment) (8)
 - [Family](#family) (89)
 - [Health](#health) (25)
 - [Immigration](#immigration) (11)
-- [Miscellaneous](#miscellaneous) (20)
+- [Miscellaneous](#miscellaneous) (21)
 - [Technology](#technology) (5)
 - [Work](#work) (62)
 
@@ -94,6 +94,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 69 | Je suis votre voisin(e) et je pars au Canada la semaine prochaine. Posez-moi des questions sur ce voyage (durée, destinations, programme, type de séjour, etc.). | The candidate must ask a neighbor questions about their upcoming trip to Canada (duration, destinations, itinerary, type of trip, etc.). | 4 sources | 2025-03 | - |
 | 70 | Je travaille dans une agence immobilière. Vous venez d'arriver au Québec et vous cherchez un logement. Vous me posez des questions sur les démarches à suivre pour trouver un appartement (procédure, quartiers, types de logements, etc.). | Ask the real estate agent questions about finding an apartment in Quebec. | 4 sources | 2025-06 | - |
 | 71 | Vous vous présentez au guichet d'une billetterie de spectacles. En vacances au Canada, vous voulez assister à un spectacle et posez des questions pour faire votre choix (genres proposés, horaires, tarifs, etc.). | Ask the ticket office staff questions to choose a show to attend. | 4 sources | 2025-09 | - |
+| 72 | Vous discutez avec un ami ou une amie canadien(ne). Cette personne pratique une activité artistique (théâtre, danse, musique, etc.). Comme cela vous intéresse aussi, vous lui posez des questions à ce sujet. | Ask the examiner, who practices an artistic activity, questions because you'd like to try it too. | 4 sources | 2025-12 | - |
 
 ## Economy
 
@@ -379,6 +380,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 18 | Je suis employé(e) dans une agence de location de chambres. Vous êtes intéressé(e) par une location et vous me posez des questions à ce sujet. | The candidate must ask questions to a room rental agency employee. | 4 sources | 2023-07 | - |
 | 19 | Nous faisons connaissance dans une gare. Curieux(se) de ma passion pour la montagne, posez-moi des questions pour en apprendre davantage à ce sujet. | Ask the examiner (playing a stranger met at a station) questions about their passion for mountains. | 4 sources | 2024-02 | - |
 | 20 | Je suis votre ami(e), je propose du covoiturage et cela vous intéresse. Posez-moi des questions (itinéraires, prix, disponibilités, etc.). | The candidate must ask a friend questions about a carpooling offer. | 4 sources | 2024-10 | - |
+| 21 | Dans le cadre de votre formation en français, vous menez une enquête sur les opportunités offertes à un jeune étudiant d'un pays francophone. Vous tenez le rôle de l'enquêteur et posez vos questions (nature, lieu, moment, etc.). | Play the role of an interviewer asking questions about opportunities for a young student in a French-speaking country. | 4 sources | 2025-12 | - |
 
 ## Technology
 
