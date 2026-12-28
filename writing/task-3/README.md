@@ -4,14 +4,14 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-390 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+392 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (52)
-- [Economy](#economy) (46)
+- [Economy](#economy) (47)
 - [Education](#education) (57)
-- [Environment](#environment) (34)
+- [Environment](#environment) (35)
 - [Family](#family) (39)
 - [Health](#health) (41)
 - [Immigration](#immigration) (4)
@@ -126,6 +126,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 44 | Je voyage souvent avec des compagnies aériennes low cost. Leurs tarifs très abordables me reviennent moins cher que le train ou la voiture, et j'en profite car je ne pourrais pas voyager aussi fréquemment en payant le prix fort. Néanmoins, je ne trouve cela avantageux que pour des trajets courts, les prestations à bord étant réduites : ni boisson offerte, ni repas, ni divertissement. Juliette, 34 ans | The candidate must compare two texts with opposing views on low-cost airlines and write a synthesis of 120-180 words. | 1 source | 2025-01 | - |
 | 45 | Mes garçons veulent uniquement des habits de marque. Vu le prix élevé, nous avons fixé une règle : un seul vêtement de marque autorisé par mois, ce qui limite nos dépenses. Selon moi, certaines marques connues offrent une meilleure qualité et durent plus longtemps que les vêtements bon marché. Personnellement, la marque ne compte pas pour moi, mais pour mes fils, si, car à leur âge, l'apparence joue un rôle central. Cela leur procure confiance en eux et sentiment d'appartenance. Mélanie, mère de deux adolescents de 13 et 17 ans | Second opposing text on brand clothing to compare and respond to. | 1 source | 2025-01 | - |
 | 46 | Jean, qui vit à la campagne, préfère se procurer sa nourriture directement chez le producteur pour la qualité, quitte à payer un peu plus. | Describe why Jean prefers buying food directly from farms despite the higher cost. | 1 source | 2025-02 | - |
+| 47 | Point de vue : Fabriquer soi-même ses produits comporte néanmoins des risques. Une erreur dans le dosage peut rendre le résultat inefficace, voire irritant. De plus, se procurer et préparer les ingrédients requiert du temps et un certain savoir-faire. Enfin, l'achat de matières premières de qualité peut représenter un coût de départ non négligeable. | Summarize and compare two opposing texts about the risks of making homemade products, in 120-180 words. | 1 source | 2025-03 | - |
 
 ## Education
 
@@ -227,6 +228,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 32 | Mon garçon rêvait depuis toujours d'avoir des poissons. Pour ses cinq ans, nous lui avons offert des poissons japonais installés dans un grand aquarium équipé de tout le nécessaire : algues, nourriture, décorations, filtre... Il était aux anges pendant deux semaines environ, puis il s'en est totalement désintéressé. C'est désormais son père qui s'occupe de tout. Depuis cette expérience, je pense qu'il ne faut pas offrir d'animal à un enfant : ce n'est pas un jouet ! Pour lui, l'animal n'est guère plus qu'une peluche, et son envie n'est souvent qu'un caprice passager. Emmanuelle, 35 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 33 | La diminution du nombre de voitures en ville est essentielle pour améliorer le cadre de vie urbain. Elle limite la pollution atmosphérique, réduit les nuisances sonores et encourage des déplacements plus durables comme la marche, le vélo ou les transports en commun. Une circulation automobile réduite rend également les rues plus attrayantes pour le commerce local, ce qui dynamise l'économie de proximité. Selon certaines études, les zones piétonnes peuvent stimuler les ventes des commerces de quartier (source : Centre de recherche en économie urbaine, 2021). Par ailleurs, cette démarche participe à la lutte contre le réchauffement climatique en favorisant un mode de vie plus écologique. En somme, limiter la place de la voiture en ville représente un enjeu majeur pour l'avenir des villes. Centre de recherche en économie urbaine, 2021 | The candidate must compare two texts with opposing views on reducing cars in cities and write a synthesis of 120-180 words. | 1 source | 2024-12 | - |
 | 34 | À une échelle plus large, les graffitis suscitent des avis partagés. Vus par certains comme une forme de dégradation qui abîme l'espace public, ils sont liés à une fracture sociale et à une nuisance visuelle. Ce débat, qui met face à face artistes, décideurs et habitants, demeure animé. | Second document: graffiti is seen by others as vandalism causing social and visual harm. | 1 source | 2025-02 | - |
+| 35 | L'interdiction des plastiques jetables. Document 1 : Ce texte présente l'interdiction comme une mesure indispensable pour l'environnement, ces objets (sacs, pailles, couverts) polluant les océans et menaçant la vie marine ; leur suppression réduirait les déchets non recyclables et pousserait les citoyens vers des solutions réutilisables. Document 2 : Ce texte exprime les réserves de certains secteurs, comme la restauration rapide et le commerce, fortement dépendants de ces plastiques ; le passage à des alternatives implique des coûts et des changements logistiques, et rien ne garantit que les matériaux de remplacement soient réellement plus écologiques. | Writing: compare two opposing views on the ban of single-use plastics and give your own opinion (120-180 words). | 1 source | 2025-03 | - |
 
 ## Family
 

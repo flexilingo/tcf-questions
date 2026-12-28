@@ -4,13 +4,13 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-271 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+273 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (102)
+- [Culture](#culture) (103)
 - [Economy](#economy) (3)
-- [Education](#education) (29)
+- [Education](#education) (30)
 - [Environment](#environment) (10)
 - [Family](#family) (12)
 - [Health](#health) (19)
@@ -125,6 +125,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 100 | Vous prenez part à ce concours. Dans votre texte, racontez le déroulement de cette fête (anniversaire, fête culturelle, etc.) et indiquez ce que vous en gardez comme souvenir. | Describe how a celebration went and what you took away from it, for a contest entry. | 1 source | 2026-04 | - |
 | 101 | Vous venez d'intégrer un club de lecture. Décrivez votre première séance et expliquez pourquoi vous avez envie de continuer. | Describe your first book club session and why you want to continue. | 1 source | 2026-05 | - |
 | 102 | Vous avez assisté à une projection de cinéma en plein air. Décrivez l'atmosphère et dites pourquoi vous conseilleriez cette sortie à d'autres. | The candidate must describe an outdoor cinema screening and explain why they'd recommend it. | 1 source | 2026-06 | - |
+| 103 | Vous avez participé à la toute première récolte d'un jardin partagé. Racontez cette journée et dites ce que cette expérience vous a apporté. | The candidate must narrate a day at a community garden's first harvest and what they gained from it. | 1 source | 2026-06 | - |
 
 ## Economy
 
@@ -167,6 +168,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 27 | Vous rédigez un texte décrivant votre méthode pour apprendre le français. | Writing: describe your method for learning French. | 1 source | 2025-12 | - |
 | 28 | Vous rédigez un texte sur un cours ou une activité que vous avez suivi, en précisant ce qui vous a plu et ce qui vous a moins plu. | Writing: write about a course or activity you took, explaining what you liked and disliked. | 1 source | 2025-12 | - |
 | 29 | Le gouvernement vient de lancer un nouveau programme incitant à installer des panneaux solaires sur les toits des habitations. Vous avez assisté à une séance d'information. Rédigez un article pour le site de votre association de quartier, relatant votre expérience et donnant votre opinion sur l'initiative. | Writing: write an article for a neighborhood association's website about attending an information session on a solar-panel program, sharing your experience and opinion. | 1 source | 2026-02 | - |
+| 30 | Vous avez suivi un cours de secourisme. Racontez cette séance et précisez dans quelles circonstances ces connaissances peuvent servir. | The candidate must narrate a first-aid training session and explain when these skills could be useful. | 1 source | 2026-06 | - |
 
 ## Environment
 

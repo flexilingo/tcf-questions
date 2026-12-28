@@ -4,15 +4,15 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-390 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+392 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (72)
 - [Economy](#economy) (28)
-- [Education](#education) (69)
+- [Education](#education) (70)
 - [Environment](#environment) (8)
-- [Family](#family) (89)
+- [Family](#family) (90)
 - [Health](#health) (25)
 - [Immigration](#immigration) (11)
 - [Miscellaneous](#miscellaneous) (21)
@@ -202,6 +202,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 67 | Vous vous adressez à l'accueil d'une école de langues. Vous voulez suivre des cours de français et posez des questions afin de choisir la formation la mieux adaptée (type de cours, durée, tarif, etc.). | Ask the language school staff questions to choose the best suited French course. | 4 sources | 2025-09 | - |
 | 68 | Vous incarnez un ami ou une amie qui revient tout juste d'un séjour de deux semaines au Canada. Le candidat, qui s'apprête à partir prochainement, vous interroge pour obtenir des informations utiles (coûts, population, gastronomie, météo, moyens de transport, etc.). | Ask the examiner, who just returned from a two-week trip to Canada, practical questions before your own upcoming trip. | 4 sources | 2025-10 | - |
 | 69 | Vous travaillez à l'accueil d'un centre culturel. Le candidat souhaite se renseigner sur les activités proposées et vous pose des questions (nature des activités, horaires, public visé, etc.). | Ask the examiner, a cultural center receptionist, questions about the activities offered. | 4 sources | 2025-11 | - |
+| 70 | Vous discutez avec un ami ou une amie qui a pris part à un concours culinaire. Intéressé(e), vous lui posez des questions pour en savoir plus (modalités d'inscription, déroulement, récompenses, etc.). | Ask the examiner questions about a cooking competition they took part in. | 4 sources | 2026-01 | - |
 
 ## Environment
 
@@ -309,6 +310,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 87 | Je suis votre ami(e) et j'apprécie énormément le Canada. Posez-moi des questions pour comprendre ce qui m'attire dans ce pays (cuisine, population, paysages, mode de vie, etc.). | The candidate must ask a friend questions to understand what they love about Canada (food, people, scenery, lifestyle, etc.). | 4 sources | 2025-03 | - |
 | 88 | Je suis votre voisin(e). Vous voulez organiser un pique-nique et vous me demandez des conseils (lieu, repas, activités, matériel à prévoir, etc.). | The candidate must ask a neighbor for advice on organizing a picnic (place, food, activities, equipment needed, etc.). | 4 sources | 2025-03 | - |
 | 89 | Je suis votre voisin(e). Vous venez d'emménager dans cette ville et vous n'y connaissez encore personne. Vous me posez des questions pour savoir comment vous faire des amis. | Ask the neighbour questions about how to make friends in the new city. | 4 sources | 2025-09 | - |
+| 90 | Vous discutez avec un ami ou une amie dont l'enfant a passé une semaine dans une colonie de vacances. Intéressé(e), vous lui posez des questions sur ce type de séjour pour enfants (tarifs, destinations, options disponibles, etc.). | Ask the examiner questions about children's summer camps based on their child's experience. | 4 sources | 2026-01 | - |
 
 ## Health
 

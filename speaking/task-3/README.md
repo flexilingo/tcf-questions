@@ -4,16 +4,16 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-367 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+369 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (38)
+- [Culture](#culture) (39)
 - [Economy](#economy) (10)
 - [Education](#education) (37)
 - [Environment](#environment) (19)
 - [Family](#family) (26)
-- [Health](#health) (24)
+- [Health](#health) (25)
 - [Immigration](#immigration) (54)
 - [Miscellaneous](#miscellaneous) (62)
 - [Technology](#technology) (43)
@@ -61,6 +61,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 36 | Selon vous, le tourisme est-il bénéfique pour votre pays ? Pourquoi ? | The candidate must give and defend an opinion on whether tourism benefits their country. | 4 sources | 2025-01 | - |
 | 37 | Pensez-vous que partager un logement à plusieurs soit une bonne idée ? Pourquoi ? | The candidate must give and defend an opinion on whether sharing an apartment with others is a good idea. | 4 sources | 2025-03 | - |
 | 38 | Entre aller au théâtre et aller au cinéma, que préférez-vous ? Expliquez votre choix. | Give and defend your preference between theatre and cinema. | 4 sources | 2025-06 | - |
+| 39 | Pour quelles raisons peut-on décider de s'engager dans une action humanitaire ? | Give and defend your point of view on reasons for engaging in humanitarian action. | 4 sources | 2025-12 | - |
 
 ## Economy
 
@@ -202,6 +203,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 22 | À votre avis, vivre en ville génère-t-il davantage de stress que vivre à la campagne ? Donnez votre opinion. | Say whether city life is more stressful than country life and justify your opinion. | 4 sources | 2024-07 | - |
 | 23 | Pour préserver sa santé, faut-il obligatoirement manger uniquement bio ? Êtes-vous d'accord avec cette idée ? | The candidate must give and defend an opinion on whether everyone should eat organic food. | 4 sources | 2024-10 | - |
 | 24 | Pour préserver sa santé, bien s'alimenter est-il le facteur le plus important ? Quel est votre point de vue sur cette question ? | Give and defend your opinion on whether eating well is the most essential factor for good health. | 4 sources | 2025-10 | - |
+| 25 | Comment expliquez-vous l'engouement pour le train, l'avion ou le bus (selon le contexte de votre région) ? | The candidate must give and defend an opinion on why a certain mode of transport is popular. | 4 sources | 2025-12 | - |
 
 ## Immigration
 

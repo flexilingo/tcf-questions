@@ -4,11 +4,11 @@
 
 A message to one or more people, 60 to 120 words.
 
-290 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+292 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (74)
+- [Culture](#culture) (76)
 - [Economy](#economy) (16)
 - [Education](#education) (50)
 - [Environment](#environment) (4)
@@ -97,6 +97,8 @@ A message to one or more people, 60 to 120 words.
 | 72 | Vous organisez une fête pour votre anniversaire. Rédigez un message à vos amis pour les inviter, en détaillant le déroulement de la soirée et en leur demandant un coup de main pour l'organisation (entre 60 et 120 mots). | Write a message inviting friends to your birthday party, describing the evening's program and asking for help organizing it (60-120 words). | 1 source | 2026-03 | - |
 | 73 | Donnez votre avis sur le site voyage.internaute.fr en illustrant vos propos par des exemples issus de votre propre vécu. | Give your opinion on a travel website using examples from your own experience. | 1 source | 2026-04 | - |
 | 74 | Vous organisez une soirée culturelle en famille. Présentez le déroulement, les plats prévus et la façon dont chaque personne peut contribuer. | Write a message organizing a cultural evening with family, presenting the program, the planned dishes, and how everyone can take part. | 1 source | 2026-04 | - |
+| 75 | Invitez un(e) ami(e) à assister à une projection de cinéma en plein air. Indiquez le titre du film, la date, le lieu, ainsi que ce qu'il faut apporter. | Invite a friend to an outdoor film screening, giving film, date, place and what to bring. | 1 source | 2026-05 | - |
+| 76 | Organisez un pique-nique entre voisins avant l'arrivée de l'été. Invitez les habitants du quartier et répartissez la nourriture, les jeux et le matériel entre eux. | Organize a neighborhood picnic before summer, invite residents and assign food, games and equipment. | 1 source | 2026-05 | - |
 
 ## Economy
 
