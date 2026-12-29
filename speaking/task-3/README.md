@@ -4,18 +4,18 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-369 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+371 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (39)
 - [Economy](#economy) (10)
 - [Education](#education) (37)
-- [Environment](#environment) (19)
+- [Environment](#environment) (20)
 - [Family](#family) (26)
 - [Health](#health) (25)
 - [Immigration](#immigration) (54)
-- [Miscellaneous](#miscellaneous) (62)
+- [Miscellaneous](#miscellaneous) (63)
 - [Technology](#technology) (43)
 - [Work](#work) (54)
 
@@ -143,6 +143,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 17 | Que pensez-vous du fait d'avoir un animal de compagnie à la maison ? | The candidate must give their opinion on keeping a pet at home. | 5 sources | 2026-03 | - |
 | 18 | Pensez-vous que les petits gestes accomplis au quotidien puissent réellement contribuer à protéger la planète ? Donnez votre avis. | Give and defend your opinion on whether daily small actions can really help protect the planet. | 4 sources | 2025-06 | - |
 | 19 | Quel bilan tirez-vous des actions menées pour lutter contre la pollution dans votre ville ? | Give and defend your assessment of the measures taken to reduce pollution in your city. | 4 sources | 2025-09 | - |
+| 20 | Dans la vie de tous les jours, il est simple d'agir pour préserver l'environnement. Partagez-vous cette opinion ? | Give and defend your opinion on whether it's easy to act for the environment in daily life. | 4 sources | 2026-01 | - |
 
 ## Family
 
@@ -330,6 +331,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 60 | Beaucoup de personnes donnent de leur temps libre pour faire du bénévolat. Quel est votre avis à ce sujet ? | Give and defend your opinion on people dedicating free time to volunteering. | 4 sources | 2025-06 | - |
 | 61 | Deux personnes très différentes l'une de l'autre peuvent-elles rester amies toute leur vie ? Quel est votre avis ? | Give and defend your opinion on whether two very different people can stay friends for life. | 4 sources | 2025-06 | - |
 | 62 | Quitter son pays pour s'installer ailleurs résulte-t-il, la plupart du temps, d'une contrainte plutôt que d'un choix ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether leaving one's country is usually forced rather than chosen. | 4 sources | 2025-07 | - |
+| 63 | Qu'est-ce qui pousse certaines personnes à s'engager dans une action humanitaire ? | Give and defend an opinion on what motivates people to do humanitarian work. | 4 sources | 2025-12 | - |
 
 ## Technology
 

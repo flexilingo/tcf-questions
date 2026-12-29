@@ -4,15 +4,15 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-392 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+394 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (52)
-- [Economy](#economy) (47)
+- [Economy](#economy) (48)
 - [Education](#education) (57)
 - [Environment](#environment) (35)
-- [Family](#family) (39)
+- [Family](#family) (40)
 - [Health](#health) (41)
 - [Immigration](#immigration) (4)
 - [Miscellaneous](#miscellaneous) (14)
@@ -127,6 +127,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 45 | Mes garçons veulent uniquement des habits de marque. Vu le prix élevé, nous avons fixé une règle : un seul vêtement de marque autorisé par mois, ce qui limite nos dépenses. Selon moi, certaines marques connues offrent une meilleure qualité et durent plus longtemps que les vêtements bon marché. Personnellement, la marque ne compte pas pour moi, mais pour mes fils, si, car à leur âge, l'apparence joue un rôle central. Cela leur procure confiance en eux et sentiment d'appartenance. Mélanie, mère de deux adolescents de 13 et 17 ans | Second opposing text on brand clothing to compare and respond to. | 1 source | 2025-01 | - |
 | 46 | Jean, qui vit à la campagne, préfère se procurer sa nourriture directement chez le producteur pour la qualité, quitte à payer un peu plus. | Describe why Jean prefers buying food directly from farms despite the higher cost. | 1 source | 2025-02 | - |
 | 47 | Point de vue : Fabriquer soi-même ses produits comporte néanmoins des risques. Une erreur dans le dosage peut rendre le résultat inefficace, voire irritant. De plus, se procurer et préparer les ingrédients requiert du temps et un certain savoir-faire. Enfin, l'achat de matières premières de qualité peut représenter un coût de départ non négligeable. | Summarize and compare two opposing texts about the risks of making homemade products, in 120-180 words. | 1 source | 2025-03 | - |
+| 48 | Point de vue : Grâce à leur large choix de produits, les grandes surfaces permettent de faire toutes ses courses en un seul endroit. Le stationnement y est facile, et les clients peuvent parcourir les rayons pour comparer les marques et profiter de nombreuses promotions. | Summarize and compare two opposing texts about the advantages of supermarkets, in 120-180 words. | 1 source | 2025-03 | - |
 
 ## Education
 
@@ -273,6 +274,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 37 | La restauration rapide et les chaînes de fast-food ont incité beaucoup de gens à prendre de mauvaises habitudes alimentaires, faites de plats rapides, déséquilibrés et caloriques. Heureusement, certaines familles résistent encore et préfèrent cuisiner chez elles, tout en économisant. C'est le cas de Jeanne, 45 ans, mariée et mère de cinq enfants, qui préfère les repas faits maison. En cuisinant elle-même, elle contrôle ce qu'elle sert à sa famille tout en maîtrisant son budget. Caissière dans un supermarché, elle prépare elle-même ses recettes, autant par nécessité financière que par réel plaisir de cuisiner pour les siens. | Rewrite the story about a woman who prefers home cooking for budget and family reasons. | 1 source | 2024-08 | - |
 | 38 | Confier un animal de compagnie à un enfant s'avère généralement très bénéfique. Cela l'aide à devenir responsable et à se sentir utile. En prenant soin de son animal, il assimile mieux les règles qu'il doit suivre à l'école comme en famille, et gagne en confiance en soi. Le chat, le chien ou encore le cochon d'Inde figurent parmi les animaux les plus plébiscités, car ils créent un lien affectif fort et durable. Marc, 42 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 39 | Beaucoup de parents craignent de se montrer trop stricts avec leurs enfants, par peur de brider leur développement. Cependant, une éducation trop permissive peut également poser souci. Un enfant qui obtient facilement tout ce qu'il souhaite risque d'avoir du mal à accepter des limites et à s'ajuster aux attentes de la société. | First document: overly strict parenting worries some, but overly permissive parenting also causes problems. | 1 source | 2025-02 | - |
+| 40 | Point de vue : Les enfants grandissent rapidement et leurs vêtements deviennent vite trop petits. Par ailleurs, en jouant dehors, ils abîment et salissent souvent leurs habits. Acheter des vêtements de marque peut donc paraître peu avantageux, d'autant plus qu'ils ne sont portés que quelques mois avant d'être remplacés. | Summarize and compare two opposing texts about buying brand-name clothes for children, in 120-180 words. | 1 source | 2025-03 | - |
 
 ## Health
 

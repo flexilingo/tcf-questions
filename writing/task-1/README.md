@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-292 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+294 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,9 +13,9 @@ A message to one or more people, 60 to 120 words.
 - [Education](#education) (50)
 - [Environment](#environment) (4)
 - [Family](#family) (43)
-- [Health](#health) (24)
+- [Health](#health) (25)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (39)
+- [Miscellaneous](#miscellaneous) (40)
 - [Technology](#technology) (5)
 - [Work](#work) (25)
 
@@ -261,6 +261,7 @@ A message to one or more people, 60 to 120 words.
 | 22 | « Coucou ! Je me réjouis de passer la journée avec toi demain ! Le parc d'attractions où tu veux aller, il est comment ? À plus, Léna. » Répondez à votre amie Léna en décrivant le parc (prix d'entrée, attractions, etc.) et en précisant l'organisation de la sortie (heure de rendez-vous, moyen de transport, etc.). | Reply to a friend describing a leisure park (prices, activities) and organizing the outing (time, transport). | 1 source | 2025-11 | - |
 | 23 | Suite à une hausse récente des tarifs des transports en commun dans votre ville, écrivez un courriel à un responsable de la société de transport pour exprimer votre mécontentement et proposer une solution. | Writing: write an email to a transit company representative expressing dissatisfaction over a fare increase and suggesting a solution. | 1 source | 2026-02 | - |
 | 24 | « Salut, on m'a parlé d'une salle de sport sympa où tu t'es inscrit(e). Tu peux m'en dire plus ? » Répondez-lui en présentant cette salle de sport (atmosphère, équipements, tarifs, etc.). | Reply describing a gym you joined, covering atmosphere, equipment and prices. | 1 source | 2026-04 | - |
+| 25 | Proposez à vos amis un parcours de randonnée pour le week-end, en précisant le moyen de transport, le niveau de difficulté et l'équipement nécessaire. | Propose a weekend hiking route to friends, giving transport, difficulty level and gear needed. | 1 source | 2026-05 | - |
 
 ## Immigration
 
@@ -320,6 +321,7 @@ A message to one or more people, 60 to 120 words.
 | 37 | Écrivez à un(e) ami(e) pour lui parler du marché de producteurs qui vient d'ouvrir près de chez vous et l'inviter à s'y rendre avec vous. | Write to a friend about a newly opened farmers' market and invite them to go together. | 1 source | 2026-03 | - |
 | 38 | Invitez votre entourage à un pique-nique dès que le temps le permettra. Précisez le lieu, une date envisageable et ce que chacun doit apporter. | Write a message inviting relatives to a picnic once the weather allows, mentioning the place, a possible date, and what each person should bring. | 1 source | 2026-04 | - |
 | 39 | Conseillez à vos camarades un café tranquille pour réviser ensemble. Justifiez ce choix et fixez un premier créneau de rencontre. | Suggest a quiet café to classmates for studying together, explain why and set a first meeting time. | 1 source | 2026-05 | - |
+| 40 | Vous aimeriez pratiquer votre français dans une atmosphère détendue et conviviale ? Rencontrez, près de chez vous, quelqu'un avec qui discuter en français. | This is an ad inviting people to find a local French conversation partner. | 1 source | 2026-05 | - |
 
 ## Technology
 

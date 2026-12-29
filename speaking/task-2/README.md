@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-392 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+394 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -13,11 +13,11 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Education](#education) (70)
 - [Environment](#environment) (8)
 - [Family](#family) (90)
-- [Health](#health) (25)
+- [Health](#health) (26)
 - [Immigration](#immigration) (11)
 - [Miscellaneous](#miscellaneous) (21)
 - [Technology](#technology) (5)
-- [Work](#work) (62)
+- [Work](#work) (63)
 
 ## Culture
 
@@ -341,6 +341,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 23 | Je travaille à l'office du tourisme. Vous souhaitez organiser un week-end avec un budget limité. Posez-moi vos questions pour obtenir des conseils (activités, destinations, moyens de transport, etc.). | Ask the examiner questions to plan a low-budget weekend (activities, destinations, transport). | 4 sources | 2025-09 | - |
 | 24 | Vous discutez avec un(e) ami(e) français(e) qui rentre tout juste d'un séjour sportif. Cette expérience vous intéresse et vous souhaiteriez la vivre aussi, alors vous lui posez des questions à ce sujet (destination, possibilités offertes, tarif, etc.). | Ask the friend questions about their sports trip in order to consider doing the same. | 4 sources | 2025-09 | - |
 | 25 | Vous souhaitez vous inscrire dans le club sportif où je travaille et choisir un cours. Posez-moi des questions pour comparer les activités proposées, les créneaux horaires et les prix. | Ask the sports club staff questions to compare activities, schedules and prices. | 4 sources | 2025-10 | - |
+| 26 | Vous discutez avec un ami ou une amie. Cette personne suit des séances de sport à domicile avec un coach personnel. Intéressé(e), vous lui posez des questions sur ces cours (horaires, tarifs, types d'exercices, etc.). | Ask the examiner questions about personal training sessions at home. | 4 sources | 2026-01 | - |
 
 ## Immigration
 
@@ -460,6 +461,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 60 | Vous discutez avec un(e) collègue qui organise des sorties de course à pied en groupe. Intéressé(e), vous lui posez des questions pour obtenir plus de détails (lieux, horaires, matériel nécessaire, etc.). | Ask the colleague questions to get details about their group running sessions. | 4 sources | 2025-04 | - |
 | 61 | Vous parlez avec un(e) ami(e) qui travaille dans une entreprise canadienne. Vous aimeriez travailler au Canada et lui posez des questions sur son expérience professionnelle (parcours, missions, relations au travail, conditions d'emploi, etc.). | Ask the friend questions about their work experience in a Canadian company. | 4 sources | 2025-09 | - |
 | 62 | Vous jouez le rôle d'un collègue membre d'un club de randonnée. Le candidat, intéressé, vous pose des questions pour se renseigner (lieux de sortie, horaires, matériel nécessaire, etc.). | Ask the examiner, a colleague in a walking club, questions to get information about joining it. | 4 sources | 2025-11 | - |
+| 63 | Vous discutez avec un collègue qui se rend au travail en voiture et vous propose de faire du covoiturage. Intéressé(e), vous lui posez des questions (tarif, nombre de participants, itinéraire, etc.). | Ask the examiner questions about a proposed carpooling arrangement to work. | 4 sources | 2026-01 | - |
 
 ---
 

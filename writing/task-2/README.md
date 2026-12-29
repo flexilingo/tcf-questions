@@ -4,11 +4,11 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-273 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+275 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (103)
+- [Culture](#culture) (104)
 - [Economy](#economy) (3)
 - [Education](#education) (30)
 - [Environment](#environment) (10)
@@ -17,7 +17,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Immigration](#immigration) (18)
 - [Miscellaneous](#miscellaneous) (27)
 - [Technology](#technology) (26)
-- [Work](#work) (25)
+- [Work](#work) (26)
 
 ## Culture
 
@@ -126,6 +126,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 101 | Vous venez d'intégrer un club de lecture. Décrivez votre première séance et expliquez pourquoi vous avez envie de continuer. | Describe your first book club session and why you want to continue. | 1 source | 2026-05 | - |
 | 102 | Vous avez assisté à une projection de cinéma en plein air. Décrivez l'atmosphère et dites pourquoi vous conseilleriez cette sortie à d'autres. | The candidate must describe an outdoor cinema screening and explain why they'd recommend it. | 1 source | 2026-06 | - |
 | 103 | Vous avez participé à la toute première récolte d'un jardin partagé. Racontez cette journée et dites ce que cette expérience vous a apporté. | The candidate must narrate a day at a community garden's first harvest and what they gained from it. | 1 source | 2026-06 | - |
+| 104 | Une personne croisée en voyage vous a transmis une recette. Racontez cette rencontre et présentez ce que vous avez cuisiné. | Write a narrative about learning a recipe from someone met while traveling and the result. | 1 source | 2026-07 | - |
 
 ## Economy
 
@@ -341,6 +342,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 23 | Vous avez passé une journée à assister un vendeur sur un marché. Racontez cette expérience et dites ce que vous avez appris sur ce métier. | Recount a day helping a market vendor and what you learned about that trade. | 1 source | 2026-05 | - |
 | 24 | Vous avez suivi un webinaire nommé « L'impact de l'intelligence artificielle sur l'emploi au Canada », proposé par une organisation professionnelle. Écrivez un billet destiné au blog de cette organisation, dans lequel vous relaterez votre participation à cette rencontre, vos réflexions personnelles sur le thème traité, ainsi que votre avis sur ce que sera l'avenir de l'emploi au Canada face à l'IA (120 à 150 mots). | Write a 120-150 word blog post for a professional association describing your experience attending a webinar on AI's impact on Canadian jobs and giving your opinion on the future of employment. | 1 source | 2026-05 | - |
 | 25 | Vous venez de commencer un nouvel emploi. Vous envoyez un courriel à vos amis pour raconter le déroulement de votre première semaine et donner votre avis sur ce nouveau poste (minimum 120 mots / maximum 150 mots). | Email friends recounting your first week at a new job and your opinion of the position, within 120-150 words. | 1 source | 2026-05 | - |
+| 26 | Vous venez de vivre votre tout premier entretien d'embauche. Racontez comment vous vous y étiez préparé(e) et dites ce que vous avez ressenti après la rencontre. | The candidate must narrate their first job interview experience and preparation, and describe their feelings afterward. | 1 source | 2026-06 | - |
 
 ---
 
