@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-394 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+396 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,9 +12,9 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Economy](#economy) (28)
 - [Education](#education) (70)
 - [Environment](#environment) (8)
-- [Family](#family) (90)
+- [Family](#family) (91)
 - [Health](#health) (26)
-- [Immigration](#immigration) (11)
+- [Immigration](#immigration) (12)
 - [Miscellaneous](#miscellaneous) (21)
 - [Technology](#technology) (5)
 - [Work](#work) (63)
@@ -311,6 +311,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 88 | Je suis votre voisin(e). Vous voulez organiser un pique-nique et vous me demandez des conseils (lieu, repas, activités, matériel à prévoir, etc.). | The candidate must ask a neighbor for advice on organizing a picnic (place, food, activities, equipment needed, etc.). | 4 sources | 2025-03 | - |
 | 89 | Je suis votre voisin(e). Vous venez d'emménager dans cette ville et vous n'y connaissez encore personne. Vous me posez des questions pour savoir comment vous faire des amis. | Ask the neighbour questions about how to make friends in the new city. | 4 sources | 2025-09 | - |
 | 90 | Vous discutez avec un ami ou une amie dont l'enfant a passé une semaine dans une colonie de vacances. Intéressé(e), vous lui posez des questions sur ce type de séjour pour enfants (tarifs, destinations, options disponibles, etc.). | Ask the examiner questions about children's summer camps based on their child's experience. | 4 sources | 2026-01 | - |
+| 91 | Vous venez d'arriver dans ma ville où je réside depuis des années. En tant qu'ami(e) parlant français, je vous aide à vous installer en répondant à vos questions sur le logement, les démarches administratives, les transports, les commerces et les loisirs. | The candidate must ask the friend questions to get information for settling into a new city. | 4 sources | 2026-04 | - |
 
 ## Health
 
@@ -358,6 +359,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 9 | Vous venez d'arriver au Canada et vous êtes à la recherche d'un logement. Je propose une chambre en colocation. Posez-moi des questions pour en savoir plus. | Ask the examiner (a roommate seeker) questions to learn about a room for rent, as a newcomer to Canada. | 4 sources | 2023-03 | - |
 | 10 | Je suis votre ami(e). Vous prévoyez de partir en vacances au Canada. Demandez-moi des conseils pour organiser votre séjour (transport, logement, budget, activités, etc.). | The candidate must ask a friend for advice on planning a vacation trip to Canada (transport, accommodation, budget, activities, etc.). | 4 sources | 2025-03 | - |
 | 11 | Vous venez d'arriver au Canada et cherchez un logement. Vous posez des questions à votre interlocuteur pour obtenir des renseignements (type de logement, démarches à suivre, quartiers, etc.). | Ask the examiner questions to get information about finding an apartment after arriving in Canada. | 4 sources | 2025-10 | - |
+| 12 | Je suis votre ami. Vous allez vous installer au Canada et vous suivez un régime végétarien. Posez-moi des questions pour découvrir les restaurants et endroits proposant des produits végétaux. | The candidate must ask questions to find vegetarian restaurants and places. | 4 sources | 2026-04 | - |
 
 ## Miscellaneous
 

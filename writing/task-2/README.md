@@ -4,17 +4,17 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-275 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+277 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (104)
+- [Culture](#culture) (105)
 - [Economy](#economy) (3)
 - [Education](#education) (30)
 - [Environment](#environment) (10)
 - [Family](#family) (12)
 - [Health](#health) (19)
-- [Immigration](#immigration) (18)
+- [Immigration](#immigration) (19)
 - [Miscellaneous](#miscellaneous) (27)
 - [Technology](#technology) (26)
 - [Work](#work) (26)
@@ -127,6 +127,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 102 | Vous avez assisté à une projection de cinéma en plein air. Décrivez l'atmosphère et dites pourquoi vous conseilleriez cette sortie à d'autres. | The candidate must describe an outdoor cinema screening and explain why they'd recommend it. | 1 source | 2026-06 | - |
 | 103 | Vous avez participé à la toute première récolte d'un jardin partagé. Racontez cette journée et dites ce que cette expérience vous a apporté. | The candidate must narrate a day at a community garden's first harvest and what they gained from it. | 1 source | 2026-06 | - |
 | 104 | Une personne croisée en voyage vous a transmis une recette. Racontez cette rencontre et présentez ce que vous avez cuisiné. | Write a narrative about learning a recipe from someone met while traveling and the result. | 1 source | 2026-07 | - |
+| 105 | Vous avez traversé plusieurs régions lors d'un trajet en train. Racontez les différentes étapes et décrivez les paysages qui vous ont particulièrement touché. | Write a narrative about a train journey through several regions and the landscapes that impressed you. | 1 source | 2026-07 | - |
 
 ## Economy
 
@@ -249,6 +250,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 16 | Le gouvernement fédéral vient d'annoncer de nouvelles mesures simplifiant l'accès à la citoyenneté canadienne. Vous travaillez pour une association d'aide aux immigrants. Rédigez un article pour le site Internet de l'association présentant cette annonce et votre opinion sur ces mesures. | Writing: write an article for an immigrant-support association's website reporting on new federal citizenship measures and giving your opinion. | 1 source | 2025-10 | - |
 | 17 | Un nouveau voisin vous a sollicité(e) pour l'aider dans son installation. Racontez ce que vous avez fait pour lui et décrivez la relation qui en est née. | Recount how you helped a new neighbor settle in and describe the relationship that developed. | 1 source | 2026-01 | - |
 | 18 | Je suis étudiante et j'envisage de partir étudier à l'étranger pendant une année, mais cela m'inquiète un peu. Quelqu'un a-t-il déjà vécu cette expérience ? Vous découvrez ce message sur un forum. Répondez à Justine en racontant un séjour d'études que vous avez effectué à l'étranger, et expliquez en quoi cette expérience a été bénéfique ou décevante pour vous. | Reply to a forum post, telling a personal story about a study-abroad experience and whether it was positive or negative. | 1 source | 2026-04 | - |
+| 19 | Vous avez suivi une conférence en ligne sur les effets de l'intelligence artificielle sur le marché du travail canadien. Rédigez, pour le bulletin interne de votre association d'immigrants francophones, un court article présentant les points marquants de cette conférence et votre avis sur la nécessité de s'adapter à ces changements pour mieux s'intégrer. | Write a newsletter article for a francophone immigrant association about a conference on AI and the Canadian job market, with your opinion on adapting. | 1 source | 2026-07 | - |
 
 ## Miscellaneous
 

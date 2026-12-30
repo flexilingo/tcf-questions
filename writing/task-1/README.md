@@ -4,12 +4,12 @@
 
 A message to one or more people, 60 to 120 words.
 
-294 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+296 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (76)
-- [Economy](#economy) (16)
+- [Culture](#culture) (77)
+- [Economy](#economy) (17)
 - [Education](#education) (50)
 - [Environment](#environment) (4)
 - [Family](#family) (43)
@@ -99,6 +99,7 @@ A message to one or more people, 60 to 120 words.
 | 74 | Vous organisez une soirée culturelle en famille. Présentez le déroulement, les plats prévus et la façon dont chaque personne peut contribuer. | Write a message organizing a cultural evening with family, presenting the program, the planned dishes, and how everyone can take part. | 1 source | 2026-04 | - |
 | 75 | Invitez un(e) ami(e) à assister à une projection de cinéma en plein air. Indiquez le titre du film, la date, le lieu, ainsi que ce qu'il faut apporter. | Invite a friend to an outdoor film screening, giving film, date, place and what to bring. | 1 source | 2026-05 | - |
 | 76 | Organisez un pique-nique entre voisins avant l'arrivée de l'été. Invitez les habitants du quartier et répartissez la nourriture, les jeux et le matériel entre eux. | Organize a neighborhood picnic before summer, invite residents and assign food, games and equipment. | 1 source | 2026-05 | - |
+| 77 | Vous répondez à ce message publié sur le forum. Vous évoquez votre pays et sa culture, en essayant de donner aux internautes l'envie de le visiter (minimum 60 mots / maximum 120 mots). | Reply on a forum describing your country and culture to make readers want to visit it, within 60-120 words. | 1 source | 2026-05 | - |
 
 ## Economy
 
@@ -120,6 +121,7 @@ A message to one or more people, 60 to 120 words.
 | 14 | Vous venez de repérer un appartement qui vous plaît et vous prévoyez d'y emménager. Écrivez à un(e) ami(e) pour lui communiquer les informations essentielles concernant ce logement (type d'habitation, emplacement et loyer). | The candidate must write to a friend giving key details about an apartment they found (type, location, price). | 1 source | 2025-08 | - |
 | 15 | Vous venez de lire un article évoquant la hausse des tarifs des abonnements de streaming musical. Écrivez un message à votre groupe d'amis passionnés de musique pour donner votre avis et connaître le leur. | Writing: message music-loving friends about rising music-streaming subscription prices, sharing your opinion and asking theirs. | 1 source | 2025-11 | - |
 | 16 | « Je recherche à acheter une bicyclette en bon état à un tarif raisonnable. Contactez-moi par courriel : kevin@gmail.com » | The candidate must write a short classified ad seeking to buy a bike in good condition at an affordable price, with an email contact. | 1 source | 2026-02 | - |
+| 17 | Vous avez lu un article présentant une nouvelle initiative de votre ville contre le gaspillage alimentaire dans les supermarchés (partenariats avec des banques alimentaires, applications pour vendre les invendus à prix réduit). Enthousiaste, vous écrivez à votre conseiller municipal pour lui exprimer votre soutien et lui poser une question sur la mise en œuvre du projet. | Write a message to a city councillor supporting a local anti-food-waste initiative and asking about its implementation. | 1 source | 2026-05 | - |
 
 ## Education
 

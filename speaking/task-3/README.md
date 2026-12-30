@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-371 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+373 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,8 +15,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Family](#family) (26)
 - [Health](#health) (25)
 - [Immigration](#immigration) (54)
-- [Miscellaneous](#miscellaneous) (63)
-- [Technology](#technology) (43)
+- [Miscellaneous](#miscellaneous) (64)
+- [Technology](#technology) (44)
 - [Work](#work) (54)
 
 ## Culture
@@ -332,6 +332,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 61 | Deux personnes très différentes l'une de l'autre peuvent-elles rester amies toute leur vie ? Quel est votre avis ? | Give and defend your opinion on whether two very different people can stay friends for life. | 4 sources | 2025-06 | - |
 | 62 | Quitter son pays pour s'installer ailleurs résulte-t-il, la plupart du temps, d'une contrainte plutôt que d'un choix ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether leaving one's country is usually forced rather than chosen. | 4 sources | 2025-07 | - |
 | 63 | Qu'est-ce qui pousse certaines personnes à s'engager dans une action humanitaire ? | Give and defend an opinion on what motivates people to do humanitarian work. | 4 sources | 2025-12 | - |
+| 64 | Dans la vie, l'essentiel, ce sont les amitiés ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether friendship is the most important thing in life. | 4 sources | 2026-01 | - |
 
 ## Technology
 
@@ -380,6 +381,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 41 | Certaines personnes changent très souvent de téléphone portable. Que pensez-vous de cette habitude de consommation ? | The candidate must give and defend an opinion on the habit of frequently replacing one's mobile phone. | 4 sources | 2024-09 | - |
 | 42 | Selon vous, Internet contribue-t-il réellement au bonheur des gens ? | The candidate must give and defend an opinion on whether the internet has a positive impact on people's happiness. | 4 sources | 2025-01 | - |
 | 43 | Les jeux vidéo favorisent-ils des comportements violents ? Donnez votre point de vue. | The candidate must give and defend an opinion on whether video games cause violent behavior. | 4 sources | 2025-02 | - |
+| 44 | Faudrait-il interdire aux plus jeunes l'usage des écrans (télévision, téléphone, ordinateur, etc.) ? Pour quelles raisons ? | Give and defend your opinion on whether children should be banned from screens. | 4 sources | 2026-01 | - |
 
 ## Work
 

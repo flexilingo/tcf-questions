@@ -4,13 +4,13 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-394 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+396 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (52)
 - [Economy](#economy) (48)
-- [Education](#education) (57)
+- [Education](#education) (59)
 - [Environment](#environment) (35)
 - [Family](#family) (40)
 - [Health](#health) (41)
@@ -190,6 +190,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 55 | Point de vue 2 : Selon certains, faire des études universitaires n'apporte pas vraiment d'avantages, et beaucoup jugent même que c'est une perte de temps. On peut acquérir des connaissances essentielles sans passer par l'université. De plus, posséder un diplôme ne garantit pas de devenir un bon dirigeant : un leader efficace doit surtout faire preuve de créativité, d'écoute et d'expérience, des qualités qui s'acquièrent en dehors des amphithéâtres. D'ailleurs, certaines personnes réussissent mieux sans diplôme, en apprenant directement sur le terrain. | Summarize and compare two opposing texts about whether university studies are truly useful, in 120-180 words. | 1 source | 2025-02 | - |
 | 56 | Rouler à vélo en ville présente des dangers réels, comme le montrent les accidents recensés chaque année. La forte densité de véhicules, le non-respect du code de la route et le manque de pistes cyclables rendent la circulation dangereuse pour les cyclistes. À cela s'ajoute une exposition constante à la pollution de l'air, notamment au monoxyde de carbone, dont la nocivité est prouvée. Le vélo en ville pose donc un double problème : sécurité et santé. | Document discussing safety and health risks of urban cycling. | 1 source | 2025-02 | - |
 | 57 | D'après de nombreux parents, les devoirs à la maison présentent des avantages : ils apprennent aux enfants à structurer leur travail et créent un lien entre la famille et l'école. Même si les enfants sont fatigués après leur journée, ce moment permet aux parents de manifester leur intérêt pour la scolarité de leurs enfants, ce qui est très encourageant pour eux. | Present the viewpoint that homework is beneficial because it teaches organization and strengthens family-school bonds. | 1 source | 2025-03 | - |
+| 58 | Point de vue : Les établissements scolaires privés accueillent peu d'élèves venant de milieux modestes. Comme ces écoles sont payantes, elles créent une barrière financière qui nuit à la mixité sociale. Ce système accentue les inégalités en séparant les élèves selon leur origine sociale et en limitant les contacts entre jeunes issus de milieux différents. | Summarize and compare two opposing texts about private schools and social inequality, in 120-180 words. | 1 source | 2025-03 | - |
+| 59 | Sophia : Je nourris des doutes sur la place grandissante des technologies dans l'enseignement. À mon avis, cela risque de diminuer les contacts humains, pourtant essentiels, et de créer une dépendance excessive aux écrans. Je pense que les méthodes d'enseignement classiques et le lien direct avec les professeurs demeurent nécessaires pour un apprentissage équilibré. | Summarize and compare two opposing texts about the role of technology in education, in 120-180 words. | 1 source | 2025-03 | - |
 
 ## Environment
 
