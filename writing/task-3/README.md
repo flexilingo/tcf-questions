@@ -4,16 +4,16 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-396 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+398 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (52)
 - [Economy](#economy) (48)
 - [Education](#education) (59)
-- [Environment](#environment) (35)
+- [Environment](#environment) (36)
 - [Family](#family) (40)
-- [Health](#health) (41)
+- [Health](#health) (42)
 - [Immigration](#immigration) (4)
 - [Miscellaneous](#miscellaneous) (14)
 - [Technology](#technology) (24)
@@ -232,6 +232,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 33 | La diminution du nombre de voitures en ville est essentielle pour améliorer le cadre de vie urbain. Elle limite la pollution atmosphérique, réduit les nuisances sonores et encourage des déplacements plus durables comme la marche, le vélo ou les transports en commun. Une circulation automobile réduite rend également les rues plus attrayantes pour le commerce local, ce qui dynamise l'économie de proximité. Selon certaines études, les zones piétonnes peuvent stimuler les ventes des commerces de quartier (source : Centre de recherche en économie urbaine, 2021). Par ailleurs, cette démarche participe à la lutte contre le réchauffement climatique en favorisant un mode de vie plus écologique. En somme, limiter la place de la voiture en ville représente un enjeu majeur pour l'avenir des villes. Centre de recherche en économie urbaine, 2021 | The candidate must compare two texts with opposing views on reducing cars in cities and write a synthesis of 120-180 words. | 1 source | 2024-12 | - |
 | 34 | À une échelle plus large, les graffitis suscitent des avis partagés. Vus par certains comme une forme de dégradation qui abîme l'espace public, ils sont liés à une fracture sociale et à une nuisance visuelle. Ce débat, qui met face à face artistes, décideurs et habitants, demeure animé. | Second document: graffiti is seen by others as vandalism causing social and visual harm. | 1 source | 2025-02 | - |
 | 35 | L'interdiction des plastiques jetables. Document 1 : Ce texte présente l'interdiction comme une mesure indispensable pour l'environnement, ces objets (sacs, pailles, couverts) polluant les océans et menaçant la vie marine ; leur suppression réduirait les déchets non recyclables et pousserait les citoyens vers des solutions réutilisables. Document 2 : Ce texte exprime les réserves de certains secteurs, comme la restauration rapide et le commerce, fortement dépendants de ces plastiques ; le passage à des alternatives implique des coûts et des changements logistiques, et rien ne garantit que les matériaux de remplacement soient réellement plus écologiques. | Writing: compare two opposing views on the ban of single-use plastics and give your own opinion (120-180 words). | 1 source | 2025-03 | - |
+| 36 | Aujourd'hui, la majorité des habitants vivent en ville, en particulier dans les pays riches. Cette situation entraîne d'importants enjeux environnementaux. On reproche souvent aux villes leur urbanisme peu écologique. Pourtant, il faut nuancer : un citadin consomme parfois moins d'énergie qu'un habitant de la campagne. | Rewrite a document nuancing the environmental impact of urban versus rural living. | 1 source | 2025-04 | - |
 
 ## Family
 
@@ -323,6 +324,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 39 | Depuis quelques années, les municipalités encouragent l'usage du vélo en ville, présenté comme plus écologique et silencieux que l'automobile. Mais rouler à vélo en ville n'est-il pas risqué ? Parmi les cyclistes français, 88 % admettent ne pas toujours respecter le code de la route. Résultat : les accidents impliquant des cyclistes se multiplient. Autant privilégier la voiture ! | Second text: cycling in cities is dangerous because cyclists often break traffic rules, leading to more accidents. | 1 source | 2025-01 | - |
 | 40 | La restauration rapide nuit à la santé, car elle entraîne des conséquences irréversibles, telles que l'obésité. | Second document: fast food harms health, causing irreversible issues like obesity. | 1 source | 2025-02 | - |
 | 41 | Témoignage de Laura : Je m'appelle Laura et j'ai pris goût à cuisiner chez moi. Sur le plan financier, j'ai compris qu'il est bien plus avantageux de préparer mes plats que de sortir manger. Cela m'aide à mieux gérer mon budget et à éviter les dépenses imprévues des restaurants. En outre, cuisiner à la maison me laisse le choix d'ingrédients frais et de bonne qualité, essentiels pour ma santé. Je peux ainsi adapter mes recettes à mes envies et mes besoins, en privilégiant des plats sains et équilibrés. J'aime aussi le plaisir de créer en cuisine, expérimenter des saveurs et partager de bons plats avec mes proches. Cuisiner, c'est donc pour moi une façon de veiller sur ma santé tout en profitant de bons moments à la maison. | Rewrite testimony 2 (Laura) presenting the view that cooking at home is preferable for budget and health reasons. | 1 source | 2025-02 | - |
+| 42 | Un(e) ami(e) à vous souhaite se mettre au sport. Écrivez-lui un message pour lui conseiller une salle de votre quartier, en précisant son emplacement, ses tarifs et les activités qu'elle propose. | Write a message recommending a gym in your neighborhood to a friend, with location, prices and activities. | 1 source | 2025-03 | - |
 
 ## Immigration
 
@@ -337,10 +339,10 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 
 | # | Prompt (French) | What you must do (English) | Reported by | First seen | Analysis |
 | --- | --- | --- | --- | --- | --- |
-| 1 | On ne peut pas faire n'importe quoi. Peindre sans autorisation reste illégal. Accepteriez-vous qu'on repeigne votre maison sans votre accord ? — Alice Ceux qui n'ont jamais pris en main une bombe ou un marqueur ne pourront jamais comprendre... — Benjamin | The candidate must compare two opposing comments about street art legality and write a synthesis. | 4 sources | 2022-10 | - |
-| 2 | Certains estiment que les objets connectés peuvent favoriser les cambriolages, voire l'espionnage, et qu'ils représentent surtout une menace sérieuse pour la vie privée. | Present the viewpoint warning about the dangers of connected devices for privacy. | 4 sources | 2023-05 | - |
-| 3 | Deuxième avis : celui d'Élise, psychologue spécialisée dans l'accompagnement des adolescents. | Present the second opinion, given by Élise, a psychologist for teenagers. | 4 sources | 2023-06 | - |
-| 4 | « Je recherche une bicyclette en bon état, à petit prix. Contactez-moi par mail : [email protected] » | Compare two documents/ads with opposing viewpoints as required by the task. | 4 sources | 2023-11 | - |
+| 1 | « Je recherche une bicyclette en bon état, à petit prix. Contactez-moi par mail : [email protected] » | Compare two documents/ads with opposing viewpoints as required by the task. | 5 sources | 2023-11 | - |
+| 2 | On ne peut pas faire n'importe quoi. Peindre sans autorisation reste illégal. Accepteriez-vous qu'on repeigne votre maison sans votre accord ? — Alice Ceux qui n'ont jamais pris en main une bombe ou un marqueur ne pourront jamais comprendre... — Benjamin | The candidate must compare two opposing comments about street art legality and write a synthesis. | 4 sources | 2022-10 | - |
+| 3 | Certains estiment que les objets connectés peuvent favoriser les cambriolages, voire l'espionnage, et qu'ils représentent surtout une menace sérieuse pour la vie privée. | Present the viewpoint warning about the dangers of connected devices for privacy. | 4 sources | 2023-05 | - |
+| 4 | Deuxième avis : celui d'Élise, psychologue spécialisée dans l'accompagnement des adolescents. | Present the second opinion, given by Élise, a psychologist for teenagers. | 4 sources | 2023-06 | - |
 | 5 | « Maman d'une petite fille, Marie raconte : « Lorsque je travaillais cinq jours par semaine, mes moments de repos passaient dans les tâches ménagères : rangement, ménage, lessive, etc. Et il fallait faire les courses le samedi, quand les magasins sont bondés ! Aujourd'hui, j'ai davantage de temps libre. Je profite de ma fille et je fais des activités qui me plaisent. Je ne voudrais plus reprendre un rythme de cinq jours par semaine ! » Marie » | Compare two opposing texts about a shorter working week and write your own view. | 3 sources | 2024-11 | - |
 | 6 | Toutefois, cette pratique n'est pas sans inconvénients. En restant à leur poste pendant la pause déjeuner, les employés s'exposent à une fatigue accrue et à un manque de contacts sociaux. De plus, les services de livraison, souvent surchargés, entraînent des retards et une offre de repas moins variée. | Present the downside that skipping lunch breaks at the office causes fatigue, less socializing, and delivery service problems. | 2 sources | 2025-01 | - |
 | 7 | Le végétarisme ne convient pas forcément à chacun. Certains ont besoin de viande afin d'obtenir des nutriments indispensables tels que le fer ou les protéines. En Europe, les habitudes culinaires traditionnelles intègrent souvent la viande, et il n'est pas toujours simple de rompre avec ces coutumes. De surcroît, adopter une alimentation végétarienne exige parfois davantage de temps et de savoir-faire pour composer des repas équilibrés, ce qui n'est pas toujours commode. | Write a short paragraph presenting the drawbacks of vegetarianism (nutrition, tradition, practicality) as part of a two-document comparison task. | 2 sources | 2025-04 | - |

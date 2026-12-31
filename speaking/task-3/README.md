@@ -4,18 +4,18 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-373 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+375 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (39)
+- [Culture](#culture) (40)
 - [Economy](#economy) (10)
 - [Education](#education) (37)
 - [Environment](#environment) (20)
 - [Family](#family) (26)
 - [Health](#health) (25)
 - [Immigration](#immigration) (54)
-- [Miscellaneous](#miscellaneous) (64)
+- [Miscellaneous](#miscellaneous) (65)
 - [Technology](#technology) (44)
 - [Work](#work) (54)
 
@@ -62,6 +62,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 37 | Pensez-vous que partager un logement à plusieurs soit une bonne idée ? Pourquoi ? | The candidate must give and defend an opinion on whether sharing an apartment with others is a good idea. | 4 sources | 2025-03 | - |
 | 38 | Entre aller au théâtre et aller au cinéma, que préférez-vous ? Expliquez votre choix. | Give and defend your preference between theatre and cinema. | 4 sources | 2025-06 | - |
 | 39 | Pour quelles raisons peut-on décider de s'engager dans une action humanitaire ? | Give and defend your point of view on reasons for engaging in humanitarian action. | 4 sources | 2025-12 | - |
+| 40 | La diffusion en ligne de films, de musique et d'expositions rend-elle la culture plus accessible à tous ? Quelle est votre opinion à ce sujet ? | Give and defend your opinion on whether online distribution of culture makes it more accessible to everyone. | 4 sources | 2026-01 | - |
 
 ## Economy
 
@@ -333,6 +334,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 62 | Quitter son pays pour s'installer ailleurs résulte-t-il, la plupart du temps, d'une contrainte plutôt que d'un choix ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether leaving one's country is usually forced rather than chosen. | 4 sources | 2025-07 | - |
 | 63 | Qu'est-ce qui pousse certaines personnes à s'engager dans une action humanitaire ? | Give and defend an opinion on what motivates people to do humanitarian work. | 4 sources | 2025-12 | - |
 | 64 | Dans la vie, l'essentiel, ce sont les amitiés ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether friendship is the most important thing in life. | 4 sources | 2026-01 | - |
+| 65 | Pensez-vous qu'il soit essentiel de photographier chaque instant marquant de son existence ? Vous donnerez votre point de vue et le justifierez par des arguments face à l'examinateur. | Give and defend your opinion on whether it is important to photograph every significant moment of your life. | 4 sources | 2026-01 | - |
 
 ## Technology
 

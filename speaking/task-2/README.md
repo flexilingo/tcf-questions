@@ -4,12 +4,12 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-396 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+398 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (72)
-- [Economy](#economy) (28)
+- [Culture](#culture) (73)
+- [Economy](#economy) (29)
 - [Education](#education) (70)
 - [Environment](#environment) (8)
 - [Family](#family) (91)
@@ -95,6 +95,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 70 | Je travaille dans une agence immobilière. Vous venez d'arriver au Québec et vous cherchez un logement. Vous me posez des questions sur les démarches à suivre pour trouver un appartement (procédure, quartiers, types de logements, etc.). | Ask the real estate agent questions about finding an apartment in Quebec. | 4 sources | 2025-06 | - |
 | 71 | Vous vous présentez au guichet d'une billetterie de spectacles. En vacances au Canada, vous voulez assister à un spectacle et posez des questions pour faire votre choix (genres proposés, horaires, tarifs, etc.). | Ask the ticket office staff questions to choose a show to attend. | 4 sources | 2025-09 | - |
 | 72 | Vous discutez avec un ami ou une amie canadien(ne). Cette personne pratique une activité artistique (théâtre, danse, musique, etc.). Comme cela vous intéresse aussi, vous lui posez des questions à ce sujet. | Ask the examiner, who practices an artistic activity, questions because you'd like to try it too. | 4 sources | 2025-12 | - |
+| 73 | Je suis votre ami(e) et je participe régulièrement à des ateliers artistiques proposés par la mairie (danse, chant, cinéma, etc.). Intéressé(e), vous me posez des questions sur ces activités, leurs tarifs, leurs horaires, etc. | Ask the examiner, playing a friend attending art workshops, questions about them. | 4 sources | 2026-05 | - |
 
 ## Economy
 
@@ -128,6 +129,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 26 | Vous appelez un magasin d'alimentation. En tant que client(e), vous souhaitez faire livrer vos courses à domicile. Vous me questionnez sur les conditions proposées : délais, coût, mode de livraison, etc. | The candidate calls a grocery store to ask about home delivery conditions (timing, cost, method). | 5 sources | 2025-02 | - |
 | 27 | Je travaille à la ludothèque municipale. Vous voulez vous y inscrire et me posez des questions sur son fonctionnement (jeux disponibles, horaires, tarifs, etc.). | Ask the toy library staff questions about how it operates. | 4 sources | 2025-10 | - |
 | 28 | Vous travaillez à la réception d'un camping. Le candidat veut réserver un emplacement et vous pose des questions afin d'organiser son installation (tarifs, types d'emplacements, services proposés, etc.). | Ask the examiner, a campsite receptionist, questions to arrange renting a camping pitch. | 4 sources | 2025-11 | - |
+| 29 | Vous travaillez dans une boutique de costumes de fête. Je souhaite en louer un pour une soirée déguisée. Je vous pose des questions : quels costumes proposez-vous, comment se passe la location, quel est le tarif, etc. | The candidate must ask a costume shop employee questions about renting a costume (types, rental terms, price). | 4 sources | 2026-05 | - |
 
 ## Education
 

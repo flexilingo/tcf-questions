@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-277 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+279 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -15,7 +15,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Family](#family) (12)
 - [Health](#health) (19)
 - [Immigration](#immigration) (19)
-- [Miscellaneous](#miscellaneous) (27)
+- [Miscellaneous](#miscellaneous) (29)
 - [Technology](#technology) (26)
 - [Work](#work) (26)
 
@@ -47,12 +47,12 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 22 | Vous avez vu plusieurs films pendant un festival de cinéma. Sur votre site, parlez de celui que vous avez le plus aimé et expliquez pourquoi vous l'avez choisi. | Write a post for your website presenting your favourite film from a film festival and explaining why you chose it. | 6 sources | 2025-07 | - |
 | 23 | Vous avez pris la décision de tout quitter pour partir voyager durant une année entière. Écrivez un billet de blog afin de faire découvrir cette expérience hors du commun. | The candidate must write a blog post describing a year-long trip around the world. | 5 sources | 2023-06 | - |
 | 24 | Vous avez pris part à un concours culinaire. Racontez ce souvenir sur votre blog en précisant les détails. | The candidate must write a blog post recounting their memory of a cooking competition with details. | 5 sources | 2023-06 | - |
-| 25 | Vous avez participé à un festival (musical, cinématographique, culinaire…) qui vous a laissé un mauvais souvenir. Écrivez un billet pour votre blog où vous exposez les raisons de votre déception. | Write a blog post explaining why a festival you attended disappointed you. | 5 sources | 2025-09 | - |
-| 26 | Pour participer à un concours en ligne, racontez la fête qui vous a le plus marqué (anniversaire, fête traditionnelle, etc.). | For an online contest, tell about the celebration that has marked you the most. | 4 sources | 2023-05 | - |
-| 27 | Rédigez un article sur votre artiste préféré. | Write an article about your favorite artist. | 4 sources | 2023-05 | - |
-| 28 | Vous avez participé à une fête organisée avec vos voisins. Rédigez un article de blog pour raconter cette expérience. | Write a blog article recounting a party experience with your neighbors. | 4 sources | 2023-06 | - |
-| 29 | Postez un message sur le forum de la compagnie Air Tropiques dans lequel vous racontez votre plus beau voyage (date, destination, activités, etc.) et expliquez en quoi ce voyage a été particulier pour vous. | Write a forum post recounting your best trip and explaining why it was special. | 4 sources | 2024-01 | - |
-| 30 | Vous prenez part à ce concours. Expliquez pourquoi vous avez sélectionné cet(te) artiste et retracez son parcours de vie. | Write an entry explaining why you chose this artist and telling their life story. | 4 sources | 2024-01 | - |
+| 25 | Vous prenez part à ce concours. Expliquez pourquoi vous avez sélectionné cet(te) artiste et retracez son parcours de vie. | Write an entry explaining why you chose this artist and telling their life story. | 5 sources | 2024-01 | - |
+| 26 | Vous avez participé à un festival (musical, cinématographique, culinaire…) qui vous a laissé un mauvais souvenir. Écrivez un billet pour votre blog où vous exposez les raisons de votre déception. | Write a blog post explaining why a festival you attended disappointed you. | 5 sources | 2025-09 | - |
+| 27 | Pour participer à un concours en ligne, racontez la fête qui vous a le plus marqué (anniversaire, fête traditionnelle, etc.). | For an online contest, tell about the celebration that has marked you the most. | 4 sources | 2023-05 | - |
+| 28 | Rédigez un article sur votre artiste préféré. | Write an article about your favorite artist. | 4 sources | 2023-05 | - |
+| 29 | Vous avez participé à une fête organisée avec vos voisins. Rédigez un article de blog pour raconter cette expérience. | Write a blog article recounting a party experience with your neighbors. | 4 sources | 2023-06 | - |
+| 30 | Postez un message sur le forum de la compagnie Air Tropiques dans lequel vous racontez votre plus beau voyage (date, destination, activités, etc.) et expliquez en quoi ce voyage a été particulier pour vous. | Write a forum post recounting your best trip and explaining why it was special. | 4 sources | 2024-01 | - |
 | 31 | Racontez le moment où vous avez pris part à une émission de télévision. Dites comment l'opportunité s'est présentée, quel était votre rôle et ce que vous en retenez. | Write an account of taking part in a TV show: how the opportunity arose, your role and your impressions. | 4 sources | 2024-06 | - |
 | 32 | Deux de vos amis prévoient de venir passer deux semaines de vacances chez vous. Écrivez-leur un message pour leur suggérer des endroits à découvrir (lieux historiques, restaurants, etc.). | The candidate must write a message to two friends coming to stay for two weeks, suggesting places to visit such as historical sites and restaurants. | 4 sources | 2024-07 | - |
 | 33 | Sur votre blog, racontez votre dernier repas au restaurant. Parlez de l'ambiance du lieu, des plats et du service, puis expliquez ce qui vous a vraiment séduit(e). | Write a blog post about your last restaurant visit, describing the setting, dishes and service, and explaining what you truly enjoyed. | 4 sources | 2026-06 | - |
@@ -283,6 +283,8 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 25 | Vous avez fait un premier camping entre amis. Racontez cette expérience et précisez ce que vous avez apprécié ou moins apprécié. | Recount a first camping trip with friends, noting what you liked and disliked. | 1 source | 2026-05 | - |
 | 26 | Vous avez apporté votre aide à une association pour créer un espace frais en pleine canicule. Décrivez votre contribution et donnez votre avis sur ce projet. | The candidate must describe helping set up a cool space during a heatwave and give an opinion on the initiative. | 1 source | 2026-06 | - |
 | 27 | Vous avez fait un grand parcours à vélo en groupe. Décrivez l'itinéraire suivi et racontez les moments marquants de cette sortie. | The candidate must describe a long group bike route and narrate the key moments. | 1 source | 2026-06 | - |
+| 28 | Vous avez télétravaillé depuis une ville différente pendant plusieurs semaines. Racontez cette expérience en présentant ses points positifs et ses contraintes. | Write a narrative about remote work from another city, its benefits and drawbacks. | 1 source | 2026-07 | - |
+| 29 | Vous avez égaré votre portefeuille lors d'une sortie mais avez fini par le retrouver. Racontez les faits et les démarches accomplies. | Write a narrative about losing and finding your wallet during an outing, and the steps taken. | 1 source | 2026-07 | - |
 
 ## Technology
 
