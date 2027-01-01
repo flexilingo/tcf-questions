@@ -4,7 +4,7 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-398 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+400 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,8 +12,8 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 - [Economy](#economy) (48)
 - [Education](#education) (59)
 - [Environment](#environment) (36)
-- [Family](#family) (40)
-- [Health](#health) (42)
+- [Family](#family) (41)
+- [Health](#health) (43)
 - [Immigration](#immigration) (4)
 - [Miscellaneous](#miscellaneous) (14)
 - [Technology](#technology) (24)
@@ -278,6 +278,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 38 | Confier un animal de compagnie à un enfant s'avère généralement très bénéfique. Cela l'aide à devenir responsable et à se sentir utile. En prenant soin de son animal, il assimile mieux les règles qu'il doit suivre à l'école comme en famille, et gagne en confiance en soi. Le chat, le chien ou encore le cochon d'Inde figurent parmi les animaux les plus plébiscités, car ils créent un lien affectif fort et durable. Marc, 42 ans | The candidate must compare two texts with opposing views on giving children pets and write a synthesis of 120-180 words. | 1 source | 2024-10 | - |
 | 39 | Beaucoup de parents craignent de se montrer trop stricts avec leurs enfants, par peur de brider leur développement. Cependant, une éducation trop permissive peut également poser souci. Un enfant qui obtient facilement tout ce qu'il souhaite risque d'avoir du mal à accepter des limites et à s'ajuster aux attentes de la société. | First document: overly strict parenting worries some, but overly permissive parenting also causes problems. | 1 source | 2025-02 | - |
 | 40 | Point de vue : Les enfants grandissent rapidement et leurs vêtements deviennent vite trop petits. Par ailleurs, en jouant dehors, ils abîment et salissent souvent leurs habits. Acheter des vêtements de marque peut donc paraître peu avantageux, d'autant plus qu'ils ne sont portés que quelques mois avant d'être remplacés. | Summarize and compare two opposing texts about buying brand-name clothes for children, in 120-180 words. | 1 source | 2025-03 | - |
+| 41 | Beaucoup de parents redoutent l'attitude passive que ces appareils peuvent créer chez les plus jeunes. Les écrans limitent les rapports sociaux, les jeux d'imagination et le mouvement physique. Proposer des occupations nouvelles et motivantes pourrait aider les enfants à se détacher un peu des écrans. | Continue the document expressing the view that screens reduce children's activity and creativity, and propose alternatives. | 1 source | 2025-04 | - |
 
 ## Health
 
@@ -325,6 +326,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 40 | La restauration rapide nuit à la santé, car elle entraîne des conséquences irréversibles, telles que l'obésité. | Second document: fast food harms health, causing irreversible issues like obesity. | 1 source | 2025-02 | - |
 | 41 | Témoignage de Laura : Je m'appelle Laura et j'ai pris goût à cuisiner chez moi. Sur le plan financier, j'ai compris qu'il est bien plus avantageux de préparer mes plats que de sortir manger. Cela m'aide à mieux gérer mon budget et à éviter les dépenses imprévues des restaurants. En outre, cuisiner à la maison me laisse le choix d'ingrédients frais et de bonne qualité, essentiels pour ma santé. Je peux ainsi adapter mes recettes à mes envies et mes besoins, en privilégiant des plats sains et équilibrés. J'aime aussi le plaisir de créer en cuisine, expérimenter des saveurs et partager de bons plats avec mes proches. Cuisiner, c'est donc pour moi une façon de veiller sur ma santé tout en profitant de bons moments à la maison. | Rewrite testimony 2 (Laura) presenting the view that cooking at home is preferable for budget and health reasons. | 1 source | 2025-02 | - |
 | 42 | Un(e) ami(e) à vous souhaite se mettre au sport. Écrivez-lui un message pour lui conseiller une salle de votre quartier, en précisant son emplacement, ses tarifs et les activités qu'elle propose. | Write a message recommending a gym in your neighborhood to a friend, with location, prices and activities. | 1 source | 2025-03 | - |
+| 43 | Cette solution comporte toutefois des inconvénients. Il arrive que les livreurs, surchargés, accumulent du retard, ce qui génère du stress. Par ailleurs, si les salariés mangent sans quitter leur poste, ils risquent de manquer de repos suffisant. Il importe donc de s'accorder de véritables pauses, même en période de forte activité. | Present this second document's opposing view about the drawbacks of ordering food delivery at work, then compare it with the other viewpoint. | 1 source | 2025-04 | - |
 
 ## Immigration
 

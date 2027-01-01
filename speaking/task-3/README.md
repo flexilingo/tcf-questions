@@ -4,16 +4,16 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-375 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+377 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (40)
 - [Economy](#economy) (10)
 - [Education](#education) (37)
-- [Environment](#environment) (20)
+- [Environment](#environment) (21)
 - [Family](#family) (26)
-- [Health](#health) (25)
+- [Health](#health) (26)
 - [Immigration](#immigration) (54)
 - [Miscellaneous](#miscellaneous) (65)
 - [Technology](#technology) (44)
@@ -145,6 +145,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 18 | Pensez-vous que les petits gestes accomplis au quotidien puissent réellement contribuer à protéger la planète ? Donnez votre avis. | Give and defend your opinion on whether daily small actions can really help protect the planet. | 4 sources | 2025-06 | - |
 | 19 | Quel bilan tirez-vous des actions menées pour lutter contre la pollution dans votre ville ? | Give and defend your assessment of the measures taken to reduce pollution in your city. | 4 sources | 2025-09 | - |
 | 20 | Dans la vie de tous les jours, il est simple d'agir pour préserver l'environnement. Partagez-vous cette opinion ? | Give and defend your opinion on whether it's easy to act for the environment in daily life. | 4 sources | 2026-01 | - |
+| 21 | Pour quelles raisons certaines personnes souhaitent-elles vivre avec un animal de compagnie ? | Explain why some people want to have a pet at home. | 4 sources | 2026-01 | - |
 
 ## Family
 
@@ -206,6 +207,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 23 | Pour préserver sa santé, faut-il obligatoirement manger uniquement bio ? Êtes-vous d'accord avec cette idée ? | The candidate must give and defend an opinion on whether everyone should eat organic food. | 4 sources | 2024-10 | - |
 | 24 | Pour préserver sa santé, bien s'alimenter est-il le facteur le plus important ? Quel est votre point de vue sur cette question ? | Give and defend your opinion on whether eating well is the most essential factor for good health. | 4 sources | 2025-10 | - |
 | 25 | Comment expliquez-vous l'engouement pour le train, l'avion ou le bus (selon le contexte de votre région) ? | The candidate must give and defend an opinion on why a certain mode of transport is popular. | 4 sources | 2025-12 | - |
+| 26 | Il est impossible de lutter contre le stress. Qu'en pensez-vous ? | Give and defend your opinion on whether stress can be fought against. | 4 sources | 2026-03 | - |
 
 ## Immigration
 

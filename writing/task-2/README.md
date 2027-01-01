@@ -4,7 +4,7 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-279 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+281 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,10 +12,10 @@ An article, letter or note reporting an experience, 120 to 150 words.
 - [Economy](#economy) (3)
 - [Education](#education) (30)
 - [Environment](#environment) (10)
-- [Family](#family) (12)
+- [Family](#family) (13)
 - [Health](#health) (19)
 - [Immigration](#immigration) (19)
-- [Miscellaneous](#miscellaneous) (29)
+- [Miscellaneous](#miscellaneous) (30)
 - [Technology](#technology) (26)
 - [Work](#work) (26)
 
@@ -203,6 +203,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 10 | Vous avez vécu un moment fort en émotion (anniversaire, mariage, etc.). Rédigez un récit pour partager ce souvenir et mettre en valeur ce qui vous a le plus touché(e). | Write a narrative sharing a memorable personal event and what struck you most about it. | 1 source | 2025-03 | - |
 | 11 | De nos jours, les écrans amènent les enfants à bouger de moins en moins, ce qui préoccupe fortement les parents. Cela réduit les jeux inventifs, les vrais échanges entre enfants et l'activité physique. Et si vous incitiez vos enfants à lâcher leurs appareils pour tester des activités amusantes ? | Write a short piece encouraging parents to have children try fun activities instead of screens. | 1 source | 2026-04 | - |
 | 12 | Vous avez organisé une fête surprise pour un anniversaire. Décrivez les préparatifs et racontez le moment où la personne a découvert la surprise. | Recount organizing a surprise birthday party, from preparations to the reveal moment. | 1 source | 2026-05 | - |
+| 13 | Vous avez été hébergé(e) par une famille inconnue jusque-là. Décrivez cette rencontre et les moments passés ensemble. | Write a narrative about being hosted by an unfamiliar family and the activities shared. | 1 source | 2026-07 | - |
 
 ## Health
 
@@ -285,6 +286,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 27 | Vous avez fait un grand parcours à vélo en groupe. Décrivez l'itinéraire suivi et racontez les moments marquants de cette sortie. | The candidate must describe a long group bike route and narrate the key moments. | 1 source | 2026-06 | - |
 | 28 | Vous avez télétravaillé depuis une ville différente pendant plusieurs semaines. Racontez cette expérience en présentant ses points positifs et ses contraintes. | Write a narrative about remote work from another city, its benefits and drawbacks. | 1 source | 2026-07 | - |
 | 29 | Vous avez égaré votre portefeuille lors d'une sortie mais avez fini par le retrouver. Racontez les faits et les démarches accomplies. | Write a narrative about losing and finding your wallet during an outing, and the steps taken. | 1 source | 2026-07 | - |
+| 30 | Vous avez été bénévole lors d'un festival de votre région. Décrivez votre mission et donnez votre avis sur l'organisation de l'événement. | Write a narrative about volunteering at a local festival, your role and opinion of the organization. | 1 source | 2026-07 | - |
 
 ## Technology
 

@@ -4,7 +4,7 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-398 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+400 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,8 +14,8 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 - [Environment](#environment) (8)
 - [Family](#family) (91)
 - [Health](#health) (26)
-- [Immigration](#immigration) (12)
-- [Miscellaneous](#miscellaneous) (21)
+- [Immigration](#immigration) (13)
+- [Miscellaneous](#miscellaneous) (22)
 - [Technology](#technology) (5)
 - [Work](#work) (63)
 
@@ -362,6 +362,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 10 | Je suis votre ami(e). Vous prévoyez de partir en vacances au Canada. Demandez-moi des conseils pour organiser votre séjour (transport, logement, budget, activités, etc.). | The candidate must ask a friend for advice on planning a vacation trip to Canada (transport, accommodation, budget, activities, etc.). | 4 sources | 2025-03 | - |
 | 11 | Vous venez d'arriver au Canada et cherchez un logement. Vous posez des questions à votre interlocuteur pour obtenir des renseignements (type de logement, démarches à suivre, quartiers, etc.). | Ask the examiner questions to get information about finding an apartment after arriving in Canada. | 4 sources | 2025-10 | - |
 | 12 | Je suis votre ami. Vous allez vous installer au Canada et vous suivez un régime végétarien. Posez-moi des questions pour découvrir les restaurants et endroits proposant des produits végétaux. | The candidate must ask questions to find vegetarian restaurants and places. | 4 sources | 2026-04 | - |
+| 13 | Je suis conseiller municipal et vous venez d'arriver au Canada. Posez-moi des questions. | Ask questions to a city councillor as a newcomer to Canada. | 3 sources | 2022-09 | - |
 
 ## Miscellaneous
 
@@ -388,6 +389,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 19 | Nous faisons connaissance dans une gare. Curieux(se) de ma passion pour la montagne, posez-moi des questions pour en apprendre davantage à ce sujet. | Ask the examiner (playing a stranger met at a station) questions about their passion for mountains. | 4 sources | 2024-02 | - |
 | 20 | Je suis votre ami(e), je propose du covoiturage et cela vous intéresse. Posez-moi des questions (itinéraires, prix, disponibilités, etc.). | The candidate must ask a friend questions about a carpooling offer. | 4 sources | 2024-10 | - |
 | 21 | Dans le cadre de votre formation en français, vous menez une enquête sur les opportunités offertes à un jeune étudiant d'un pays francophone. Vous tenez le rôle de l'enquêteur et posez vos questions (nature, lieu, moment, etc.). | Play the role of an interviewer asking questions about opportunities for a young student in a French-speaking country. | 4 sources | 2025-12 | - |
+| 22 | Je mets en vente mon vélo électrique. Posez-moi des questions à ce sujet. | Ask questions to someone selling their electric bike. | 3 sources | 2022-09 | - |
 
 ## Technology
 

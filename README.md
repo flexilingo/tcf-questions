@@ -12,14 +12,14 @@ Browse and practise them with full analyses at [flexilingo.com](https://www.flex
 
 | Section | Entries |
 | --- | --- |
-| [Writing Task 1](writing/task-1/README.md) | 298 |
-| [Writing Task 2](writing/task-2/README.md) | 279 |
-| [Writing Task 3](writing/task-3/README.md) | 398 |
-| [Speaking Task 2](speaking/task-2/README.md) | 398 |
-| [Speaking Task 3](speaking/task-3/README.md) | 375 |
+| [Writing Task 1](writing/task-1/README.md) | 300 |
+| [Writing Task 2](writing/task-2/README.md) | 281 |
+| [Writing Task 3](writing/task-3/README.md) | 400 |
+| [Speaking Task 2](speaking/task-2/README.md) | 400 |
+| [Speaking Task 3](speaking/task-3/README.md) | 377 |
 | [Reading topics](reading-topics/README.md) | 112 |
 | [Listening topics](listening-topics/README.md) | 100 |
-| **Total** | **1960** |
+| **Total** | **1970** |
 
 ## How to browse
 
