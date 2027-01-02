@@ -4,7 +4,7 @@
 
 A message to one or more people, 60 to 120 words.
 
-300 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+302 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -12,10 +12,10 @@ A message to one or more people, 60 to 120 words.
 - [Economy](#economy) (17)
 - [Education](#education) (51)
 - [Environment](#environment) (4)
-- [Family](#family) (43)
+- [Family](#family) (44)
 - [Health](#health) (26)
 - [Immigration](#immigration) (10)
-- [Miscellaneous](#miscellaneous) (42)
+- [Miscellaneous](#miscellaneous) (43)
 - [Technology](#technology) (5)
 - [Work](#work) (25)
 
@@ -235,6 +235,7 @@ A message to one or more people, 60 to 120 words.
 | 41 | Écrivez à un(e) ami(e) pour lui annoncer l'inauguration d'une nouvelle piste cyclable et lui proposer de l'essayer ensemble. | Write to a friend announcing a new bike path and suggesting exploring it together. | 1 source | 2026-03 | - |
 | 42 | Demandez à un(e) voisin(e) de vous aider à créer un petit jardin sur le toit de votre immeuble. Décrivez le projet et suggérez un planning. | Write a message asking a neighbor to help set up a small rooftop garden, describing the project and suggesting a timeline. | 1 source | 2026-04 | - |
 | 43 | Proposez à vos voisins d'organiser une journée d'échange d'objets et de vêtements. Précisez les règles à suivre et l'endroit où déposer les articles. | Write a message proposing to neighbors a day for swapping items and clothes, explaining the rules and drop-off location. | 1 source | 2026-04 | - |
+| 44 | Proposez à vos voisins de faire une balade en soirée dans les rues anciennes de votre quartier. Indiquez la date et le lieu de rendez-vous. | The candidate must propose an evening walk through historic streets to neighbors, giving date and meeting point. | 1 source | 2026-06 | - |
 
 ## Health
 
@@ -328,6 +329,7 @@ A message to one or more people, 60 to 120 words.
 | 40 | Vous aimeriez pratiquer votre français dans une atmosphère détendue et conviviale ? Rencontrez, près de chez vous, quelqu'un avec qui discuter en français. | This is an ad inviting people to find a local French conversation partner. | 1 source | 2026-05 | - |
 | 41 | Vous répondez à cette annonce : présentez-vous, mentionnez vos centres d'intérêt et expliquez pourquoi vous recherchez une personne avec qui pratiquer le français. | Reply to the ad, introducing yourself, your interests, and why you want a French conversation partner. | 1 source | 2026-05 | - |
 | 42 | Écrivez à votre équipe pour organiser une course solidaire. Indiquez les horaires d'entraînement, les modalités d'inscription et le rôle de chaque membre. | Write to your team to organize a charity run, giving training times, registration and each member's role. | 1 source | 2026-05 | - |
+| 43 | Rédigez un message à des amis pour les inviter à passer une journée au bord d'un lac. Précisez comment vous vous y rendrez, ce que vous ferez sur place et ce qu'il faut emporter. | The candidate must write a message inviting friends to a day at a lake, including travel, activities and things to bring. | 1 source | 2026-06 | - |
 
 ## Technology
 

@@ -4,18 +4,18 @@
 
 An article, letter or note reporting an experience, 120 to 150 words.
 
-281 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+283 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
-- [Culture](#culture) (105)
+- [Culture](#culture) (106)
 - [Economy](#economy) (3)
 - [Education](#education) (30)
 - [Environment](#environment) (10)
 - [Family](#family) (13)
 - [Health](#health) (19)
 - [Immigration](#immigration) (19)
-- [Miscellaneous](#miscellaneous) (30)
+- [Miscellaneous](#miscellaneous) (31)
 - [Technology](#technology) (26)
 - [Work](#work) (26)
 
@@ -128,6 +128,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 103 | Vous avez participé à la toute première récolte d'un jardin partagé. Racontez cette journée et dites ce que cette expérience vous a apporté. | The candidate must narrate a day at a community garden's first harvest and what they gained from it. | 1 source | 2026-06 | - |
 | 104 | Une personne croisée en voyage vous a transmis une recette. Racontez cette rencontre et présentez ce que vous avez cuisiné. | Write a narrative about learning a recipe from someone met while traveling and the result. | 1 source | 2026-07 | - |
 | 105 | Vous avez traversé plusieurs régions lors d'un trajet en train. Racontez les différentes étapes et décrivez les paysages qui vous ont particulièrement touché. | Write a narrative about a train journey through several regions and the landscapes that impressed you. | 1 source | 2026-07 | - |
+| 106 | Vous publiez un message sur un site consacré aux voyages pour raconter votre séjour dans une ville, en précisant ce que vous avez aimé et ce qui vous a moins plu. | Writing: post on a travel site about a city you visited, what you liked and disliked. | 1 source | 2026-07 | - |
 
 ## Economy
 
@@ -287,6 +288,7 @@ An article, letter or note reporting an experience, 120 to 150 words.
 | 28 | Vous avez télétravaillé depuis une ville différente pendant plusieurs semaines. Racontez cette expérience en présentant ses points positifs et ses contraintes. | Write a narrative about remote work from another city, its benefits and drawbacks. | 1 source | 2026-07 | - |
 | 29 | Vous avez égaré votre portefeuille lors d'une sortie mais avez fini par le retrouver. Racontez les faits et les démarches accomplies. | Write a narrative about losing and finding your wallet during an outing, and the steps taken. | 1 source | 2026-07 | - |
 | 30 | Vous avez été bénévole lors d'un festival de votre région. Décrivez votre mission et donnez votre avis sur l'organisation de l'événement. | Write a narrative about volunteering at a local festival, your role and opinion of the organization. | 1 source | 2026-07 | - |
+| 31 | Vous avez dû modifier votre quotidien pendant un épisode de canicule. Décrivez ces changements et donnez votre avis sur la situation. | Write a narrative about adapting daily habits during a heatwave, describing changes and giving your opinion (120-150 words). | 1 source | 2026-08 | - |
 
 ## Technology
 

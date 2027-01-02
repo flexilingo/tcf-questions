@@ -4,18 +4,18 @@
 
 Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which you ask the examiner for information.
 
-400 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+402 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (73)
 - [Economy](#economy) (29)
-- [Education](#education) (70)
+- [Education](#education) (71)
 - [Environment](#environment) (8)
 - [Family](#family) (91)
 - [Health](#health) (26)
 - [Immigration](#immigration) (13)
-- [Miscellaneous](#miscellaneous) (22)
+- [Miscellaneous](#miscellaneous) (23)
 - [Technology](#technology) (5)
 - [Work](#work) (63)
 
@@ -205,6 +205,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 68 | Vous incarnez un ami ou une amie qui revient tout juste d'un séjour de deux semaines au Canada. Le candidat, qui s'apprête à partir prochainement, vous interroge pour obtenir des informations utiles (coûts, population, gastronomie, météo, moyens de transport, etc.). | Ask the examiner, who just returned from a two-week trip to Canada, practical questions before your own upcoming trip. | 4 sources | 2025-10 | - |
 | 69 | Vous travaillez à l'accueil d'un centre culturel. Le candidat souhaite se renseigner sur les activités proposées et vous pose des questions (nature des activités, horaires, public visé, etc.). | Ask the examiner, a cultural center receptionist, questions about the activities offered. | 4 sources | 2025-11 | - |
 | 70 | Vous discutez avec un ami ou une amie qui a pris part à un concours culinaire. Intéressé(e), vous lui posez des questions pour en savoir plus (modalités d'inscription, déroulement, récompenses, etc.). | Ask the examiner questions about a cooking competition they took part in. | 4 sources | 2026-01 | - |
+| 71 | Je suis votre ami(e) et vous venez tout juste de vous installer au Canada. Posez-moi des questions concernant les transports en commun, les établissements scolaires, les commerces... | Ask your friend questions about public transport, schools, and shops after just moving to Canada. | 3 sources | 2022-09 | - |
 
 ## Environment
 
@@ -390,6 +391,7 @@ Role play: 2 minutes of preparation, then 3 minutes 30 of conversation in which 
 | 20 | Je suis votre ami(e), je propose du covoiturage et cela vous intéresse. Posez-moi des questions (itinéraires, prix, disponibilités, etc.). | The candidate must ask a friend questions about a carpooling offer. | 4 sources | 2024-10 | - |
 | 21 | Dans le cadre de votre formation en français, vous menez une enquête sur les opportunités offertes à un jeune étudiant d'un pays francophone. Vous tenez le rôle de l'enquêteur et posez vos questions (nature, lieu, moment, etc.). | Play the role of an interviewer asking questions about opportunities for a young student in a French-speaking country. | 4 sources | 2025-12 | - |
 | 22 | Je mets en vente mon vélo électrique. Posez-moi des questions à ce sujet. | Ask questions to someone selling their electric bike. | 3 sources | 2022-09 | - |
+| 23 | Vous accueillez vos neveux chez vous mais vous avez du mal à vous en occuper. Posez-moi des questions afin d'obtenir de l'aide. | Ask questions to get help looking after your nephews/nieces you're hosting. | 3 sources | 2022-09 | - |
 
 ## Technology
 

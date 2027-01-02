@@ -4,14 +4,14 @@
 
 Compare two points of view on a social issue, then give your own, 120 to 180 words.
 
-400 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+402 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
 - [Culture](#culture) (52)
 - [Economy](#economy) (48)
-- [Education](#education) (59)
-- [Environment](#environment) (36)
+- [Education](#education) (60)
+- [Environment](#environment) (37)
 - [Family](#family) (41)
 - [Health](#health) (43)
 - [Immigration](#immigration) (4)
@@ -192,6 +192,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 57 | D'après de nombreux parents, les devoirs à la maison présentent des avantages : ils apprennent aux enfants à structurer leur travail et créent un lien entre la famille et l'école. Même si les enfants sont fatigués après leur journée, ce moment permet aux parents de manifester leur intérêt pour la scolarité de leurs enfants, ce qui est très encourageant pour eux. | Present the viewpoint that homework is beneficial because it teaches organization and strengthens family-school bonds. | 1 source | 2025-03 | - |
 | 58 | Point de vue : Les établissements scolaires privés accueillent peu d'élèves venant de milieux modestes. Comme ces écoles sont payantes, elles créent une barrière financière qui nuit à la mixité sociale. Ce système accentue les inégalités en séparant les élèves selon leur origine sociale et en limitant les contacts entre jeunes issus de milieux différents. | Summarize and compare two opposing texts about private schools and social inequality, in 120-180 words. | 1 source | 2025-03 | - |
 | 59 | Sophia : Je nourris des doutes sur la place grandissante des technologies dans l'enseignement. À mon avis, cela risque de diminuer les contacts humains, pourtant essentiels, et de créer une dépendance excessive aux écrans. Je pense que les méthodes d'enseignement classiques et le lien direct avec les professeurs demeurent nécessaires pour un apprentissage équilibré. | Summarize and compare two opposing texts about the role of technology in education, in 120-180 words. | 1 source | 2025-03 | - |
+| 60 | D'après une récente étude scientifique, un régime végétarien serait plus nuisible à l'environnement qu'un régime comprenant de la viande. Des chercheurs de l'université Carnegie-Mellon ont mesuré les émissions carbone liées à la culture de fruits et légumes comparées à celles de l'élevage. Ils ont constaté, par exemple, que produire et acheminer une salade génère trois fois plus de pollution que l'élevage d'un poulet. Cette étude bouscule donc certaines certitudes sur l'impact écologique du végétarisme. | Rewrite a document claiming vegetarian diets may be more polluting than meat-based ones, citing a study. | 1 source | 2025-04 | - |
 
 ## Environment
 
@@ -233,6 +234,7 @@ Compare two points of view on a social issue, then give your own, 120 to 180 wor
 | 34 | À une échelle plus large, les graffitis suscitent des avis partagés. Vus par certains comme une forme de dégradation qui abîme l'espace public, ils sont liés à une fracture sociale et à une nuisance visuelle. Ce débat, qui met face à face artistes, décideurs et habitants, demeure animé. | Second document: graffiti is seen by others as vandalism causing social and visual harm. | 1 source | 2025-02 | - |
 | 35 | L'interdiction des plastiques jetables. Document 1 : Ce texte présente l'interdiction comme une mesure indispensable pour l'environnement, ces objets (sacs, pailles, couverts) polluant les océans et menaçant la vie marine ; leur suppression réduirait les déchets non recyclables et pousserait les citoyens vers des solutions réutilisables. Document 2 : Ce texte exprime les réserves de certains secteurs, comme la restauration rapide et le commerce, fortement dépendants de ces plastiques ; le passage à des alternatives implique des coûts et des changements logistiques, et rien ne garantit que les matériaux de remplacement soient réellement plus écologiques. | Writing: compare two opposing views on the ban of single-use plastics and give your own opinion (120-180 words). | 1 source | 2025-03 | - |
 | 36 | Aujourd'hui, la majorité des habitants vivent en ville, en particulier dans les pays riches. Cette situation entraîne d'importants enjeux environnementaux. On reproche souvent aux villes leur urbanisme peu écologique. Pourtant, il faut nuancer : un citadin consomme parfois moins d'énergie qu'un habitant de la campagne. | Rewrite a document nuancing the environmental impact of urban versus rural living. | 1 source | 2025-04 | - |
+| 37 | D'autres experts rejettent catégoriquement le recours à l'énergie nucléaire. Ils soulignent que les déchets radioactifs demeurent dangereux durant des millénaires et qu'un accident pourrait avoir des conséquences désastreuses. Selon eux, il faudrait davantage miser sur les énergies renouvelables telles que le solaire ou l'éolien, plus sûres, plus propres et plus respectueuses de la planète. | Rewrite document 2 against nuclear energy, favoring renewables instead. | 1 source | 2025-04 | - |
 
 ## Family
 

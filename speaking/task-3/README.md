@@ -4,7 +4,7 @@
 
 Give and defend your point of view, no preparation, 4 minutes 30.
 
-377 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
+379 questions, compiled from candidate reports and reworded by FlexiLingo. Entries with an analysis first, then most reported, within each theme.
 
 ## Themes
 
@@ -14,8 +14,8 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 - [Environment](#environment) (21)
 - [Family](#family) (26)
 - [Health](#health) (26)
-- [Immigration](#immigration) (54)
-- [Miscellaneous](#miscellaneous) (65)
+- [Immigration](#immigration) (55)
+- [Miscellaneous](#miscellaneous) (66)
 - [Technology](#technology) (44)
 - [Work](#work) (54)
 
@@ -267,6 +267,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 52 | D'après vous, quelles sont les meilleures manières de s'intégrer et de se faire accepter dans un environnement nouveau (pays, travail, école, etc.) ? | Give and defend your opinion on how to integrate and be accepted in a new environment. | 4 sources | 2025-03 | - |
 | 53 | Tous les jeunes devraient-ils partir vivre à l'étranger pendant six mois minimum afin d'apprendre à se débrouiller seuls ? Qu'en pensez-vous ? | Give and defend your opinion on whether all young people should live abroad for at least six months. | 4 sources | 2025-04 | - |
 | 54 | Selon vous, quel âge est le plus propice pour aller vivre à l'étranger ? Justifiez votre réponse. | Give and defend your opinion on the best age to move abroad. | 4 sources | 2025-06 | - |
+| 55 | S'installer dans un pays étranger implique-t-il nécessairement d'adopter une culture différente ? Donnez votre avis. | The candidate must give and defend an opinion on whether moving abroad requires adopting a new culture. | 4 sources | 2026-04 | - |
 
 ## Miscellaneous
 
@@ -337,6 +338,7 @@ Give and defend your point of view, no preparation, 4 minutes 30.
 | 63 | Qu'est-ce qui pousse certaines personnes à s'engager dans une action humanitaire ? | Give and defend an opinion on what motivates people to do humanitarian work. | 4 sources | 2025-12 | - |
 | 64 | Dans la vie, l'essentiel, ce sont les amitiés ? Quel est votre avis sur cette question ? | Give and defend your opinion on whether friendship is the most important thing in life. | 4 sources | 2026-01 | - |
 | 65 | Pensez-vous qu'il soit essentiel de photographier chaque instant marquant de son existence ? Vous donnerez votre point de vue et le justifierez par des arguments face à l'examinateur. | Give and defend your opinion on whether it is important to photograph every significant moment of your life. | 4 sources | 2026-01 | - |
+| 66 | Certains individus consacrent la totalité de leur temps à leur travail. Que pensez-vous de cela ? | The candidate must give and defend an opinion on people who devote all their time to work. | 4 sources | 2026-05 | - |
 
 ## Technology
 
